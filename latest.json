@@ -1,6 +1,6 @@
 {
-  "run_at_utc": "2026-12-21T02:48:41.325903+00:00",
-  "elapsed_s": 2.9,
+  "run_at_utc": "2026-12-21T11:41:29.045185+00:00",
+  "elapsed_s": 2.2,
   "source_status": {
     "trends_eg": "stale",
     "trends_us": "stale",
@@ -15,209 +15,334 @@
     "Wikipedia pageviews date 2026/12/19 (daily, 1-2 day lag)",
     "Reddit unavailable (HTTP 403)"
   ],
-  "passed_filter": 20,
+  "passed_filter": 18,
   "top": [
     {
-      "seed": "عالق",
+      "seed": "سفينة",
       "lang": "ar",
-      "score": 75.6,
+      "score": 77.9,
       "velocity": 25,
-      "outlier": 24.2,
-      "acceleration": 11.4,
+      "outlier": 25,
+      "acceleration": 12.9,
+      "cross_platform": 0,
+      "fit": 15,
+      "strong": [
+        "حريق",
+        "سفينة",
+        "طائرة"
+      ],
+      "weak": [
+        "لغز",
+        "مجهول"
+      ],
+      "reject_hits": [],
+      "sources_n": 41,
+      "sources": [
+        "ANHA",
+        "Anadolu Ajansı",
+        "BBC",
+        "Elnashra",
+        "Howl.link",
+        "Iran International",
+        "Masrawy",
+        "annahar.com"
+      ],
+      "news_24h": 60,
+      "news_6h": 31,
+      "headlines": [
+        {
+          "t": "سفينة سياحية كبيرة جديدة تضخ زخما جديدا في طفرة سياحة الرحلات البحرية بالصين - شبكة فلسطين للأنباء - شفا",
+          "s": "شبكة فلسطين للأنباء - شفا",
+          "age_h": 0.7
+        },
+        {
+          "t": "كأن يدا عملاقة أنزلتها برفق.. سفينة “محظوظ” تظهر بعد 146 عاما - الجزيرة نت",
+          "s": "الجزيرة نت",
+          "age_h": 1.1
+        },
+        {
+          "t": "هيئة بريطانية: مقذوفات مجهولة تستهدف سفينتين في مضيق هرمز - صدى البلد",
+          "s": "صدى البلد",
+          "age_h": 1.4
+        },
+        {
+          "t": "موانئ تبحث مع “ميرسك” تعزيز الشراكة الاستراتيجية وتوسيع الاستثمارات في الموانئ السعودية - Howl.link",
+          "s": "Howl.link",
+          "age_h": 1.5
+        },
+        {
+          "t": "السفينة ARK FUTURA التابعة لخط «الرورو» تغادر ميناء دمياط اليوم - المصري اليوم",
+          "s": "المصري اليوم",
+          "age_h": 1.8
+        },
+        {
+          "t": "استهداف سفينتين جديدتين بمضيق هرمز.. والولايات المتحدة تواصل تشديد حصارها البحري على إيران - Iran International",
+          "s": "Iran International",
+          "age_h": 2.2
+        }
+      ]
+    },
+    {
+      "seed": "فيضان",
+      "lang": "ar",
+      "score": 77.1,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 13.6,
+      "cross_platform": 0,
+      "fit": 13.5,
+      "strong": [
+        "كارثة",
+        "زلزال",
+        "انفجار"
+      ],
+      "weak": [
+        "ضحايا"
+      ],
+      "reject_hits": [],
+      "sources_n": 34,
+      "sources": [
+        "DW.com",
+        "Elnashra",
+        "Euronews.com",
+        "France 24",
+        "Hespress",
+        "Howl.link",
+        "Kurdistan24",
+        "RojNews.News"
+      ],
+      "news_24h": 44,
+      "news_6h": 24,
+      "headlines": [
+        {
+          "t": "إندونيسيا تحذر من فيضانات ساحلية في بالي مع اقتراب ظاهرة القمر العملاق - وكالة الأنباء العمانية (العمانية)",
+          "s": "وكالة الأنباء العمانية (العمانية)",
+          "age_h": 0.5
+        },
+        {
+          "t": "ارتفاع ضحايا السيول في الإكوادور إلى 19 قتيلًا وتحذيرات من زيادة الحصيلة - صدى البلد",
+          "s": "صدى البلد",
+          "age_h": 0.8
+        },
+        {
+          "t": "إندونيسيا: وكالة الأرصاد الجوية تحذر من فيضانات ساحلية في بالي مع اقتراب ظاهرة \"القمر العملاق\" - يومية الاتحاد الجزائرية",
+          "s": "يومية الاتحاد الجزائرية",
+          "age_h": 1.0
+        },
+        {
+          "t": "الإكوادور: ارتفاع حصيلة ضحايا الفيضانات إلى 19 شخصا - يومية الاتحاد الجزائرية",
+          "s": "يومية الاتحاد الجزائرية",
+          "age_h": 1.1
+        },
+        {
+          "t": "إرتفاع ضحايا الفيضانات في الإكوادور إلى 19 شخصا - https://www.sabanew.net/",
+          "s": "https://www.sabanew.net/",
+          "age_h": 1.2
+        },
+        {
+          "t": "اليابان: 60% من المساكن المخصصة لمتضرري زلزال شبه جزيرة نوتو معرضة للفيضانات والكوارث الطبيعية - بوابة الأهرام",
+          "s": "بوابة الأهرام",
+          "age_h": 1.9
+        }
+      ]
+    },
+    {
+      "seed": "حريق",
+      "lang": "ar",
+      "score": 73.8,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 14.3,
+      "cross_platform": 0,
+      "fit": 9.5,
+      "strong": [
+        "حريق",
+        "سفينة"
+      ],
+      "weak": [
+        "مجهول"
+      ],
+      "reject_hits": [],
+      "sources_n": 28,
+      "sources": [
+        "ANHA",
+        "Anadolu Ajansı",
+        "Howl.link",
+        "Masrawy",
+        "PANET",
+        "https://www.aainnwes.com/",
+        "أخبار الغد",
+        "إرم نيوز"
+      ],
+      "news_24h": 56,
+      "news_6h": 32,
+      "headlines": [
+        {
+          "t": "هرباً من حريق.. وفاة امرأة قفزت من الطابق الـ16 في الهند (فيديو) - إرم نيوز",
+          "s": "إرم نيوز",
+          "age_h": 0.4
+        },
+        {
+          "t": "حرائق تجتاح عدة مناطق.. شتاء حار في بلاد الدب الروسي - الوطن",
+          "s": "الوطن",
+          "age_h": 0.6
+        },
+        {
+          "t": "«التجارة» تستدعي 2286 مركبة BMW لخلل قد يؤدي إلى نشوب حريق - https://www.aainnwes.com/",
+          "s": "https://www.aainnwes.com/",
+          "age_h": 1.5
+        },
+        {
+          "t": "النيابة تأمر بانتداب المعمل الجنائي لمعاينة حريق شقة سكنية بالهرم - المصري اليوم",
+          "s": "المصري اليوم",
+          "age_h": 1.7
+        },
+        {
+          "t": "طالبات في ديرك يطالبن بمحاسبة المسؤولين عن تكرار الحرائق في السكن الجامعي بحماة - ANHA",
+          "s": "ANHA",
+          "age_h": 1.7
+        },
+        {
+          "t": "السيطرة على حريق محل ملابس في الوراق - المصري اليوم",
+          "s": "المصري اليوم",
+          "age_h": 1.9
+        }
+      ]
+    },
+    {
+      "seed": "إنقاذ",
+      "lang": "ar",
+      "score": 72.4,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 7.4,
       "cross_platform": 0,
       "fit": 15,
       "strong": [
         "كارثة",
         "زلزال",
         "حريق",
-        "انهيار",
-        "عالق",
-        "إنقاذ"
-      ],
-      "weak": [
-        "سقوط"
-      ],
-      "reject_hits": [],
-      "sources_n": 11,
-      "sources": [
-        "25H",
-        "Maroc24",
-        "PANET",
-        "חדשות באר שבע והנגב",
-        "الشرق الأوسط",
-        "الشروق أونلاين",
-        "العربي الجديد",
-        "القدس العربي"
-      ],
-      "news_24h": 11,
-      "news_6h": 5,
-      "headlines": [
-        {
-          "t": "رئيس غرفة تجارة أنطاليا: عالقون في كماشة الحد الأدنى للأجور - نيو ترك بوست",
-          "s": "نيو ترك بوست",
-          "age_h": 3.9
-        },
-        {
-          "t": "تداعيات حصار تعز... منفى إجباري بلا أفق لعودة آلاف العالقين - العربي الجديد",
-          "s": "العربي الجديد",
-          "age_h": 4.2
-        },
-        {
-          "t": "عالق في بئر بعمق 80 متراً... الجزائر تسابق الزمن لإنقاذ الطفل أيوب - الشرق الأوسط",
-          "s": "الشرق الأوسط",
-          "age_h": 4.6
-        },
-        {
-          "t": "حريق في منزل بشفاعمرو.. تخليص عالق ومواصلة البحث عن آخرين - PANET",
-          "s": "PANET",
-          "age_h": 4.8
-        },
-        {
-          "t": "حريق في مبنى سكني بشفاعمرو: إنقاذ عالق والبحث عن عالقين آخرين - كل العرب",
-          "s": "كل العرب",
-          "age_h": 5.0
-        },
-        {
-          "t": "حريق في البلدة القديمة ببئر السبع وفرق الإطفاء تبحث عن عالقين - חדשות באר שבע והנגב",
-          "s": "חדשות באר שבע והנגב",
-          "age_h": 6.4
-        }
-      ]
-    },
-    {
-      "seed": "سفينة",
-      "lang": "ar",
-      "score": 73.8,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 10.3,
-      "cross_platform": 0,
-      "fit": 13.5,
-      "strong": [
-        "غرق",
-        "سفينة",
-        "طائرة"
-      ],
-      "weak": [
-        "لغز"
-      ],
-      "reject_hits": [],
-      "sources_n": 28,
-      "sources": [
-        "CNN Arabic",
-        "Howl.link",
-        "Masrawy",
-        "أخبار 24",
-        "أهل مصر",
-        "البوابة نيوز",
-        "الجزيرة نت",
-        "الحدث"
-      ],
-      "news_24h": 46,
-      "news_6h": 19,
-      "headlines": [
-        {
-          "t": "مقذوفات مجهولة تستهدف سفينتين في مضيق هرمز - عكاظ",
-          "s": "عكاظ",
-          "age_h": 0.8
-        },
-        {
-          "t": "استهداف سفينتين تجاريتين في مضيق هرمز واندلاع حرائق على متنيهما - البوابة نيوز",
-          "s": "البوابة نيوز",
-          "age_h": 1.0
-        },
-        {
-          "t": "القيادة المركزية الأميركية: تغيير مسار 174 سفينة ضمن حصار إيران - العربية",
-          "s": "العربية",
-          "age_h": 1.1
-        },
-        {
-          "t": "إصابة سفينة بضائع وناقلة بمقذوفات مجهولة في مضيق هرمز واندلاع حريقين - أهل مصر",
-          "s": "أهل مصر",
-          "age_h": 1.1
-        },
-        {
-          "t": "مقذوف وراء الحادث.. سفينة بضائع تشتعل في مضيق هرمز - قناة الغد",
-          "s": "قناة الغد",
-          "age_h": 1.9
-        },
-        {
-          "t": "تعرض ناقلة بضائع سائبة لمقذوف مجهول في مضيق هرمز - Masrawy",
-          "s": "Masrawy",
-          "age_h": 2.1
-        }
-      ]
-    },
-    {
-      "seed": "كارثة",
-      "lang": "ar",
-      "score": 71.5,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 6.5,
-      "cross_platform": 0,
-      "fit": 15,
-      "strong": [
-        "كارثة",
-        "حريق",
         "انفجار",
+        "الأنقاض",
         "إنقاذ"
       ],
       "weak": [],
       "reject_hits": [],
-      "sources_n": 25,
+      "sources_n": 27,
       "sources": [
-        "DW.com",
+        "France 24",
         "Goal.com",
-        "Howl.link",
-        "Kooora",
-        "Reuters",
-        "TradingView",
+        "Hespress",
+        "Investing.com",
+        "Masrawy",
         "Vietnam.vn",
-        "arabcanadanews.ca"
+        "annahar.com",
+        "https://www.akhbaralyawm.com/"
       ],
-      "news_24h": 31,
-      "news_6h": 8,
+      "news_24h": 34,
+      "news_6h": 10,
       "headlines": [
         {
-          "t": "بوتشيتينو يعترف بكارثة مانشستر يونايتد.. ويطلق وعدًا حاسمًا بشأن الهبوط - Goal.com",
-          "s": "Goal.com",
-          "age_h": 3.8
+          "t": "تايلاند: إنقاذ 240 مهاجراً وتحقيقات بشبهة شبكة للاتجار بالبشر - العربي الجديد",
+          "s": "العربي الجديد",
+          "age_h": 0.5
         },
         {
-          "t": "باحث في جوجل يستقيل ويحذر من \"كارثة الذكاء الاصطناعي\". - Vietnam.vn",
-          "s": "Vietnam.vn",
-          "age_h": 4.2
+          "t": "حصاد الإمارات 2026.. ريادة في العطاء وأيادٍ تمتد لإنقاذ الإنسان وبناء المستقبل - البيان",
+          "s": "البيان",
+          "age_h": 0.6
         },
         {
-          "t": "بوكيتينو واثق من إنقاذ يونايتد من «كارثة» الهبوط... وبرونو «فخور» - الشرق الأوسط",
-          "s": "الشرق الأوسط",
-          "age_h": 4.2
+          "t": "حين يُطلب من المشترك أن يدفع ثمن إنقاذ الصندوق.. أين ذهبت فلسفة الضمان الاجتماعي؟ - صحيفة الأنباط",
+          "s": "صحيفة الأنباط",
+          "age_h": 1.9
         },
         {
-          "t": "بوتشيتينو: تذيّل الترتيب كارثة على مانشستر يونايتد.. لكن لا داعي لـ«الدراما» - بوابة الشروق",
-          "s": "بوابة الشروق",
-          "age_h": 5.7
+          "t": "أحمد دياب يكشف روشتة إنقاذ الإسماعيلي ويخلي مسؤولية الرابطة من أزمة السوبر - المصري اليوم",
+          "s": "المصري اليوم",
+          "age_h": 2.4
         },
         {
-          "t": "باحث يحذّر من كارثة \"تشيرنوبل\" للذكاء الاصطناعي! - الشروق أونلاين",
-          "s": "الشروق أونلاين",
-          "age_h": 5.8
+          "t": "أسهم BFF Bank ترتفع 29% بعد صفقة إنقاذ بـ 400 مليون يورو - Investing.com",
+          "s": "Investing.com",
+          "age_h": 2.8
         },
         {
-          "t": "بوتشيتينو: تذيل يونايتد الترتيب كارثة.. لكنني لست حزيناً - العربية",
-          "s": "العربية",
-          "age_h": 5.9
+          "t": "إنقاذ 240 مهاجراً في تايلاند وكشف شبكة مشتبه بها للاتجار بالبشر - صوت بيروت إنترناشونال",
+          "s": "صوت بيروت إنترناشونال",
+          "age_h": 3.6
+        }
+      ]
+    },
+    {
+      "seed": "زلزال",
+      "lang": "ar",
+      "score": 72.2,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 10.2,
+      "cross_platform": 0,
+      "fit": 12.0,
+      "strong": [
+        "زلزال",
+        "الأنقاض",
+        "إنقاذ"
+      ],
+      "weak": [],
+      "reject_hits": [],
+      "sources_n": 18,
+      "sources": [
+        "Masrawy",
+        "Sharjah24",
+        "https://www.sabanew.net/",
+        "الجزيرة نت",
+        "العربية",
+        "العين الإخبارية",
+        "الكويت بوست",
+        "المصري اليوم"
+      ],
+      "news_24h": 27,
+      "news_6h": 11,
+      "headlines": [
+        {
+          "t": "زلزال بقوة 5.5 درجة يضرب شرق تركيا - Sharjah24",
+          "s": "Sharjah24",
+          "age_h": 0.5
+        },
+        {
+          "t": "زلزال بقوة 4.3 درجة يضرب قبالة محافظة \"تشيبا\" اليابانية - اليوم السابع",
+          "s": "اليوم السابع",
+          "age_h": 1.4
+        },
+        {
+          "t": "اليابان: 60% من المساكن المخصصة لمتضرري زلزال شبه جزيرة نوتو معرضة للفيضانات والكوارث الطبيعية - بوابة الأهرام",
+          "s": "بوابة الأهرام",
+          "age_h": 1.9
+        },
+        {
+          "t": "اليابان: 60% من المساكن المخصصة لمتضرري زلزال شبه جزيرة نوتو معرضة للفيضانات والكوارث الطبيعية - صدى البلد",
+          "s": "صدى البلد",
+          "age_h": 2.1
+        },
+        {
+          "t": "بالفیدیو ؛ تركيا.. كاميرات المراقبة توثق لحظة زلزال وان المدمر | شفقنا العربي | الوكالة الشيعية الدولية للأخبار والتحليلات - شفقنا العربي",
+          "s": "شفقنا العربي",
+          "age_h": 2.4
+        },
+        {
+          "t": "زلزال قضائي في لبنان.. مذكرات توقيف تطال قائد الجيش السابق و3 قيادات عسكرية - صدى البلد",
+          "s": "صدى البلد",
+          "age_h": 3.5
         }
       ]
     },
     {
       "seed": "earthquake",
       "lang": "en",
-      "score": 71.3,
+      "score": 69.7,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 13.3,
+      "acceleration": 11.7,
       "cross_platform": 0,
       "fit": 8.0,
       "strong": [
@@ -226,121 +351,59 @@
       ],
       "weak": [],
       "reject_hits": [],
-      "sources_n": 25,
+      "sources_n": 27,
       "sources": [
-        "ANI News",
-        "Al Jazeera",
+        "Arab News PK",
         "Asia News Network",
         "ClashReport",
         "Daily Sabah",
         "FOX 2",
         "KATU",
-        "KCBY"
+        "KCRA",
+        "KFVS12"
       ],
-      "news_24h": 32,
-      "news_6h": 17,
+      "news_24h": 30,
+      "news_6h": 14,
       "headlines": [
         {
-          "t": "60% of housing for Japan’s Noto Earthquake victims at risk of flooding, other disasters - Asia News Network",
-          "s": "Asia News Network",
+          "t": "Model suggests 2 California faults could rupture together but can't predict when - The Cool Down",
+          "s": "The Cool Down",
           "age_h": 0.8
+        },
+        {
+          "t": "Over 55 earthquakes hit Iran in a week - Tehran Times",
+          "s": "Tehran Times",
+          "age_h": 1.0
+        },
+        {
+          "t": "Most earthquakes in England recorded in Lancashire - Yahoo",
+          "s": "Yahoo",
+          "age_h": 1.0
         },
         {
           "t": "4.3 magnitude earthquake rumbles off Oregon Coast - KMTR",
           "s": "KMTR",
-          "age_h": 1.3
+          "age_h": 1.4
         },
         {
-          "t": "Earthquake off Tenerife shakes the island at 23:21 on Sunday - Teneriffa News",
-          "s": "Teneriffa News",
-          "age_h": 1.7
+          "t": "4.3 magnitude earthquake rumbles off Oregon Coast - KATU",
+          "s": "KATU",
+          "age_h": 2.1
         },
         {
-          "t": "Turkey Van province quake strongest recorded this year, triggering over 200 aftershocks - Newswav",
-          "s": "Newswav",
-          "age_h": 1.7
-        },
-        {
-          "t": "Japan Issues Megaquake Advisory After 7.4-Magnitude Earthquake - ClashReport",
-          "s": "ClashReport",
-          "age_h": 1.8
-        },
-        {
-          "t": "4.3 magnitude earthquake rumbles off Oregon Coast - KCBY",
-          "s": "KCBY",
-          "age_h": 2.0
-        }
-      ]
-    },
-    {
-      "seed": "avalanche",
-      "lang": "en",
-      "score": 70.8,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 15.3,
-      "cross_platform": 0,
-      "fit": 5.5,
-      "strong": [
-        "avalanche"
-      ],
-      "weak": [
-        "missing"
-      ],
-      "reject_hits": [],
-      "sources_n": 41,
-      "sources": [
-        "Athens Daily Review",
-        "Bakersfield.com",
-        "Bozeman Daily Chronicle",
-        "CBC",
-        "CBS Sports",
-        "Colorado Hockey Now",
-        "Colorado Springs Gazette",
-        "Daily Faceoff"
-      ],
-      "news_24h": 62,
-      "news_6h": 38,
-      "headlines": [
-        {
-          "t": "Matthew Wood with a Goal vs. Colorado Avalanche - NHL.com",
-          "s": "NHL.com",
-          "age_h": 0.2
-        },
-        {
-          "t": "Zachary L'Heureux scores goal for Avalanche - ESPN",
-          "s": "ESPN",
-          "age_h": 0.4
-        },
-        {
-          "t": "Cale Makar Makes History Yet Again - The Hockey News",
-          "s": "The Hockey News",
-          "age_h": 0.6
-        },
-        {
-          "t": "Kraken Avalanche Hockey - Dayton Daily News",
-          "s": "Dayton Daily News",
-          "age_h": 0.8
-        },
-        {
-          "t": "Cale Makar Makes History Yet Again - Yahoo Sports",
-          "s": "Yahoo Sports",
-          "age_h": 0.9
-        },
-        {
-          "t": "Kraken Avalanche Hockey - Athens Daily Review",
-          "s": "Athens Daily Review",
-          "age_h": 0.9
+          "t": "Researchers find use for earth-shattering CCTV footage - Seismic data and rare scenes of faults in the making could enhance earthquake models | Newswise - Newswise",
+          "s": "Newswise",
+          "age_h": 2.2
         }
       ]
     },
     {
       "seed": "trapped",
       "lang": "en",
-      "score": 70.6,
+      "score": 69.5,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 7.1,
+      "acceleration": 6.0,
       "cross_platform": 0,
       "fit": 13.5,
       "strong": [
@@ -352,250 +415,124 @@
         "crash"
       ],
       "reject_hits": [],
-      "sources_n": 27,
+      "sources_n": 38,
       "sources": [
         "Alaska's News Source",
         "All Israel News",
         "Around Prague",
         "Asia News Network",
         "BBC Wildlife Magazine",
-        "CTV News",
         "Cleveland 19 News",
-        "Columbia Missourian"
+        "Columbia Missourian",
+        "County News Service"
       ],
-      "news_24h": 28,
-      "news_6h": 8,
+      "news_24h": 42,
+      "news_6h": 10,
       "headlines": [
         {
-          "t": "India mine tragedy: 35 bodies recovered as search for trapped miners continues; Army steps up rescue efforts - Asia News Network",
-          "s": "Asia News Network",
-          "age_h": 0.5
-        },
-        {
-          "t": "Ohio man rescued after being trapped chin-deep in sand of silo for 9 agonizing hours - New York Post",
-          "s": "New York Post",
-          "age_h": 0.5
-        },
-        {
-          "t": "MCFRS: 1 driver trapped among 5 injured in crash - DC News Now",
-          "s": "DC News Now",
+          "t": "Ukrainian soldier trapped for eight days after leg blown off says promise to daughter kept him going - Yahoo News UK",
+          "s": "Yahoo News UK",
           "age_h": 1.5
         },
         {
-          "t": "Curiosity trapped the cat: Stevens County firefighters come to the rescue - KXLY.com",
-          "s": "KXLY.com",
-          "age_h": 4.7
+          "t": "Trapped In OTT Subscriptions? Raghav Chadha Calls For Optional Auto-Debits And Easier Subscription Cancellations - NDTV Profit",
+          "s": "NDTV Profit",
+          "age_h": 1.7
         },
         {
-          "t": "Rescuers reach areas where 20 miners are still trapped, 34 of 42 bodies recovered - The Business Standard",
-          "s": "The Business Standard",
-          "age_h": 5.1
+          "t": "Elderly woman rescued from house fire with critical injuries, Burton Fire says - WTOC",
+          "s": "WTOC",
+          "age_h": 1.7
         },
         {
-          "t": "Video: First responders, bystander help rescue 6-year-old girl, man trapped in river - WKRC",
-          "s": "WKRC",
-          "age_h": 5.3
-        }
-      ]
-    },
-    {
-      "seed": "إنقاذ",
-      "lang": "ar",
-      "score": 69.2,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 4.2,
-      "cross_platform": 0,
-      "fit": 15,
-      "strong": [
-        "كارثة",
-        "زلزال",
-        "حريق",
-        "انفجار",
-        "انهيار",
-        "عالق",
-        "الأنقاض",
-        "إنقاذ"
-      ],
-      "weak": [],
-      "reject_hits": [],
-      "sources_n": 27,
-      "sources": [
-        "24saa.com",
-        "25H",
-        "France 24",
-        "Hespress",
-        "Masrawy",
-        "Vietnam.vn",
-        "annahar.com",
-        "rudawarabia.net"
-      ],
-      "news_24h": 36,
-      "news_6h": 6,
-      "headlines": [
+          "t": "Families of trapped Indian miners clash with police - Yahoo",
+          "s": "Yahoo",
+          "age_h": 2.1
+        },
         {
-          "t": "مسنّ يطلب الإسعاف لشعوره بالعزلة.. ومحاولة إنقاذ عشوائية تودي بحياة أم - الإمارات اليوم",
-          "s": "الإمارات اليوم",
+          "t": "Tesla's 'Defective' Doors Trapped Father, 14-Year-Old Son In Burning Car, Lawsuit Claims - NDTV",
+          "s": "NDTV",
+          "age_h": 2.3
+        },
+        {
+          "t": "Saros Says AMM Anomaly Was Not a Security Vulnerability, Upgraded Legacy Pool Contracts to Recover Trapped Liquidity - TradingView",
+          "s": "TradingView",
           "age_h": 2.8
-        },
-        {
-          "t": "بوكيتينو واثق من إنقاذ يونايتد من «كارثة» الهبوط... وبرونو «فخور» - الشرق الأوسط",
-          "s": "الشرق الأوسط",
-          "age_h": 4.2
-        },
-        {
-          "t": "حريق في مبنى سكني بشفاعمرو: إنقاذ عالق والبحث عن عالقين آخرين - كل العرب",
-          "s": "كل العرب",
-          "age_h": 5.0
-        },
-        {
-          "t": "السيطرة على حريق شقة سكنية بمنطقة جبلاية الفار في السويس - Masrawy",
-          "s": "Masrawy",
-          "age_h": 5.1
-        },
-        {
-          "t": "إنجاز طبي جديد بأكاديمية قلب المبارة.. إنقاذ مريضة من جلطة رئوية حادة بتقنية EKOS المتطورة - المصري اليوم",
-          "s": "المصري اليوم",
-          "age_h": 5.8
-        },
-        {
-          "t": "بوتشيتينو واثق من إنقاذ مانشستر يونايتد من \"كارثة\" الهبوط - France 24",
-          "s": "France 24",
-          "age_h": 6.0
         }
       ]
     },
     {
-      "seed": "fire",
-      "lang": "en",
-      "score": 67.7,
+      "seed": "انهيار",
+      "lang": "ar",
+      "score": 68.1,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 13.7,
+      "acceleration": 8.6,
       "cross_platform": 0,
-      "fit": 4.0,
+      "fit": 9.5,
       "strong": [
-        "fire"
+        "زلزال",
+        "انهيار"
       ],
-      "weak": [],
+      "weak": [
+        "ضحايا"
+      ],
       "reject_hits": [],
-      "sources_n": 59,
+      "sources_n": 26,
       "sources": [
-        "9NEWS",
-        "9News",
-        "ABC7 Los Angeles",
-        "BBC",
-        "Block Club Chicago",
-        "CBS News",
-        "Central Oregon Daily",
-        "ClickOnDetroit | WDIV Local 4"
+        "365Scores",
+        "Al Akhbar",
+        "E C O N O M Y - N E W S",
+        "Elsport",
+        "Invezz",
+        "annahar.com",
+        "الأهرام اوتو",
+        "الشرق الأوسط"
       ],
-      "news_24h": 75,
-      "news_6h": 41,
+      "news_24h": 32,
+      "news_6h": 11,
       "headlines": [
         {
-          "t": "‘God made her the angel today’: Teen wakes deaf mother as fire destroys Anderson County home - WVLT",
-          "s": "WVLT",
-          "age_h": 0.6
+          "t": "هل تبيع ستيلانتس جيب ورام لتنجو من الإفلاس ؟ ..محللون يحذرون من انهيار يضرب فيات وبيجو ومازيراتي - الأهرام اوتو",
+          "s": "الأهرام اوتو",
+          "age_h": 0.2
         },
         {
-          "t": "1 dead after 2-alarm fire tears through Manchester apartment building - Yahoo",
-          "s": "Yahoo",
-          "age_h": 0.6
+          "t": "كاسياس أسطورة ريال مدريد يتحسر على انهيار مانشستر يونايتد - الشرق رياضة",
+          "s": "الشرق رياضة",
+          "age_h": 1.0
         },
         {
-          "t": "7 people injured in mass casualty incident at Angeles National Forest, fire department says - Yahoo",
-          "s": "Yahoo",
-          "age_h": 0.7
+          "t": "كاسياس يتفاعل مع انهيار مانشستر يونايتد واقترابه من الهبوط - 365Scores",
+          "s": "365Scores",
+          "age_h": 1.6
         },
         {
-          "t": "Officials: One person dead, multiple apartments heavily damaged in Pine Street fire - WMUR",
-          "s": "WMUR",
-          "age_h": 0.8
+          "t": "انهيار جزئي في مركز بيانات تطوره \"إن سكيل\" لصالح \"أنثروبيك\" بـ45 مليار دولار - العربية",
+          "s": "العربية",
+          "age_h": 1.9
         },
         {
-          "t": "7 people injured in mass casualty incident in Angeles National Forest, fire department says - ABC7 Los Angeles",
-          "s": "ABC7 Los Angeles",
-          "age_h": 0.9
+          "t": "توقعات سعر Zcash: هل يؤدي تقاطع الموت الوشيك إلى انهيار جديد؟ - Invezz",
+          "s": "Invezz",
+          "age_h": 2.2
         },
         {
-          "t": "Home damaged, person displaced by Chesapeake house fire - WAVY.com",
-          "s": "WAVY.com",
-          "age_h": 1.1
+          "t": "سنغافورة: هروب أكثر من 30 طائرا بعد انهيار الهيكل الداعم لخيمة خلال مسابقة لغناء الطيور في منطقة بيدوك - بوابة الشروق",
+          "s": "بوابة الشروق",
+          "age_h": 3.7
         }
       ]
     }
   ],
   "rejected": [
     {
-      "seed": "shipwreck",
-      "lang": "en",
-      "score": 73.6,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 19.6,
-      "cross_platform": 0,
-      "fit": 4.0,
-      "strong": [
-        "shipwreck"
-      ],
-      "weak": [],
-      "reject_hits": [
-        "death"
-      ],
-      "sources_n": 14,
-      "sources": [
-        "97.9 WGRD",
-        "Archaeology Magazine",
-        "DBRNews.com",
-        "Facebook",
-        "Hickory Daily Record",
-        "Indiana Gazette Online",
-        "Omaha World-Herald",
-        "SWVA Today"
-      ],
-      "news_24h": 14,
-      "news_6h": 11,
-      "headlines": [
-        {
-          "t": "Great Lakes Shipwreck Historical Society discovers wooden schooner sunk in 1880 - dailypress.net",
-          "s": "dailypress.net",
-          "age_h": 2.9
-        },
-        {
-          "t": "Death toll in migrant shipwreck off Italy rises to 19, including 9 children - Indiana Gazette Online",
-          "s": "Indiana Gazette Online",
-          "age_h": 3.6
-        },
-        {
-          "t": "Lake Superior wreck found after 145 years. What happened to Tom Boy? - crossroadstoday.com",
-          "s": "crossroadstoday.com",
-          "age_h": 5.3
-        },
-        {
-          "t": "Lake Superior wreck found after 145 years. What happened to Tom Boy? - Omaha World-Herald",
-          "s": "Omaha World-Herald",
-          "age_h": 5.3
-        },
-        {
-          "t": "Lake Superior wreck found after 145 years. What happened to Tom Boy? - Hickory Daily Record",
-          "s": "Hickory Daily Record",
-          "age_h": 5.3
-        },
-        {
-          "t": "Lake Superior wreck found after 145 years. What happened to Tom Boy? - Waco Tribune-Herald",
-          "s": "Waco Tribune-Herald",
-          "age_h": 5.3
-        }
-      ]
-    },
-    {
       "seed": "collapse",
       "lang": "en",
-      "score": 72.4,
+      "score": 73.0,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 10.4,
+      "acceleration": 11.0,
       "cross_platform": 0,
       "fit": 12.0,
       "strong": [
@@ -607,235 +544,374 @@
       "reject_hits": [
         "death"
       ],
-      "sources_n": 47,
+      "sources_n": 55,
       "sources": [
-        "247Sports",
-        "Al Jazeera",
-        "Anadolu Ajansı",
+        "12News",
+        "5newsonline.com",
+        "ABNA English",
+        "AI Weekly",
         "BVM Sports",
         "Buenos Aires Herald",
         "BuffaLowDown",
-        "CT Insider",
-        "Countercurrents"
+        "BusinessCloud"
       ],
-      "news_24h": 53,
-      "news_6h": 22,
+      "news_24h": 68,
+      "news_6h": 30,
       "headlines": [
         {
-          "t": "1 late Raiders collapse took away major advantage for Bills ahead of Week 16 - BuffaLowDown",
-          "s": "BuffaLowDown",
-          "age_h": 1.6
+          "t": "EU talks on ‘Made in Europe’ rules and car emissions collapse - Financial Times",
+          "s": "Financial Times",
+          "age_h": 0.4
         },
         {
-          "t": "A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers - WSJ",
-          "s": "WSJ",
-          "age_h": 1.8
+          "t": "$45bn Monarch Compute Campus Collapse Exposes Risks as West Virginia Data Centre Build Pauses - Construction Review",
+          "s": "Construction Review",
+          "age_h": 0.4
         },
         {
-          "t": "What did Elon Musk say about a US collapse? He told Tim Pool only AI and robots can fix the debt - Nacionale",
-          "s": "Nacionale",
+          "t": "Nscale Reportedly Suffers Building Collapse at $45B Anthropic Data Center - TipRanks",
+          "s": "TipRanks",
+          "age_h": 0.6
+        },
+        {
+          "t": "NFL Week 15 featured a comeback in New York and a collapse in the capital - NBC News",
+          "s": "NBC News",
+          "age_h": 0.6
+        },
+        {
+          "t": "OSHA, families sought accountability for Boise hangar collapse. Where cases stand - NewsBreak: Local News & Alerts",
+          "s": "NewsBreak: Local News & Alerts",
+          "age_h": 0.7
+        },
+        {
+          "t": "Nscale's WV site hit by steel collapse before Anthropic pause - AI Weekly",
+          "s": "AI Weekly",
+          "age_h": 0.7
+        }
+      ]
+    },
+    {
+      "seed": "غرق",
+      "lang": "ar",
+      "score": 72.3,
+      "velocity": 25,
+      "outlier": 24.2,
+      "acceleration": 13.6,
+      "cross_platform": 0,
+      "fit": 9.5,
+      "strong": [
+        "غرق",
+        "سفينة"
+      ],
+      "weak": [
+        "ضحايا"
+      ],
+      "reject_hits": [
+        "وفاة"
+      ],
+      "sources_n": 11,
+      "sources": [
+        "Masrawy",
+        "أهل مصر",
+        "الجزيرة نت",
+        "الشرق الأوسط",
+        "العين الإخبارية",
+        "المشهد اليمني",
+        "المصدر أونلاين",
+        "بلقيس نت"
+      ],
+      "news_24h": 11,
+      "news_6h": 6,
+      "headlines": [
+        {
+          "t": "وفاة طالب يمني غرقاً قبالة سواحل إزمير أثناء محاولة هجرة غير نظامية - المصدر أونلاين",
+          "s": "المصدر أونلاين",
+          "age_h": 0.4
+        },
+        {
+          "t": "كأن يدا عملاقة أنزلتها برفق.. سفينة “محظوظ” تظهر بعد 146 عاما - الجزيرة نت",
+          "s": "الجزيرة نت",
+          "age_h": 1.1
+        },
+        {
+          "t": "بغداد.. غرق طفلين داخل حفرة مياه أمطار - شفق نيوز",
+          "s": "شفق نيوز",
+          "age_h": 1.3
+        },
+        {
+          "t": "المهجر اليمني - وفاة طالب يمني واحتجاز ناجين في غرق قارب هجرة قبالة سواحل إزمير - عدن الغد",
+          "s": "عدن الغد",
+          "age_h": 2.1
+        },
+        {
+          "t": "مأساة بحرية قبالة إزمير التركية.. وفاة طالب يمني واحتجاز آخرين إثر غرق قارب للهجرة غير النظامية - المشهد اليمني",
+          "s": "المشهد اليمني",
           "age_h": 2.3
         },
         {
-          "t": "Waterbury Scaffolding Collapse Leaves 5 Construction Workers Hospitalized, 1 Critical: Cops - NewsBreak: Local News & Alerts",
-          "s": "NewsBreak: Local News & Alerts",
-          "age_h": 2.6
-        },
-        {
-          "t": "Shocking collapse against Falcons deals serious blow to Commanders’ playoff hopes - The New York Times",
-          "s": "The New York Times",
-          "age_h": 2.9
-        },
-        {
-          "t": "US Leaves NATO, Russia Seizes Half of Ukraine in EU Collapse Scenario - 조선일보",
-          "s": "조선일보",
-          "age_h": 3.1
+          "t": "وفاة طالب يمني إثر غرق قارب يقل 20 يمنيًا قبالة سواحل إزمير التركية - بلقيس نت",
+          "s": "بلقيس نت",
+          "age_h": 2.3
         }
       ]
     },
     {
       "seed": "survived",
       "lang": "en",
-      "score": 66.3,
+      "score": 72.0,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 5.3,
+      "acceleration": 8.5,
       "cross_platform": 0,
-      "fit": 11.0,
+      "fit": 13.5,
       "strong": [
+        "fire",
         "collapse",
         "survived"
       ],
       "weak": [
-        "mystery",
         "crash"
       ],
       "reject_hits": [
-        "died",
-        "suicide",
-        "league"
+        "suicide"
       ],
-      "sources_n": 35,
+      "sources_n": 39,
       "sources": [
         "AOL.com",
         "AP News",
-        "Arab News",
+        "Azərtac",
         "BBC",
-        "CBS Sports",
         "Cageside Seats",
-        "ComicBook.com",
+        "DAZN",
+        "Daytona Beach News-Journal",
         "Diario AS"
       ],
-      "news_24h": 38,
-      "news_6h": 8,
+      "news_24h": 41,
+      "news_6h": 14,
       "headlines": [
         {
-          "t": "‘RHOBH’ Star Bozoma Saint John Fell 3 Stories on Her Honeymoon: ‘Miracle I Survived’ - Extra",
-          "s": "Extra",
-          "age_h": 2.5
+          "t": "He survived a fire and a terrifying mall shooting. Now this Staten Islander is making a difference | Staten Islanders of the Year - SILive.com",
+          "s": "SILive.com",
+          "age_h": 0.2
         },
         {
-          "t": "'Real Housewives of Beverly Hills' Star Bozoma Saint John Hospitalized - Variety",
-          "s": "Variety",
-          "age_h": 3.8
+          "t": "Ranking the 22 College Football Coaches On the Hot Seat! Who Survived 2026? Who Didn’t? - SportsGrid",
+          "s": "SportsGrid",
+          "age_h": 0.6
         },
         {
-          "t": "MJF survived the scariest bump of 2026 - Cageside Seats",
-          "s": "Cageside Seats",
-          "age_h": 4.2
+          "t": "In New York, an archbishop who survived atomic bomb tells Catholics ‘listen to Christ’ - EWTN News",
+          "s": "EWTN News",
+          "age_h": 0.7
         },
         {
-          "t": "This tiny PBS station in rural Kansas survived Trump's funding cuts - The Daily Progress",
-          "s": "The Daily Progress",
-          "age_h": 4.3
+          "t": "Baseball Barely Survived Its Last True Stoppage, Yet Here We Go Again - www.washingtonsun.com",
+          "s": "www.washingtonsun.com",
+          "age_h": 1.4
         },
         {
-          "t": "This tiny PBS station in rural Kansas survived Trump's funding cuts - JournalStar.com",
-          "s": "JournalStar.com",
-          "age_h": 4.3
+          "t": "Who are the four Premier League teams that survived being bottom at Christmas? - DAZN",
+          "s": "DAZN",
+          "age_h": 1.4
         },
         {
-          "t": "This tiny PBS station in rural Kansas survived Trump's funding cuts - Hickory Daily Record",
-          "s": "Hickory Daily Record",
-          "age_h": 4.3
+          "t": "The lemon that survived 750 years: Bar-Ilan researchers uncover rare medieval find - Israel National News",
+          "s": "Israel National News",
+          "age_h": 1.5
         }
       ]
     },
     {
-      "seed": "disaster",
+      "seed": "flood",
       "lang": "en",
-      "score": 64.0,
+      "score": 71.0,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 14.0,
+      "acceleration": 10.0,
       "cross_platform": 0,
-      "fit": 0.0,
-      "strong": [],
-      "weak": [],
+      "fit": 11.0,
+      "strong": [
+        "flood",
+        "rescue"
+      ],
+      "weak": [
+        "missing",
+        "storm"
+      ],
       "reject_hits": [
-        "league"
+        "death"
       ],
-      "sources_n": 28,
+      "sources_n": 57,
       "sources": [
-        "Asia News Network",
-        "BBC",
-        "Bakersfield.com",
-        "Bangkok Post",
-        "Bozeman Daily Chronicle",
-        "Cincy Jungle",
-        "Diario AS",
-        "ESPN"
+        "10News.com",
+        "Al Jazeera",
+        "Arizona Daily Sun",
+        "Bloomberg.com",
+        "Brattleboro Reformer",
+        "CBS News",
+        "Club of Mozambique",
+        "DailyTimes.com"
       ],
-      "news_24h": 34,
-      "news_6h": 19,
+      "news_24h": 65,
+      "news_6h": 26,
       "headlines": [
         {
-          "t": "Korea Investment Corp. Pre-Donates 100 Million Won for Disaster Relief - Seoul Economic Daily",
-          "s": "Seoul Economic Daily",
-          "age_h": 0.8
+          "t": "Inland and Coastal Flooding - Diocese of Norwich",
+          "s": "Diocese of Norwich",
+          "age_h": 0.2
         },
         {
-          "t": "60% of housing for Japan’s Noto Earthquake victims at risk of flooding, other disasters - Asia News Network",
-          "s": "Asia News Network",
-          "age_h": 0.8
+          "t": "Coastal flood advisory affecting Southwestern Humboldt and Coastal Mendocino until Monday morning - Sacramento Bee",
+          "s": "Sacramento Bee",
+          "age_h": 0.2
         },
         {
-          "t": "Kentucky Baptist Disaster Relief thinking inside the box with new ministry - Kentucky Today",
-          "s": "Kentucky Today",
-          "age_h": 0.8
+          "t": "Cloud seeding used to protect Indonesian communities from flood risks - Latest news from Azerbaijan",
+          "s": "Latest news from Azerbaijan",
+          "age_h": 0.5
         },
         {
-          "t": "Investigating the Chargers Disaster? Don't Forget the Zion Johnson Mistake - Sports Illustrated",
-          "s": "Sports Illustrated",
-          "age_h": 1.8
+          "t": "You could be buying a flooded car without knowing it after Palm Beach County floods - WPEC",
+          "s": "WPEC",
+          "age_h": 0.6
         },
         {
-          "t": "Patriots Playoff Odds Get Huge Boost After AFC North Disaster - Yahoo Sports",
-          "s": "Yahoo Sports",
-          "age_h": 4.2
+          "t": "Why India Point Park needs more than a stone wall to hold back the sea - The Providence Journal",
+          "s": "The Providence Journal",
+          "age_h": 0.7
         },
         {
-          "t": "Pochettino says Man United’s Premier League position is a ‘disaster’ - WTOP News",
-          "s": "WTOP News",
-          "age_h": 4.5
+          "t": "King tides raise flooding, erosion concerns along San Diego County coast - 10News.com",
+          "s": "10News.com",
+          "age_h": 1.1
         }
       ]
     },
     {
-      "seed": "أنقذ",
+      "seed": "طائرة",
       "lang": "ar",
-      "score": 46.6,
-      "velocity": 13.5,
-      "outlier": 4.4,
-      "acceleration": 16.7,
+      "score": 66.6,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 7.1,
       "cross_platform": 0,
-      "fit": 12.0,
+      "fit": 9.5,
       "strong": [
-        "أنقذ",
-        "إنقاذ",
-        "سفينة"
+        "سفينة",
+        "طائرة"
+      ],
+      "weak": [
+        "لغز"
+      ],
+      "reject_hits": [
+        "مباراة"
+      ],
+      "sources_n": 23,
+      "sources": [
+        "Anadolu Ajansı",
+        "CNN Arabic",
+        "FilGoal",
+        "Howl.link",
+        "Reuters",
+        "elghad.news",
+        "i24NEWS",
+        "إرم نيوز"
+      ],
+      "news_24h": 35,
+      "news_6h": 10,
+      "headlines": [
+        {
+          "t": "8 ساعات على أرض المطار.. مسافرة تروي ما حدث لها ولقطتها داخل طائرة - CNN Arabic",
+          "s": "CNN Arabic",
+          "age_h": 0.3
+        },
+        {
+          "t": "كرة الطائرة.. مواجهات قوية في انطلاق دوري السوبر الممتاز للسيدات - المصري اليوم",
+          "s": "المصري اليوم",
+          "age_h": 0.4
+        },
+        {
+          "t": "خرق أمني في مطار بن غوريون.. متسلل يتجاوز التفتيش ويصعد إلى طائرة - إرم نيوز",
+          "s": "إرم نيوز",
+          "age_h": 0.4
+        },
+        {
+          "t": "أبوظبي تعزِّز الخدمات اللوجستية في قطاع الرعاية الصحية باستخدام الطائرات بدون طيار لنقل العينات الطبية - مكتب أبوظبي الإعلامي",
+          "s": "مكتب أبوظبي الإعلامي",
+          "age_h": 3.0
+        },
+        {
+          "t": "كييف تعلن تحييد آلاف المسيّرات الروسية خلال أسبوع.. واعتراض 80% من طائرات «شاهد» النفاثة - صحيفة الحدث",
+          "s": "صحيفة الحدث",
+          "age_h": 3.1
+        },
+        {
+          "t": "الاتحاد للشحن تضم «إيرباص A330-200P2F» إلى أسطولها - صحيفة الخليج",
+          "s": "صحيفة الخليج",
+          "age_h": 3.1
+        }
+      ]
+    },
+    {
+      "seed": "shipwreck",
+      "lang": "en",
+      "score": 62.5,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 4.5,
+      "cross_platform": 0,
+      "fit": 8.0,
+      "strong": [
+        "rescue",
+        "shipwreck"
       ],
       "weak": [],
       "reject_hits": [
-        "مات"
+        "death"
       ],
-      "sources_n": 2,
+      "sources_n": 22,
       "sources": [
-        "جريدة القدس",
-        "صدى البلد"
+        "97.9 WGRD",
+        "Archaeology Magazine",
+        "Bradenton Herald",
+        "Corvallis Gazette-Times",
+        "EU Today",
+        "Facebook",
+        "Goa Chronicle",
+        "Hickory Daily Record"
       ],
-      "news_24h": 3,
-      "news_6h": 2,
+      "news_24h": 22,
+      "news_6h": 4,
       "headlines": [
         {
-          "t": "هشام حنفي: جماهير الأهلي راضية عن نتائج قمصان.. وشوبير أنقذ الفريق أمام الرجاء - صدى البلد",
-          "s": "صدى البلد",
-          "age_h": 0.9
+          "t": "A beach full of cigarettes: Viral Oman video sparks concern on Hormuz shipwreck - watch - The Times of India",
+          "s": "The Times of India",
+          "age_h": 0.1
         },
         {
-          "t": "شبانة: شوبير أنقذ الأهلي أمام الرجاء.. وإمام عاشور أصبح فريسة للسوشيال ميديا - صدى البلد",
-          "s": "صدى البلد",
-          "age_h": 3.7
+          "t": "Volusia shipwreck that became literature - Bradenton Herald",
+          "s": "Bradenton Herald",
+          "age_h": 1.7
         },
         {
-          "t": "وثائق السنوار تكشف كيف أنقذ الاحتلال وقطر حكم حماس من الانهيار - جريدة القدس",
-          "s": "جريدة القدس",
-          "age_h": 12.8
+          "t": "Lampedusa Shipwreck Renews Debate Over Europe’s Mediterranean Migration Policy - EU Today",
+          "s": "EU Today",
+          "age_h": 3.9
         },
         {
-          "t": "أنقذ حياة منافسه.. مانيما يشكر حارس شباب بلوزداد ويهاجم الحكم - قناة ومنصة المشهد - أخبار العالم اليوم",
-          "s": "قناة ومنصة المشهد - أخبار العالم اليوم",
-          "age_h": 35.7
+          "t": "Pope mourns Lampedusa shipwreck victims as rescuers assess who may be missing - Goa Chronicle",
+          "s": "Goa Chronicle",
+          "age_h": 5.4
         },
         {
-          "t": "3249 سيارة و12 ألف مسعف.. تفاصيل استعدادات هيئة الإسعاف للطوارئ في مصر - المصري اليوم",
-          "s": "المصري اليوم",
-          "age_h": 37.4
+          "t": "Pope Leo XIV expresses sorrow over Lampedusa Shipwreck - Myanmar International TV",
+          "s": "Myanmar International TV",
+          "age_h": 6.5
         },
         {
-          "t": "أنقذ حياة لاعب.. مانيما يونيون يشكر حارس شباب بلوزداد بعد موقفه البطولي - صدى البلد",
-          "s": "صدى البلد",
-          "age_h": 37.8
+          "t": "Italy’s Lampedusa mourns after migrant shipwreck kills at least 19 people - Modern Ghana",
+          "s": "Modern Ghana",
+          "age_h": 7.5
         }
       ]
     }
