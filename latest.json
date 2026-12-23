@@ -1,6 +1,6 @@
 {
-  "run_at_utc": "2026-12-23T08:38:49.821170+00:00",
-  "elapsed_s": 2.3,
+  "run_at_utc": "2026-12-23T17:09:53.672311+00:00",
+  "elapsed_s": 2.9,
   "source_status": {
     "trends_eg": "stale",
     "trends_us": "stale",
@@ -18,139 +18,201 @@
   "passed_filter": 21,
   "top": [
     {
-      "seed": "كارثة",
-      "lang": "ar",
-      "score": 73.0,
+      "seed": "flood",
+      "lang": "en",
+      "score": 73.2,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 8.0,
+      "acceleration": 16.2,
       "cross_platform": 0,
-      "fit": 15,
+      "fit": 7.0,
       "strong": [
-        "كارثة",
-        "انفجار",
-        "انهيار",
-        "الأنقاض"
+        "flood"
       ],
       "weak": [
-        "ضحايا"
+        "mystery",
+        "storm"
       ],
       "reject_hits": [],
-      "sources_n": 25,
+      "sources_n": 75,
       "sources": [
-        "ARABNEWS24.CA",
-        "CNN Arabic",
-        "Elaph",
-        "Reuters",
-        "annahar.com",
-        "آخر خبر",
-        "البوابة نيوز",
-        "الديار"
+        "6abc Philadelphia",
+        "828 News Now",
+        "ABC30 Fresno",
+        "ABC7 Bay Area",
+        "Abridged by PBS KVIE",
+        "Around Prague",
+        "Bradenton Herald",
+        "CBS News"
       ],
-      "news_24h": 28,
-      "news_6h": 9,
+      "news_24h": 94,
+      "news_6h": 61,
       "headlines": [
         {
-          "t": "لجنة طوارئ الشتاء في غزة تحذر من كارثة محتملة وتطالب بتدخل دولي عاجل وإدخال 100 ألف كرفان - بوابة الشروق",
-          "s": "بوابة الشروق",
+          "t": "AccuWeather Forecast: Cold with coastal flood advisory ahead of storm arriving Christmas Eve - ABC7 Bay Area",
+          "s": "ABC7 Bay Area",
           "age_h": 0.1
         },
         {
-          "t": "غزة تواجه كارثة شتوية حتى مارس.. ومطالب بـ100 ألف كرفان عاجل - المركز الفلسطيني للإعلام",
-          "s": "المركز الفلسطيني للإعلام",
+          "t": "Live updates: Tornado, flood watches issued for Florida Panhandle - Tallahassee Democrat",
+          "s": "Tallahassee Democrat",
+          "age_h": 0.1
+        },
+        {
+          "t": "NJ declares State of Emergency ahead of Christmas Eve storm in Philadelphia region | Live updates - 6abc Philadelphia",
+          "s": "6abc Philadelphia",
+          "age_h": 0.2
+        },
+        {
+          "t": "State offers up to $50k over market value for flood-prone homes - The Long Island Advance",
+          "s": "The Long Island Advance",
           "age_h": 0.3
         },
         {
-          "t": "تعثر انتشال جثامين ضحايا انفجار منجم فحم بالهند بسبب غمر مياه للأنفاق - Reuters",
-          "s": "Reuters",
-          "age_h": 0.8
+          "t": "Delaware weather forecast calls for flooding, 50-mph wind gusts - Delawareonline.com",
+          "s": "Delawareonline.com",
+          "age_h": 0.3
         },
         {
-          "t": "تحذيرات من كارثة شتوية في غزة ومطالب بإدخال 100 ألف كرفان - الرسالة نت",
-          "s": "الرسالة نت",
-          "age_h": 1.6
-        },
-        {
-          "t": "طوارئ الشتاء تحذر من كارثة إنسانية وتطالب بإدخال 100 ألف كرفان - وكالة الرأي الفلسطينية -",
-          "s": "وكالة الرأي الفلسطينية -",
-          "age_h": 1.7
-        },
-        {
-          "t": "كارثة في بيرو.. انهيار أرضي مخيف يُسقط عشرات القتلى - CNN Arabic",
-          "s": "CNN Arabic",
-          "age_h": 3.0
+          "t": "Flood advisory affecting Lexington and Richland counties until 1 a.m. Monday - Hilton Head Island Packet",
+          "s": "Hilton Head Island Packet",
+          "age_h": 0.4
         }
       ]
     },
     {
-      "seed": "زلزال",
+      "seed": "حريق",
       "lang": "ar",
-      "score": 70.0,
+      "score": 71.6,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 8.0,
+      "acceleration": 9.6,
       "cross_platform": 0,
       "fit": 12.0,
       "strong": [
-        "زلزال",
-        "انهيار",
-        "الأنقاض"
+        "حريق",
+        "انفجار",
+        "سفينة"
       ],
       "weak": [],
       "reject_hits": [],
-      "sources_n": 17,
+      "sources_n": 28,
       "sources": [
-        "annahar.com",
-        "https://www.sabanew.net/",
-        "إرم نيوز",
-        "الإخبارية نت",
-        "الجزيرة نت",
-        "الشرق الأوسط",
-        "العربية",
-        "العين الإخبارية"
+        "Anadolu Ajansı",
+        "CNN Arabic",
+        "Facebook",
+        "Howl.link",
+        "Masrawy",
+        "PANET",
+        "Tasnim",
+        "أهل مصر"
       ],
-      "news_24h": 28,
-      "news_6h": 9,
+      "news_24h": 57,
+      "news_6h": 22,
       "headlines": [
         {
-          "t": "زلزال بقوة 3.6 درجة قبالة ساحل جزيرة ليسبوس اليونانية - اليوم السابع",
-          "s": "اليوم السابع",
+          "t": "الجيش الايراني: حرائق ناقلات النفط والسفن المخالفة في مضيق هرمز لا تنتهي - Tasnim",
+          "s": "Tasnim",
+          "age_h": 0.1
+        },
+        {
+          "t": "حرائق في 7 ناقلات نفط وغاز.. ماذا أعلن الجيش الإيراني بشأن مضيق هرمز؟ - CNN Arabic",
+          "s": "CNN Arabic",
+          "age_h": 0.1
+        },
+        {
+          "t": "في 3 محافظات.. اعتقال شرطي بتهمة التهريب وإحباط محاولة انتحار وحريق سوق - شفق نيوز",
+          "s": "شفق نيوز",
           "age_h": 0.3
         },
         {
-          "t": "زلزال بقوة 3.6 درجة يضرب كوريا الجنوبية والحكومة تفعل نظام الاستجابة للطوارئ - اليوم السابع",
-          "s": "اليوم السابع",
-          "age_h": 0.5
+          "t": "انتظرا 4 سنوات لتحقيق حلم الإنجاب .. حريق ينهي حياة 3 توائم ويطفئ فرحة أبويهم في مصر - زاد الاردن الاخباري",
+          "s": "زاد الاردن الاخباري",
+          "age_h": 0.4
         },
         {
-          "t": "زلزال أيسلندا يضرب بركانا وسط البلاد.. هل يسبب ثورانا؟ - الوطن",
-          "s": "الوطن",
-          "age_h": 2.1
+          "t": "إصابة زوجين بحروق إثر حريق شقة سكنية بسبب ماس كهربائي في أسيوط - Masrawy",
+          "s": "Masrawy",
+          "age_h": 0.9
         },
         {
-          "t": "زلزال في أيسلندا دون تسجيل خسائر بشرية أو مادية - الإخبارية نت",
-          "s": "الإخبارية نت",
-          "age_h": 3.3
-        },
-        {
-          "t": "عاجل| زلزال بقوة 3.6 درجة على مقياس ريختر يضرب غربي كوريا الجنوبية - الوطن",
-          "s": "الوطن",
-          "age_h": 3.3
-        },
-        {
-          "t": "صباح 'النهار': تداعيات زلزال طارق البيطار القضائي... إيران تتصدّر لقاء ترامب وآيزنكوت وهل اقترب الحسم في كوبا؟ - annahar.com",
-          "s": "annahar.com",
-          "age_h": 3.6
+          "t": "حريق يلتهم محتويات شقة سكنية ومحل تجاري بطنطا.. 3 سيارات لإطفاء النيران - المصري اليوم",
+          "s": "المصري اليوم",
+          "age_h": 1.1
         }
       ]
     },
     {
-      "seed": "trapped",
-      "lang": "en",
-      "score": 69.8,
+      "seed": "عالق",
+      "lang": "ar",
+      "score": 70.9,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 6.2,
+      "acceleration": 5.9,
+      "cross_platform": 0,
+      "fit": 15,
+      "strong": [
+        "زلزال",
+        "انهيار",
+        "عالق",
+        "الأنقاض",
+        "إنقاذ"
+      ],
+      "weak": [],
+      "reject_hits": [],
+      "sources_n": 15,
+      "sources": [
+        "Elnashra",
+        "Lebanon Debate",
+        "SWI swissinfo.ch",
+        "XTB.com",
+        "https://www.internews.dz/",
+        "rudawarabia.net",
+        "اخبارك نت",
+        "الشرق"
+      ],
+      "news_24h": 17,
+      "news_6h": 4,
+      "headlines": [
+        {
+          "t": "أمّ سورية وطفلتها عالقتان في مطار ميونيخ منذ أسابيع وإجراءات اللجوء على المحك - SWI swissinfo.ch",
+          "s": "SWI swissinfo.ch",
+          "age_h": 2.6
+        },
+        {
+          "t": "عالق في بئر بعمق 80 متراً... الجزائر تسابق الزمن لإنقاذ الطفل أيوب - الشرق الأوسط",
+          "s": "الشرق الأوسط",
+          "age_h": 2.7
+        },
+        {
+          "t": "بعد فيضانات مميتة.. 35 عاملا عالقون بمنجم ذهب في بوليفيا - العين الإخبارية",
+          "s": "العين الإخبارية",
+          "age_h": 3.4
+        },
+        {
+          "t": "رويترز: نحو 4 آلاف قاصر غير مصحوبين بذويهم عالقون بسبتة - المراكشية",
+          "s": "المراكشية",
+          "age_h": 5.2
+        },
+        {
+          "t": "الجديد: عالقون في مطار بيروت ينتظرون إعادة فتح الطريق للتمكّن من مغادرته - Elnashra",
+          "s": "Elnashra",
+          "age_h": 6.8
+        },
+        {
+          "t": "وفاة امرأة وإجلاء 9 عالقين بسبب التقلبات الجوية في عدة ولايات - بركة نيوز",
+          "s": "بركة نيوز",
+          "age_h": 7.3
+        }
+      ]
+    },
+    {
+      "seed": "rescue",
+      "lang": "en",
+      "score": 70.6,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 7.1,
       "cross_platform": 0,
       "fit": 13.5,
       "strong": [
@@ -162,253 +224,122 @@
         "crash"
       ],
       "reject_hits": [],
-      "sources_n": 28,
+      "sources_n": 76,
       "sources": [
-        "AOL.com",
+        "10News.com",
+        "ABC7 Los Angeles",
+        "ABC7 New York",
+        "Action News Jax",
         "BBC",
-        "FOX 10 Phoenix",
-        "GovCon Wire",
-        "Gulf News",
-        "Hoodline",
-        "KEZI",
-        "KGNS"
+        "Baptist Press",
+        "Bellingham Herald",
+        "CBS News"
       ],
-      "news_24h": 32,
-      "news_6h": 8,
+      "news_24h": 84,
+      "news_6h": 24,
       "headlines": [
         {
-          "t": "NY DOL Issues Guidance Regarding New York’s Trapped At Work Act - Legal 500",
-          "s": "Legal 500",
-          "age_h": 0.3
+          "t": "Emergency crews rescue man who fell out of a tree - WCAX",
+          "s": "WCAX",
+          "age_h": 0.4
         },
         {
-          "t": "Lauderdale County employee flown to hospital after getting trapped in hydraulic door - WAFF",
-          "s": "WAFF",
-          "age_h": 3.5
+          "t": "State officials rescue victims of human trafficking from Felipe Carrillo Puerto - Riviera Maya News",
+          "s": "Riviera Maya News",
+          "age_h": 0.7
         },
         {
-          "t": "Clallam Co. woman survives 2 days trapped in her car from snowstorm; 2 dogs rescued - KIRO 7 News Seattle",
-          "s": "KIRO 7 News Seattle",
-          "age_h": 3.6
-        },
-        {
-          "t": "Oregon law enforcement rescues man who was trapped under vehicle for nearly an hour - KTVB",
-          "s": "KTVB",
-          "age_h": 3.7
-        },
-        {
-          "t": "Man hospitalized after being hit by vehicle, trapped underneath on County Road 2 - WSBT",
-          "s": "WSBT",
-          "age_h": 3.8
-        },
-        {
-          "t": "DoubleTree recovery continues as cars remain trapped, streets stay closed and lawsuit grows - KGNS",
-          "s": "KGNS",
-          "age_h": 3.8
-        }
-      ]
-    },
-    {
-      "seed": "عالق",
-      "lang": "ar",
-      "score": 68.0,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 3.0,
-      "cross_platform": 0,
-      "fit": 15,
-      "strong": [
-        "زلزال",
-        "حريق",
-        "انهيار",
-        "عالق",
-        "الأنقاض"
-      ],
-      "weak": [],
-      "reject_hits": [],
-      "sources_n": 23,
-      "sources": [
-        "Akhbarona",
-        "Anbaetv",
-        "DW.com",
-        "Kechpresse",
-        "Lebanon Debate",
-        "Mosaique FM",
-        "lemaroc35.ma",
-        "rudawarabia.net"
-      ],
-      "news_24h": 25,
-      "news_6h": 3,
-      "headlines": [
-        {
-          "t": "مسافرون عالقون بطريق مطار بيروت.. وحريق بساحة الشهداء - اخبارك نت",
-          "s": "اخبارك نت",
+          "t": "Three Hurt After Hitting the Ground During Zugspitze Helicopter Rescue - Teton Gravity Research",
+          "s": "Teton Gravity Research",
           "age_h": 0.9
         },
         {
-          "t": "أم سورية وطفلتها عالقتان منذ أسابيع بمطار ميونيخ.. ما قصتهما؟ - الشرق الأوسط",
-          "s": "الشرق الأوسط",
-          "age_h": 1.2
+          "t": "Chopper6 is on the scene of an overturned boat in the Florida Everglades.\n\nTwo people were seen stranded on top of the boat as it floated in the murky waters of the Everglades.\n\n#florida #boat #everglades #chopper - Facebook",
+          "s": "Facebook",
+          "age_h": 0.9
         },
         {
-          "t": "المسافرون عالقون... والمتظاهرون يحتفلون على طريق المطار! (فيديو) - Lebanon Debate",
-          "s": "Lebanon Debate",
-          "age_h": 2.1
+          "t": "Bremerton teen rescued after climbing 60 feet up tree to save her cat - MyNorthwest.com",
+          "s": "MyNorthwest.com",
+          "age_h": 1.0
         },
         {
-          "t": "4000 قاصر عالقون في سبتة بعد موجة العبور الجماعي – مجتمع - Anbaetv",
-          "s": "Anbaetv",
-          "age_h": 12.1
-        },
-        {
-          "t": "كوردية من روجآفا وابنتها عالقتان في مطار ميونخ - rudawarabia.net",
-          "s": "rudawarabia.net",
-          "age_h": 12.4
-        },
-        {
-          "t": "سفارة الجزائر بتونس تدعو مناصري مولودية الجزائر العالقين إلى التواصل معها - الحياة",
-          "s": "الحياة",
-          "age_h": 12.9
+          "t": "Attempted murder charge after woman's river rescue - Yahoo",
+          "s": "Yahoo",
+          "age_h": 1.1
         }
       ]
     },
     {
-      "seed": "إنقاذ",
+      "seed": "عاصفة",
       "lang": "ar",
-      "score": 67.8,
+      "score": 70.5,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 2.8,
-      "cross_platform": 0,
-      "fit": 15,
-      "strong": [
-        "زلزال",
-        "انفجار",
-        "الأنقاض",
-        "إنقاذ"
-      ],
-      "weak": [
-        "مفقود",
-        "سقوط",
-        "ضحايا"
-      ],
-      "reject_hits": [],
-      "sources_n": 24,
-      "sources": [
-        "Al Akhbar",
-        "CNN Arabic",
-        "InfoMigrants",
-        "Masrawy",
-        "آخر خبر",
-        "إرم نيوز",
-        "البوابة نيوز",
-        "الشرق رياضة"
-      ],
-      "news_24h": 36,
-      "news_6h": 4,
-      "headlines": [
-        {
-          "t": "ليلة الوجع في ترعة المريوطية.. ساعات من البحث عن ضحايا الميكروباص الغارق والأحزان تتجدد مع انتشال الجثامين - صدى البلد",
-          "s": "صدى البلد",
-          "age_h": 0.2
-        },
-        {
-          "t": "تركيا.. اعتقال 6 أشخاص على خلفية انهيار مبنى في قونية - جريدة زمان التركية",
-          "s": "جريدة زمان التركية",
-          "age_h": 0.4
-        },
-        {
-          "t": "بطارية داخل أمعائها كادت تودي بحياتها.. إنقاذ طفلة بعملية طارئة في بابل - المعلومة",
-          "s": "المعلومة",
-          "age_h": 1.2
-        },
-        {
-          "t": "من قلب المجرى المائي إلى أيدي الإسعاف: إنقاذ طفل محاصر في هكاري - نيو ترك بوست",
-          "s": "نيو ترك بوست",
-          "age_h": 2.0
-        },
-        {
-          "t": "سكولز يقترح على مانشستر يونايتد ضم \"العجوز\" للهروب من الهبوط - الشرق رياضة",
-          "s": "الشرق رياضة",
-          "age_h": 10.4
-        },
-        {
-          "t": "انتشال ميكروباص ترامكو من ترعة المريوطية وإنقاذ 6 ركاب.. والبحث عن السائق - بوابة دار الهلال",
-          "s": "بوابة دار الهلال",
-          "age_h": 10.5
-        }
-      ]
-    },
-    {
-      "seed": "flood",
-      "lang": "en",
-      "score": 67.5,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 8.0,
+      "acceleration": 11.0,
       "cross_platform": 0,
       "fit": 9.5,
       "strong": [
-        "flood",
-        "trapped"
+        "كارثة",
+        "عاصفة"
       ],
       "weak": [
-        "storm"
+        "مفقود"
       ],
       "reject_hits": [],
-      "sources_n": 69,
+      "sources_n": 22,
       "sources": [
-        "10News.com",
-        "ABC30 Fresno",
-        "Around Prague",
-        "Bushwick Daily",
-        "CBS News",
-        "CT Insider",
-        "California State Portal | CA.gov",
-        "Centralmaine.com"
+        "Anadolu Ajansı",
+        "Argaam",
+        "Radio-Canada",
+        "Tourism Daily News",
+        "aljadeed",
+        "arabcanadanews.ca",
+        "https://alsaudi.news/",
+        "winwin"
       ],
-      "news_24h": 91,
-      "news_6h": 29,
+      "news_24h": 25,
+      "news_6h": 11,
       "headlines": [
         {
-          "t": "LIST: New Orleans roads reporting street flooding - WDSU",
-          "s": "WDSU",
+          "t": "ارتدوا الكمامات.. 4 نصائح من مركز «تغير المناخ» عبر الراديو 9090 لمواجهة تلوث الهواء - مبتدا",
+          "s": "مبتدا",
           "age_h": 0.4
         },
         {
-          "t": "Westport under flood watch: Heavy rain, strong winds expected Christmas Eve - Westport Journal",
-          "s": "Westport Journal",
-          "age_h": 0.6
+          "t": "باراجواي تنشر قوات من الجيش للمساعدة في عمليات الإجلاء والإنقاذ بعد إعلان \"كارثة مناخية\" جراء العواصف والفيضان - بوابة دار الهلال",
+          "s": "بوابة دار الهلال",
+          "age_h": 0.9
         },
         {
-          "t": "Street flooding reported across New Orleans after heavy rainfall - WWLTV.com",
-          "s": "WWLTV.com",
-          "age_h": 1.1
-        },
-        {
-          "t": "Coastal flood advisory in place for Crystal Coast until early Friday morning - Raleigh News & Observer",
-          "s": "Raleigh News & Observer",
-          "age_h": 1.2
-        },
-        {
-          "t": "Coastal flood advisory affecting Eastern North Carolina until Friday morning - Raleigh News & Observer",
-          "s": "Raleigh News & Observer",
+          "t": "ليست عاصفة ترابية.. ما سبب ظهور الأتربة العالقة في سماء القاهرة؟ - الوطن",
+          "s": "الوطن",
           "age_h": 1.3
         },
         {
-          "t": "Coastal Flood Warning, High Surf Warning: Douglas, Coos, Curry Dec. 24 - That Oregon Life",
-          "s": "That Oregon Life",
-          "age_h": 1.7
+          "t": "أمواج وعواصف تنبش تاريخ ليبيا.. كنوز أثرية تخرج من تحت الرمال (صور) - إرم نيوز",
+          "s": "إرم نيوز",
+          "age_h": 3.0
+        },
+        {
+          "t": "العواصف الشتوية في كندا تهدد حركة السفر خلال عطلة عيد الميلاد وتحذيرات من اضطرابات الطرق والعبارات - arabcanadanews.ca",
+          "s": "arabcanadanews.ca",
+          "age_h": 3.0
+        },
+        {
+          "t": "عاصفة تضرب لوس أنجلوس وتهدد حركة السياحة والسفر وتخلي المناطق السياحية - Tourism Daily News",
+          "s": "Tourism Daily News",
+          "age_h": 3.7
         }
       ]
     },
     {
       "seed": "غرق",
       "lang": "ar",
-      "score": 67.4,
+      "score": 70.1,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 3.9,
+      "acceleration": 6.6,
       "cross_platform": 0,
       "fit": 13.5,
       "strong": [
@@ -420,111 +351,180 @@
         "ضحايا"
       ],
       "reject_hits": [],
-      "sources_n": 16,
+      "sources_n": 13,
       "sources": [
         "Afghanistan International",
-        "Masrawy",
-        "Reuters",
+        "InfoMigrants",
+        "أهل مصر",
         "الإمارات اليوم",
+        "الجزيرة نت",
         "الرسالة نت",
         "الشرق الأوسط",
-        "المصدر أونلاين",
-        "المهرية نت"
+        "المصدر أونلاين"
       ],
       "news_24h": 19,
-      "news_6h": 3,
+      "news_6h": 5,
       "headlines": [
         {
-          "t": "السفارة اليمنية في تركيا توضح ملابسات غرق قارب مهاجرين وتكشف عن فقدان يمنيين اثنين ونجاة 17 آخرين - المصدر أونلاين",
-          "s": "المصدر أونلاين",
-          "age_h": 0.7
+          "t": "«الغطاسين قالوا مش في المية».. 50 يومًا من البحث عن صغيرين اختفيا بعد غرق ثالث في المريوطية (معايشة) - المصري اليوم",
+          "s": "المصري اليوم",
+          "age_h": 0.3
         },
         {
-          "t": "بعد غرق خيام النازحين.. التهاب السحايا يهدد حياة رضع غزة - الرسالة نت",
-          "s": "الرسالة نت",
-          "age_h": 1.8
-        },
-        {
-          "t": "أخبار وتقارير - السفارة اليمنية في أنقرة تكشف تفاصيل غرق قارب مهاجرين قبالة إزمير وتعلن موعد الإفراج عن الناجين - عدن الغد",
+          "t": "المهجر اليمني - تحرك دبلوماسي يمني في إزمير لمتابعة ملف ضحايا غرق قارب المهاجرين والبحث عن المفقودين - عدن الغد",
           "s": "عدن الغد",
-          "age_h": 3.1
+          "age_h": 0.5
         },
         {
-          "t": "إلزام بائع مركبة بردّ 145 ألف درهم لعدم إبلاغ المشتري بتعرّضها للغرق - الإمارات اليوم",
-          "s": "الإمارات اليوم",
-          "age_h": 8.6
+          "t": "نازحون فلسطينيون يشكرون فخامة الرئيس السيسى: مصر أرسلت شاحنات لنقلنا بعد غرق خيامنا.. فيديو - اليوم السابع",
+          "s": "اليوم السابع",
+          "age_h": 0.5
         },
         {
-          "t": "النيابة التركية تطالب بالسجن المؤبد 11 مرة لكل متهم في قضية غرق 19 مهاجراً أفغانياً - Afghanistan International",
-          "s": "Afghanistan International",
-          "age_h": 8.6
+          "t": "جزيرة لامبيدوزا: حصيلة غرق قارب مهاجرين ترتفع إلى 21 ضحية وسط استمرار البحث عن مفقودين - InfoMigrants",
+          "s": "InfoMigrants",
+          "age_h": 3.6
         },
         {
-          "t": "وفاة يمني وفقدان اثنين ونجاة 17 آخرين في غرق قارب مهاجرين قبالة ترا - المهرية نت",
-          "s": "المهرية نت",
-          "age_h": 10.8
+          "t": "جزيرة لامبيدوزا: حصيلة غرق قارب مهاجرين ترتفع إلى 20 ضحية وسط استمرار البحث عن مفقودين - InfoMigrants",
+          "s": "InfoMigrants",
+          "age_h": 5.1
+        },
+        {
+          "t": "6 آلاف رضيع مهددين.. زاهر الوحيدي: البرد بيقتل أطفال غزة والخيام غرقت بالنازحين|فيديو - جريدة الطريق",
+          "s": "جريدة الطريق",
+          "age_h": 6.1
         }
       ]
     },
     {
-      "seed": "فيضان",
+      "seed": "إنقاذ",
       "lang": "ar",
-      "score": 66.2,
+      "score": 69.5,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 10.7,
+      "acceleration": 4.5,
       "cross_platform": 0,
-      "fit": 5.5,
+      "fit": 15,
       "strong": [
-        "كارثة"
+        "كارثة",
+        "زلزال",
+        "انفجار",
+        "انهيار",
+        "الأنقاض",
+        "إنقاذ",
+        "انقاذ"
       ],
       "weak": [
+        "مفقود",
+        "سقوط",
         "ضحايا"
       ],
       "reject_hits": [],
-      "sources_n": 13,
+      "sources_n": 24,
       "sources": [
-        "ANHA",
-        "Anadolu Ajansı",
-        "Radio-Canada",
-        "Sharjah24",
-        "UN News",
+        "Al Akhbar",
+        "Howl.link",
+        "Masrawy",
         "Vietnam.vn",
+        "winwin",
+        "إذاعة الكاف",
         "إرم نيوز",
-        "الشرق"
+        "البوابة نيوز"
       ],
-      "news_24h": 14,
-      "news_6h": 6,
+      "news_24h": 39,
+      "news_6h": 7,
       "headlines": [
         {
-          "t": "ارتفاع حصيلة ضحايا الانهيار الأرضى فى بيرو إلى 31 قتيلاً وأكثر من 100 مصاب - اليوم السابع",
-          "s": "اليوم السابع",
-          "age_h": 0.3
+          "t": "بِ المحليات - إنقاذ شخصين سقطا عن سقالة - Howl.link",
+          "s": "Howl.link",
+          "age_h": 0.1
         },
         {
-          "t": "الأرصاد العالمية تحذّر من استمرار موجات الحر والجفاف والفيضانات حول العالم حتى 2027 - ANHA",
-          "s": "ANHA",
-          "age_h": 1.6
+          "t": "(1) المركزية | بالصور: إنقاذ شخصين سقطا عن سقالة في عين المريسة - المركزية",
+          "s": "المركزية",
+          "age_h": 0.6
         },
         {
-          "t": "احتجاز 35 عاملًا داخل منجم ذهب في بوليفيا جراء الفيضانات - صحيفة سويفت نيوز",
-          "s": "صحيفة سويفت نيوز",
-          "age_h": 1.8
+          "t": "انقاذ مصابَين سقطا من علوّ في عين المريسة – بيروت (بالصور) | AlMada - أخبار لبنان والعالم - Howl.link",
+          "s": "Howl.link",
+          "age_h": 0.8
         },
         {
-          "t": "إعادة فتح نحو 98% من دور العبادة والمدارس الدينية المتضررة من الفيضانات في سومطرة - بوابة الشروق",
-          "s": "بوابة الشروق",
+          "t": "باراجواي تنشر قوات من الجيش للمساعدة في عمليات الإجلاء والإنقاذ بعد إعلان \"كارثة مناخية\" جراء العواصف والفيضان - بوابة دار الهلال",
+          "s": "بوابة دار الهلال",
+          "age_h": 0.9
+        },
+        {
+          "t": "نشرة الرابعة | اليمن.. منحة سعودية جديدة وعائلات تناشد إنقاذ أطفالها من \"التجنيد الحوثي\" - العربية",
+          "s": "العربية",
           "age_h": 2.0
         },
         {
-          "t": "انهيار أرضي في البيرو يطمر مركبات ويسفر عن وفاة 31 شخصاً - Sharjah24",
-          "s": "Sharjah24",
-          "age_h": 2.2
+          "t": "بعد إنقاذ 11 طفلا.. حبس أفراد عصابة تستغل الأحداث في التسول بالجيزة - بوابة الأهرام",
+          "s": "بوابة الأهرام",
+          "age_h": 3.4
+        }
+      ]
+    },
+    {
+      "seed": "earthquake",
+      "lang": "en",
+      "score": 69.2,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 11.2,
+      "cross_platform": 0,
+      "fit": 8.0,
+      "strong": [
+        "earthquake",
+        "fire"
+      ],
+      "weak": [],
+      "reject_hits": [],
+      "sources_n": 46,
+      "sources": [
+        "ABC7 Bay Area",
+        "ABC7 New York",
+        "Bioengineer.org",
+        "CBS News",
+        "DailyVoice.com",
+        "Eos",
+        "FOX 5 New York",
+        "FOX Weather"
+      ],
+      "news_24h": 60,
+      "news_6h": 27,
+      "headlines": [
+        {
+          "t": "Did you feel it? Magnitude 2.4 earthquake detected in New York overnight - News12 | New Jersey",
+          "s": "News12 | New Jersey",
+          "age_h": 0.3
         },
         {
-          "t": "فيضانات في بوليفيا تودي بحياة أربعة أشخاص وتحاصر 35 عاملاً داخل منجم - سانا",
-          "s": "سانا",
-          "age_h": 3.3
+          "t": "California students must prepare to assure their safety during a major earthquake - VNHS Mirror",
+          "s": "VNHS Mirror",
+          "age_h": 0.6
+        },
+        {
+          "t": "San Ramon Earthquake of Magnitude 3.7 Follows Small Quakes - Nature World News",
+          "s": "Nature World News",
+          "age_h": 0.7
+        },
+        {
+          "t": "Did you feel it? Early-morning earthquake in Hudson Valley rattles towns in N.J. - NJ.com",
+          "s": "NJ.com",
+          "age_h": 0.9
+        },
+        {
+          "t": "Latest guidance for travellers after 4.7-magnitude earthquake hits Spain - Newswav",
+          "s": "Newswav",
+          "age_h": 1.1
+        },
+        {
+          "t": "Earthquake's Impact Felt In CT: Did You Feel It?: CT News - Patch",
+          "s": "Patch",
+          "age_h": 1.1
         }
       ]
     }
@@ -533,15 +533,16 @@
     {
       "seed": "انهيار",
       "lang": "ar",
-      "score": 67.7,
+      "score": 70.4,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 8.2,
+      "acceleration": 6.9,
       "cross_platform": 0,
-      "fit": 9.5,
+      "fit": 13.5,
       "strong": [
-        "كارثة",
-        "انهيار"
+        "زلزال",
+        "انهيار",
+        "الأنقاض"
       ],
       "weak": [
         "ضحايا"
@@ -549,189 +550,59 @@
       "reject_hits": [
         "وفاة"
       ],
-      "sources_n": 41,
+      "sources_n": 31,
       "sources": [
-        "25h.app",
-        "ARABNEWS24.CA",
-        "CNN Arabic",
+        "25H",
+        "Hespress",
         "Howl.link",
-        "Kurdistan24",
-        "Nessma TV",
         "Reuters",
-        "Sharjah24"
+        "Sharjah24",
+        "annahar.com",
+        "آخر خبر",
+        "اسلام تايمز"
       ],
-      "news_24h": 46,
-      "news_6h": 15,
+      "news_24h": 40,
+      "news_6h": 11,
       "headlines": [
         {
-          "t": "23 قتيلاً و47 جريحاً في انهيار أرضي جديد جنوبي بيرو - الديار",
-          "s": "الديار",
-          "age_h": 0.2
-        },
-        {
-          "t": "مصرع 23 شخصا وإصابة 100 إثر انهيار أرضي مروع جنوب شرقي بيرو - وكالة سوا الإخبارية",
-          "s": "وكالة سوا الإخبارية",
-          "age_h": 0.3
-        },
-        {
-          "t": "ارتفاع حصيلة ضحايا الانهيار الأرضى فى بيرو إلى 31 قتيلاً وأكثر من 100 مصاب - اليوم السابع",
-          "s": "اليوم السابع",
-          "age_h": 0.3
-        },
-        {
-          "t": "تركيا.. اعتقال 6 أشخاص على خلفية انهيار مبنى في قونية - جريدة زمان التركية",
-          "s": "جريدة زمان التركية",
+          "t": "انهيار مبنى جسرين يكشف مخاطر البناء العشوائي في ريف دمشق - العربي الجديد",
+          "s": "العربي الجديد",
           "age_h": 0.4
         },
         {
-          "t": "طمر مركبات وانهيار طريق.. انزلاق للتربة في بيرو يقتل 31 شخصا - الجزيرة نت",
-          "s": "الجزيرة نت",
-          "age_h": 0.8
+          "t": "بيرو.. ارتفاع عدد ضحايا انهيار أرضي جنوب البلاد إلى 34 وفاة - الشرق",
+          "s": "الشرق",
+          "age_h": 0.7
         },
         {
-          "t": "مصرع 23 شخصاً وإصابة أكثر من 100 آخرين جراء انهيار أرضي في البيرو - İlke Haber Ajansı",
-          "s": "İlke Haber Ajansı",
-          "age_h": 0.8
-        }
-      ]
-    },
-    {
-      "seed": "حريق",
-      "lang": "ar",
-      "score": 62.5,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 3.0,
-      "cross_platform": 0,
-      "fit": 9.5,
-      "strong": [
-        "حريق",
-        "انفجار"
-      ],
-      "weak": [
-        "ضحايا"
-      ],
-      "reject_hits": [
-        "وفاة"
-      ],
-      "sources_n": 27,
-      "sources": [
-        "Anadolu Ajansı",
-        "Facebook",
-        "Howl.link",
-        "Masrawy",
-        "Oz Arab Media",
-        "SBS",
-        "أهل مصر",
-        "اخبارك نت"
-      ],
-      "news_24h": 67,
-      "news_6h": 8,
-      "headlines": [
-        {
-          "t": "السيطرة على حريق سوبر ماركت بقرية الراهب في المنوفية - القاهرة 24",
-          "s": "القاهرة 24",
-          "age_h": 0.0
+          "t": "البحرين أمام خطر انهيار التعايش: البحث عن بدائل سياسية - مرآة البحرين",
+          "s": "مرآة البحرين",
+          "age_h": 1.9
         },
         {
-          "t": "\"البحرية الإيرانية\": حريق في ناقلة نفط ثالثة إثر اصطدامها بلغم بحري شرق مضيق هرمز - البوابة نيوز",
-          "s": "البوابة نيوز",
-          "age_h": 0.1
+          "t": "ارتفاع ضحايا انهيار بيرو إلى 34.. ومركبات مدفونة تحت الأنقاض - عكاظ",
+          "s": "عكاظ",
+          "age_h": 2.0
         },
         {
-          "t": "البحرية الإيرانية: اندلاع حريق في ناقلتي نفط مخالفتين عقب اصطدامها بألغام بحرية - بوابة الشروق",
-          "s": "بوابة الشروق",
-          "age_h": 0.2
+          "t": "انهيار أرضي يبتلع حافلات وسيارات على طريق بيرو السريع: 23 قتيلاً وأكثر من 100 جريح - نيو ترك بوست",
+          "s": "نيو ترك بوست",
+          "age_h": 2.1
         },
         {
-          "t": "انفجار ناقلتي نفط إثر اصطدامهما بألغام بحرية شمال خصب - صدى البلد",
-          "s": "صدى البلد",
-          "age_h": 0.5
-        },
-        {
-          "t": "مخزومي: نطالب الدولة بكشف ملابسات حريق شجرة الميلاد فوراً ومحاسبة المتورّطين تنفيذاً وتحريضاً - Howl.link",
-          "s": "Howl.link",
-          "age_h": 1.6
-        },
-        {
-          "t": "السيطرة على حريق في مصنع مواد غذائية دون أي إصابات بالبدرشين - الوطن",
-          "s": "الوطن",
-          "age_h": 2.5
-        }
-      ]
-    },
-    {
-      "seed": "نجاة",
-      "lang": "ar",
-      "score": 54.7,
-      "velocity": 25,
-      "outlier": 24.2,
-      "acceleration": 0.0,
-      "cross_platform": 0,
-      "fit": 5.5,
-      "strong": [
-        "نجاة"
-      ],
-      "weak": [
-        "سقوط"
-      ],
-      "reject_hits": [
-        "انتحار",
-        "الدوري"
-      ],
-      "sources_n": 11,
-      "sources": [
-        "Kurdistan24",
-        "Masrawy",
-        "Vietnam.vn",
-        "medi1tv",
-        "أفريكا نيوز",
-        "الشرق الأوسط",
-        "المركزية",
-        "المشهد اليمني"
-      ],
-      "news_24h": 12,
-      "news_6h": 0,
-      "headlines": [
-        {
-          "t": "نجاة أسرة من 4 أفراد بعد سقوط صاروخ مجنح على منزل في تعز - المشهد اليمني",
-          "s": "المشهد اليمني",
-          "age_h": 10.4
-        },
-        {
-          "t": "بعدما حاربت أميتها.. نجاة تحلم بحفظ القرآن الكريم - medi1tv",
-          "s": "medi1tv",
-          "age_h": 11.1
-        },
-        {
-          "t": "نجاة عون صليبا: محاسبة ميشال عون مرهونة بتحديد بري جلسة نيابية - صوت بيروت إنترناشونال",
-          "s": "صوت بيروت إنترناشونال",
-          "age_h": 13.8
-        },
-        {
-          "t": "شريف الصياد: التصدير طوق نجاة الصناعة المصرية لتوفير العملة الأجنبية - صدى البلد",
-          "s": "صدى البلد",
-          "age_h": 14.4
-        },
-        {
-          "t": "نجاة بعقوبات مالية وهبوط.. هل يواجه مانشستر سيتي وبرشلونة مصير يوفنتوس أم باريس سان جيرمان؟ - بطولات",
-          "s": "بطولات",
-          "age_h": 14.8
-        },
-        {
-          "t": "نجاة عون: محاسبة ميشال عون مرهونة بتحديد بري جلسة نيابية - المركزية",
-          "s": "المركزية",
-          "age_h": 15.1
+          "t": "ارتفاع عدد قتلى الانهيار الأرضي في جنوب بيرو إلى 34 - جريدة القدس",
+          "s": "جريدة القدس",
+          "age_h": 2.2
         }
       ]
     },
     {
       "seed": "shipwreck",
       "lang": "en",
-      "score": 52.8,
+      "score": 66.2,
       "velocity": 25,
-      "outlier": 19.8,
-      "acceleration": 0.0,
+      "outlier": 13.2,
+      "acceleration": 20,
       "cross_platform": 0,
       "fit": 8.0,
       "strong": [
@@ -742,108 +613,234 @@
       "reject_hits": [
         "death"
       ],
-      "sources_n": 9,
+      "sources_n": 6,
       "sources": [
-        "Arab News",
-        "Canadian Geographic",
-        "DelmarvaNow.com",
         "Discover Magazine",
-        "SlashGear",
-        "The Independent",
-        "ThePrint",
-        "WPR"
+        "InfoMigrants",
+        "LOOSE CANNON | Peter Swanson",
+        "Marine Insight",
+        "The Hindu",
+        "novanews.co.za"
       ],
-      "news_24h": 10,
-      "news_6h": 0,
+      "news_24h": 6,
+      "news_6h": 5,
       "headlines": [
+        {
+          "t": "Death toll in Lampedusa migrant shipwreck rises to 21 - The Hindu",
+          "s": "The Hindu",
+          "age_h": 2.9
+        },
+        {
+          "t": "At least 21 dead after new bodies found following Lampedusa shipwreck - InfoMigrants",
+          "s": "InfoMigrants",
+          "age_h": 2.9
+        },
+        {
+          "t": "Lampedusa migrant shipwreck death toll rises to 21 - novanews.co.za",
+          "s": "novanews.co.za",
+          "age_h": 3.2
+        },
+        {
+          "t": "NY Times: Sunken Schooner Found Intact and Upright at Lake Superior (Video) - LOOSE CANNON | Peter Swanson",
+          "s": "LOOSE CANNON | Peter Swanson",
+          "age_h": 3.5
+        },
+        {
+          "t": "Canada Pauses MSC Baltic III Wreck Removal For Winter With 88% Of Ship Already Removed - Marine Insight",
+          "s": "Marine Insight",
+          "age_h": 6.0
+        },
         {
           "t": "Sunken Remains of an Ancient Settlement Discovered Beneath the Mediterranean Sea Reveal Clues to the Bronze Age - Discover Magazine",
           "s": "Discover Magazine",
-          "age_h": 12.6
-        },
-        {
-          "t": "Another body found off Italy’s Lampedusa after migrant shipwreck - Arab News",
-          "s": "Arab News",
-          "age_h": 15.6
-        },
-        {
-          "t": "Man Makes Fascinating Discovery While Exploring A Shipwreck In The South Pacific - Yahoo",
-          "s": "Yahoo",
-          "age_h": 17.4
-        },
-        {
-          "t": "Marine biologist Kirstin Meyer-Kaiser on shipwreck sea life - Canadian Geographic",
-          "s": "Canadian Geographic",
-          "age_h": 17.6
-        },
-        {
-          "t": "Italy’s Lampedusa migrant shipwreck death toll rises to 20 - ThePrint",
-          "s": "ThePrint",
-          "age_h": 18.1
-        },
-        {
-          "t": "Body of child found near Italian island following migrant shipwreck - The Independent",
-          "s": "The Independent",
-          "age_h": 19.2
+          "age_h": 21.1
         }
       ]
     },
     {
-      "seed": "أنقذ",
-      "lang": "ar",
-      "score": 43.5,
-      "velocity": 18.5,
-      "outlier": 11.0,
-      "acceleration": 10.0,
+      "seed": "fire",
+      "lang": "en",
+      "score": 65.8,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 11.8,
       "cross_platform": 0,
       "fit": 4.0,
       "strong": [
-        "أنقذ"
+        "fire"
       ],
       "weak": [],
       "reject_hits": [
-        "مات"
+        "died"
       ],
-      "sources_n": 5,
+      "sources_n": 68,
       "sources": [
-        "Kooora",
-        "Kurdistan24",
-        "Vietnam.vn",
-        "صدى البلد",
-        "قناة العالم"
+        "6abc Philadelphia",
+        "ABC13 Houston",
+        "ABC7 Bay Area",
+        "ABC7 Los Angeles",
+        "AZ Family",
+        "Al Jazeera",
+        "Alaska's News Source",
+        "BBC"
       ],
-      "news_24h": 5,
+      "news_24h": 74,
+      "news_6h": 35,
+      "headlines": [
+        {
+          "t": "Taunton fire crews tackle fire involving lithium-ion battery - WJAR",
+          "s": "WJAR",
+          "age_h": 0.0
+        },
+        {
+          "t": "Roof fire in Roxbury prompts large firefighter response - The Boston Globe",
+          "s": "The Boston Globe",
+          "age_h": 0.1
+        },
+        {
+          "t": "Person taken to hospital after fire at home in Allegheny County - WTAE",
+          "s": "WTAE",
+          "age_h": 0.4
+        },
+        {
+          "t": "Fire officials battle boat fire in New Bedford - WJAR",
+          "s": "WJAR",
+          "age_h": 0.4
+        },
+        {
+          "t": "Colorado Springs Names First Woman to Lead Fire Department - www.firehouse.com",
+          "s": "www.firehouse.com",
+          "age_h": 0.5
+        },
+        {
+          "t": "Police identify 48-year-old killed in Glenville house fire - WRGB",
+          "s": "WRGB",
+          "age_h": 0.5
+        }
+      ]
+    },
+    {
+      "seed": "missing",
+      "lang": "en",
+      "score": 65.0,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 13.5,
+      "cross_platform": 0,
+      "fit": 1.5,
+      "strong": [],
+      "weak": [
+        "missing"
+      ],
+      "reject_hits": [
+        "death"
+      ],
+      "sources_n": 77,
+      "sources": [
+        "13newsnow.com",
+        "ABC News - Breaking News, Latest News and Videos",
+        "AZ Family",
+        "Atlanta News First",
+        "Audacy",
+        "Boston 25 News",
+        "Bring Me The News",
+        "Brooklyn Paper"
+      ],
+      "news_24h": 85,
+      "news_6h": 46,
+      "headlines": [
+        {
+          "t": "US contractor missing for more than four years is dead according to DNA provided by Taliban - The Guardian",
+          "s": "The Guardian",
+          "age_h": 0.0
+        },
+        {
+          "t": "Mother searches for missing son last seen in Fresno - KGET.com",
+          "s": "KGET.com",
+          "age_h": 0.4
+        },
+        {
+          "t": "Missing Bellingham skier found dead near Mount Baker - KIRO 7 News Seattle",
+          "s": "KIRO 7 News Seattle",
+          "age_h": 0.4
+        },
+        {
+          "t": "‘Replace my teeth’: Man seeks answers after dentures go missing during surgery - KFYR-TV",
+          "s": "KFYR-TV",
+          "age_h": 0.4
+        },
+        {
+          "t": "Norfolk police ask public's help in finding missing elderly man - 13newsnow.com",
+          "s": "13newsnow.com",
+          "age_h": 0.5
+        },
+        {
+          "t": "Missing 64-year-old man found dead in Petersburg - WRIC ABC 8News",
+          "s": "WRIC ABC 8News",
+          "age_h": 0.6
+        }
+      ]
+    },
+    {
+      "seed": "نجاة",
+      "lang": "ar",
+      "score": 52.9,
+      "velocity": 25,
+      "outlier": 17.6,
+      "acceleration": 6.2,
+      "cross_platform": 0,
+      "fit": 4.0,
+      "strong": [
+        "نجاة"
+      ],
+      "weak": [],
+      "reject_hits": [
+        "انتحار",
+        "الدوري"
+      ],
+      "sources_n": 8,
+      "sources": [
+        "CNN Arabic",
+        "medi1tv",
+        "الساحل الغربي",
+        "المركزية",
+        "المشهد اليمني",
+        "بطولات",
+        "صدى البلد",
+        "صوت بيروت إنترناشونال"
+      ],
+      "news_24h": 8,
       "news_6h": 2,
       "headlines": [
         {
-          "t": "إشادة واسعة في إسبانيا بأمير عابدزاده الحارس الإيراني الذي أنقذ فريقه - قناة العالم",
-          "s": "قناة العالم",
-          "age_h": 1.0
+          "t": "فيديو يوثّق نجاة شخص بأعجوبة بعد اصطدام شاحنة بمبنى في تكساس - CNN Arabic",
+          "s": "CNN Arabic",
+          "age_h": 0.6
         },
         {
-          "t": "أنقذ مستشفى ثاتش ها العام حياة مريض فاقد للوعي على الفور، يُشتبه في إصابته بتسمم غازي. - Vietnam.vn",
-          "s": "Vietnam.vn",
-          "age_h": 3.0
+          "t": "بُشرى من جبل صبر.. نجاة القائدين العقيد فؤاد الشدادي والعقيد محمد شمسان ومرافقيهما بعد 6 أيام من الحصار وانقطاع الاتصال - الساحل الغربي",
+          "s": "الساحل الغربي",
+          "age_h": 2.2
         },
         {
-          "t": "أنقذ لاتسيو في اللحظات الحاسمة.. مانداس يفرض مقارنة صعبة على حراس إيطاليا - Kooora",
-          "s": "Kooora",
-          "age_h": 7.3
+          "t": "نجاة أسرة من 4 أفراد بعد سقوط صاروخ مجنح على منزل في تعز - المشهد اليمني",
+          "s": "المشهد اليمني",
+          "age_h": 18.9
         },
         {
-          "t": "السفير التركي بالقاهرة: السير مجدي يعقوب رمز للإنسانية أنقذ حياة آلاف الأطفال والبالغين - صدى البلد",
+          "t": "بعدما حاربت أميتها.. نجاة تحلم بحفظ القرآن الكريم - medi1tv",
+          "s": "medi1tv",
+          "age_h": 19.6
+        },
+        {
+          "t": "نجاة عون صليبا: محاسبة ميشال عون مرهونة بتحديد بري جلسة نيابية - صوت بيروت إنترناشونال",
+          "s": "صوت بيروت إنترناشونال",
+          "age_h": 22.3
+        },
+        {
+          "t": "شريف الصياد: التصدير طوق نجاة الصناعة المصرية لتوفير العملة الأجنبية - صدى البلد",
           "s": "صدى البلد",
-          "age_h": 13.1
-        },
-        {
-          "t": "في وداع منير.. دياب يهديه حفله المقبل وحسني يروي موقفاً أنقذ بداياته - Kurdistan24",
-          "s": "Kurdistan24",
-          "age_h": 18.2
-        },
-        {
-          "t": "كيف أنقذ طاهٍ جاوي عشاء رئيس وزراء إندونيسيا في سويسرا؟ - https://alsaudi.news/",
-          "s": "https://alsaudi.news/",
-          "age_h": 30.2
+          "age_h": 22.9
         }
       ]
     }
