@@ -1,6 +1,6 @@
 {
-  "run_at_utc": "2026-12-24T05:50:14.661120+00:00",
-  "elapsed_s": 2.3,
+  "run_at_utc": "2026-12-24T13:40:26.148294+00:00",
+  "elapsed_s": 2.2,
   "source_status": {
     "trends_eg": "stale",
     "trends_us": "stale",
@@ -15,15 +15,591 @@
     "Wikipedia pageviews date 2026/12/23 (daily, 1-2 day lag)",
     "Reddit unavailable (HTTP 403)"
   ],
-  "passed_filter": 16,
+  "passed_filter": 15,
   "top": [
+    {
+      "seed": "سفينة",
+      "lang": "ar",
+      "score": 74.9,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 11.4,
+      "cross_platform": 0,
+      "fit": 13.5,
+      "strong": [
+        "غرق",
+        "سفينة",
+        "طائرة"
+      ],
+      "weak": [
+        "مجهول"
+      ],
+      "reject_hits": [],
+      "sources_n": 17,
+      "sources": [
+        "إرم نيوز",
+        "اخبارك نت",
+        "البيان",
+        "الجزيرة نت",
+        "الشرق",
+        "الشرق الأوسط",
+        "المصري اليوم",
+        "بوابة الشروق"
+      ],
+      "news_24h": 22,
+      "news_6h": 10,
+      "headlines": [
+        {
+          "t": "ميناء دمياط يتداول 29 سفينة للحاويات والبضائع العامة - صدى البلد",
+          "s": "صدى البلد",
+          "age_h": 1.3
+        },
+        {
+          "t": "هيئة بحرية: استهداف ناقلتين قبالة سواحل سلطنة عمان - المصري اليوم",
+          "s": "المصري اليوم",
+          "age_h": 1.8
+        },
+        {
+          "t": "ميناء دمياط يستقبل 29 سفينة متنوعة اليوم الخميس - المصري اليوم",
+          "s": "المصري اليوم",
+          "age_h": 1.8
+        },
+        {
+          "t": "شبح البارود في سوبيريور: العثور على سفينة توم بوي سليمة بعد 146 عاما في الأعماق - مدار الساعة",
+          "s": "مدار الساعة",
+          "age_h": 1.9
+        },
+        {
+          "t": "قتلى وجرحى في هجوم غامض على ناقلة في سواحل عمان - ميدل ايست اونلاين",
+          "s": "ميدل ايست اونلاين",
+          "age_h": 2.1
+        },
+        {
+          "t": "وزارة الثقافة تهدي إصدارات ليبيّة حديثة لمكتبة السفينة العالمية «لوغوس هوب» - بوابة الوسط",
+          "s": "بوابة الوسط",
+          "age_h": 3.5
+        }
+      ]
+    },
+    {
+      "seed": "إنقاذ",
+      "lang": "ar",
+      "score": 73.3,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 8.3,
+      "cross_platform": 0,
+      "fit": 15,
+      "strong": [
+        "انفجار",
+        "انهيار",
+        "الأنقاض",
+        "إنقاذ"
+      ],
+      "weak": [
+        "مفقود",
+        "سقوط",
+        "ضحايا"
+      ],
+      "reject_hits": [],
+      "sources_n": 16,
+      "sources": [
+        "25H",
+        "ElBilad",
+        "Euronews.com",
+        "Goal.com",
+        "Kurdistan24",
+        "https://www.aainnwes.com/",
+        "jadwallive.com",
+        "العربية"
+      ],
+      "news_24h": 18,
+      "news_6h": 6,
+      "headlines": [
+        {
+          "t": "40 ساعة من الاحتجاز.. إنقاذ عمال منجم غمرته السيول في بوليفيا - عكاظ",
+          "s": "عكاظ",
+          "age_h": 1.1
+        },
+        {
+          "t": "إنقاذ مواطنة من الغرق أثناء ممارسة السباحة بالشرقية - https://www.aainnwes.com/",
+          "s": "https://www.aainnwes.com/",
+          "age_h": 2.9
+        },
+        {
+          "t": "إنقاذ 26 عامل منجم في بوليفيا بعد محاصرتهم بالفيضانات - اليوم السابع",
+          "s": "اليوم السابع",
+          "age_h": 3.0
+        },
+        {
+          "t": "فيديو. انهيار أرضي في بيرو يقتل 56 شخصاً ويعطل طريقاً سريعة وسط جهود إنقاذ - Euronews.com",
+          "s": "Euronews.com",
+          "age_h": 3.4
+        },
+        {
+          "t": "أنباء شتوية سارة للهلال .. داروين نونيز مطلوب في \"مهمة إنقاذ\" بالدوري الإنجليزي - Goal.com",
+          "s": "Goal.com",
+          "age_h": 5.9
+        },
+        {
+          "t": "إنقاذ 25 عاملاً من منجم غمرته المياه في بوليفيا - صحيفة الخليج",
+          "s": "صحيفة الخليج",
+          "age_h": 6.0
+        }
+      ]
+    },
+    {
+      "seed": "trapped",
+      "lang": "en",
+      "score": 72.5,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 7.5,
+      "cross_platform": 0,
+      "fit": 15,
+      "strong": [
+        "flood",
+        "fire",
+        "rescue",
+        "trapped"
+      ],
+      "weak": [],
+      "reject_hits": [],
+      "sources_n": 36,
+      "sources": [
+        "24/7 Wall St.",
+        "AL.com",
+        "Anadolu Ajansı",
+        "Arab News",
+        "Coinpedia",
+        "Cowboy State Daily",
+        "Daily Express",
+        "Daily Star"
+      ],
+      "news_24h": 40,
+      "news_6h": 12,
+      "headlines": [
+        {
+          "t": "2 fire stations and a rescue boat free fox trapped in a Spanish farm reservoir for over a day - The Cool Down",
+          "s": "The Cool Down",
+          "age_h": 0.9
+        },
+        {
+          "t": "26 Bolivian miners trapped by El Niño floods rescued after two days underground - The Guardian",
+          "s": "The Guardian",
+          "age_h": 1.4
+        },
+        {
+          "t": "26 Bolivian miners trapped by El Niño floods rescued after two days underground - eia.media",
+          "s": "eia.media",
+          "age_h": 1.4
+        },
+        {
+          "t": "Mystery as teacher, 32, found dead trapped in fold-out bed after not turning up to school - Daily Star",
+          "s": "Daily Star",
+          "age_h": 1.5
+        },
+        {
+          "t": "If Spending The Holidays With Your Extended Family Is Testing Your Patience, These Posts Will Make You Laugh - HuffPost",
+          "s": "HuffPost",
+          "age_h": 1.7
+        },
+        {
+          "t": "VIDEO. Monaco Resident Sebastian Steudtner Saves Fellow Surfer Trapped in Giant Waves in Portugal - Nice-Matin",
+          "s": "Nice-Matin",
+          "age_h": 1.9
+        }
+      ]
+    },
+    {
+      "seed": "طائرة",
+      "lang": "ar",
+      "score": 71.4,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 13.4,
+      "cross_platform": 0,
+      "fit": 8.0,
+      "strong": [
+        "كارثة",
+        "طائرة"
+      ],
+      "weak": [],
+      "reject_hits": [],
+      "sources_n": 35,
+      "sources": [
+        "AACO: Arab Air Carriers Organization",
+        "Al-Monitor",
+        "Argaam",
+        "BBC",
+        "CNN Arabic",
+        "CNN الاقتصادية",
+        "Dabanga Radio TV Online",
+        "Egypt Today | مصر اليوم"
+      ],
+      "news_24h": 43,
+      "news_6h": 23,
+      "headlines": [
+        {
+          "t": "إجراءات أمنية جديدة في بريطانيا لمواجهة تهديد الطائرات المسيرة للمواقع العسكرية - صدى البلد",
+          "s": "صدى البلد",
+          "age_h": 0.4
+        },
+        {
+          "t": "طائرات الزعماء.. سباق الرفاهية والسيادة وأسرار القوة في السماء - العين الإخبارية",
+          "s": "العين الإخبارية",
+          "age_h": 0.6
+        },
+        {
+          "t": "الدفاع المدني يستعرض طائرة دون طيار لمكافحة الحرائق في معرض (واحة الأمن) بمهرجان الملك عبدالعزيز للإبل - صحيفة سويفت نيوز",
+          "s": "صحيفة سويفت نيوز",
+          "age_h": 0.8
+        },
+        {
+          "t": "طيران الإمارات تحظر نقل الطائرات المسيّرة إلى بكين - صحيفة الخليج",
+          "s": "صحيفة الخليج",
+          "age_h": 1.3
+        },
+        {
+          "t": "بوينغ لـCNN الاقتصادية: لا إلغاء لطلبيات الطائرات في الخليج رغم الحرب - CNN الاقتصادية",
+          "s": "CNN الاقتصادية",
+          "age_h": 1.5
+        },
+        {
+          "t": "بعد توقف لأكثر من عام.. الخطوط الجوية تعيد طائرة B737-8 MAX للخدمة » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
+          "s": "وكالة الانباء العراقية (واع)",
+          "age_h": 1.7
+        }
+      ]
+    },
+    {
+      "seed": "عالق",
+      "lang": "ar",
+      "score": 67.3,
+      "velocity": 25,
+      "outlier": 19.8,
+      "acceleration": 7.5,
+      "cross_platform": 0,
+      "fit": 15,
+      "strong": [
+        "زلزال",
+        "انهيار",
+        "عالق",
+        "الأنقاض",
+        "طائرة"
+      ],
+      "weak": [],
+      "reject_hits": [],
+      "sources_n": 9,
+      "sources": [
+        "RojNews.News",
+        "SWI swissinfo.ch",
+        "Yakın Doğu Haber",
+        "أفريكا نيوز",
+        "الشرق الأوسط",
+        "العين الإخبارية",
+        "صحيفة الأيام عدن",
+        "صوت المغرب"
+      ],
+      "news_24h": 10,
+      "news_6h": 3,
+      "headlines": [
+        {
+          "t": "\"أمال\" حرة... وعلاجها السرطاني عالق في \"ريمون\" مع \"ياسمين\" - وكالة الصحافة الفلسطينية - صفا",
+          "s": "وكالة الصحافة الفلسطينية - صفا",
+          "age_h": 3.3
+        },
+        {
+          "t": "\"آمال\" حرة.. وعلاجها من السرطان عالق في \"ريمون\" مع \"ياسمين\" - وكالة الصحافة الفلسطينية - صفا",
+          "s": "وكالة الصحافة الفلسطينية - صفا",
+          "age_h": 3.3
+        },
+        {
+          "t": "أم سورية وطفلتها عالقتان منذ أسابيع بمطار ميونيخ.. ما قصتهما؟ - الشرق الأوسط",
+          "s": "الشرق الأوسط",
+          "age_h": 4.3
+        },
+        {
+          "t": "4 آلاف قاصر عالقون في سبتة المحتلة.. حقوقي: 1500 منهم خارج مراكز الإيواء - صوت المغرب",
+          "s": "صوت المغرب",
+          "age_h": 16.2
+        },
+        {
+          "t": "بحارة مصريون عالقون في ناقلة نفط متضررة · أخبار الشرق الأدنى - Yakın Doğu Haber",
+          "s": "Yakın Doğu Haber",
+          "age_h": 16.5
+        },
+        {
+          "t": "19 بحارًا هنديًا عالقون باليمن.. استهداف سفينة بالحديدة يفضح شبكة إمداد هندية للحوثيين - صحيفة الأيام عدن",
+          "s": "صحيفة الأيام عدن",
+          "age_h": 19.6
+        }
+      ]
+    },
+    {
+      "seed": "حريق",
+      "lang": "ar",
+      "score": 65.3,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 9.8,
+      "cross_platform": 0,
+      "fit": 5.5,
+      "strong": [
+        "حريق"
+      ],
+      "weak": [
+        "لغز"
+      ],
+      "reject_hits": [],
+      "sources_n": 25,
+      "sources": [
+        "Anadolu Ajansı",
+        "Euronews.com",
+        "Masrawy",
+        "PANET",
+        "Reuters",
+        "Tasnim",
+        "annahar.com",
+        "أهل مصر"
+      ],
+      "news_24h": 41,
+      "news_6h": 16,
+      "headlines": [
+        {
+          "t": "الحماية المدنية بالقليوبية تسيطر على حريق شقة سكنية ببنها - بوابة أخبار اليوم الإلكترونية",
+          "s": "بوابة أخبار اليوم الإلكترونية",
+          "age_h": 0.1
+        },
+        {
+          "t": "السيطرة على حريق اندلع بشقة سكنية في 6 أكتوبر دون إصابات - Masrawy",
+          "s": "Masrawy",
+          "age_h": 0.5
+        },
+        {
+          "t": "أزمات سياسية وسخرية إيرانية وثورة في عالم الروبوتات - سكاي نيوز عربية",
+          "s": "سكاي نيوز عربية",
+          "age_h": 1.8
+        },
+        {
+          "t": "سلالم الإطفاء تنتزع ستة محاصرين من دخان حريق شقة في هاتاي - نيو ترك بوست",
+          "s": "نيو ترك بوست",
+          "age_h": 1.9
+        },
+        {
+          "t": "إخماد حريق داخل شقة سكنية فى مدينة 6 أكتوبر دون إصابات - اليوم السابع",
+          "s": "اليوم السابع",
+          "age_h": 2.1
+        },
+        {
+          "t": "\"الإطفاء\" تختتم دورة مكافحة حرائق الطائرات الخاصة لمنتسبي الحرس الوطني - السياسة",
+          "s": "السياسة",
+          "age_h": 3.1
+        }
+      ]
+    },
+    {
+      "seed": "غامض",
+      "lang": "ar",
+      "score": 64.2,
+      "velocity": 25,
+      "outlier": 22.0,
+      "acceleration": 6.2,
+      "cross_platform": 0,
+      "fit": 11.0,
+      "strong": [
+        "انفجار",
+        "اختفاء"
+      ],
+      "weak": [
+        "لغز",
+        "غامض"
+      ],
+      "reject_hits": [],
+      "sources_n": 10,
+      "sources": [
+        "Bitcoin News",
+        "Kooora",
+        "الشرق الأوسط",
+        "العربية",
+        "جهات الإخبارية",
+        "صحيفة الخليج",
+        "صدى البلد",
+        "موقع لبنان الكبير"
+      ],
+      "news_24h": 12,
+      "news_6h": 3,
+      "headlines": [
+        {
+          "t": "أسرار نووية وصواريخ الحرس الثوري وراء اغتيال كيميائي إيراني في تفجير غامض قرب طهران - صدى البلد",
+          "s": "صدى البلد",
+          "age_h": 0.3
+        },
+        {
+          "t": "قتلى وجرحى في هجوم غامض على ناقلة في سواحل عمان - ميدل ايست اونلاين",
+          "s": "ميدل ايست اونلاين",
+          "age_h": 2.1
+        },
+        {
+          "t": "'الحانوتي' يجمع نجوما من الخليج في صراع غامض - ميدل ايست اونلاين",
+          "s": "ميدل ايست اونلاين",
+          "age_h": 2.8
+        },
+        {
+          "t": "أغرب توقّعات 2027… مرض غامض يُكسب البشر قوى “خارقة” - موقع لبنان الكبير",
+          "s": "موقع لبنان الكبير",
+          "age_h": 7.5
+        },
+        {
+          "t": "أغرب توقعات 2027 .. مرض غامض يُكسب البشر قوى \"خارقة\" - العربية",
+          "s": "العربية",
+          "age_h": 9.0
+        },
+        {
+          "t": "انفجار غامض قرب طهران... اغتيال أم حادث؟ - الشرق الأوسط",
+          "s": "الشرق الأوسط",
+          "age_h": 15.8
+        }
+      ]
+    },
+    {
+      "seed": "زلزال",
+      "lang": "ar",
+      "score": 62.4,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 6.9,
+      "cross_platform": 0,
+      "fit": 5.5,
+      "strong": [
+        "زلزال"
+      ],
+      "weak": [
+        "لغز"
+      ],
+      "reject_hits": [],
+      "sources_n": 16,
+      "sources": [
+        "ARABNEWS24.CA",
+        "Howl.link",
+        "RojNews.News",
+        "آخر خبر",
+        "إرم نيوز",
+        "الجزيرة نت",
+        "الشرق الأوسط",
+        "الوطن"
+      ],
+      "news_24h": 18,
+      "news_6h": 5,
+      "headlines": [
+        {
+          "t": "الأرض تتشقق في ليبيا بعد مصر.. هل تتهيأ المنطقة لزلزال كبير؟ - RojNews.News",
+          "s": "RojNews.News",
+          "age_h": 1.0
+        },
+        {
+          "t": "عشرات الهزات خلال ساعات شرق المتوسط.. هل تكون مقدمة لزلزال أكبر؟ - عين ليبيا",
+          "s": "عين ليبيا",
+          "age_h": 1.0
+        },
+        {
+          "t": "30 هزة أرضية في البحر المتوسط خلال 12 ساعة.. هل تأثرت مصر؟ - الوطن",
+          "s": "الوطن",
+          "age_h": 3.8
+        },
+        {
+          "t": "زلزال فضائح وتسريبات.. هل يضحي هاني أبوريدة بلجنة الحكام المصرية؟ - إرم نيوز",
+          "s": "إرم نيوز",
+          "age_h": 5.2
+        },
+        {
+          "t": "زلزال بقوة 5.1 درجة يضرب بنجلاديش - بوابة الأهرام",
+          "s": "بوابة الأهرام",
+          "age_h": 5.7
+        },
+        {
+          "t": "زلزال بقوة 3.8 درجة في البحر الأسود قبالة ساحل غيلينجيك الروسية - صحيفة اخبارنا",
+          "s": "صحيفة اخبارنا",
+          "age_h": 6.4
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "seed": "كارثة",
+      "lang": "ar",
+      "score": 76.4,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 11.4,
+      "cross_platform": 0,
+      "fit": 15,
+      "strong": [
+        "كارثة",
+        "حريق",
+        "انهيار",
+        "طائرة"
+      ],
+      "weak": [
+        "ضحايا"
+      ],
+      "reject_hits": [
+        "وفاة"
+      ],
+      "sources_n": 23,
+      "sources": [
+        "France 24",
+        "Masrawy",
+        "elghad.news",
+        "إرم نيوز",
+        "الإمارات نيوز",
+        "التلفزيون العربي",
+        "الجزيرة نت",
+        "الراي"
+      ],
+      "news_24h": 35,
+      "news_6h": 16,
+      "headlines": [
+        {
+          "t": "كارثة وسط النفايات.. كيف أنهى الفضول حياة طفل عربي؟ - عكاظ",
+          "s": "عكاظ",
+          "age_h": 0.6
+        },
+        {
+          "t": "بالصور .. مشاهد توثق كارثة الانهيارات الطينية في بيرو - زاد الاردن الاخباري",
+          "s": "زاد الاردن الاخباري",
+          "age_h": 0.9
+        },
+        {
+          "t": "مأساة نيبال تتجاوز 4500 قتيل.. كيف تحولت انهيارات الجليد إلى كارثة إنسانية؟ - الوطن",
+          "s": "الوطن",
+          "age_h": 1.3
+        },
+        {
+          "t": "بالصور.. مشاهد توثق كارثة الانهيارات الطينية في بيرو - الجزيرة نت",
+          "s": "الجزيرة نت",
+          "age_h": 1.5
+        },
+        {
+          "t": "مأساة إنسانية في جبال الهيمالايا.. 4568 قتيلاً في أسوأ كارثة تشهدها نيبال منذ 2015 - عكاظ",
+          "s": "عكاظ",
+          "age_h": 2.3
+        },
+        {
+          "t": "باراجواي تعلن «كارثة مناخية» لمدة 120 يوما.. ومصرع 26 شخصا بسبب الفيضانات - اليوم السابع",
+          "s": "اليوم السابع",
+          "age_h": 2.4
+        }
+      ]
+    },
     {
       "seed": "غرق",
       "lang": "ar",
-      "score": 66.4,
+      "score": 72.4,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 2.9,
+      "acceleration": 8.9,
       "cross_platform": 0,
       "fit": 13.5,
       "strong": [
@@ -34,502 +610,62 @@
       "weak": [
         "ضحايا"
       ],
-      "reject_hits": [],
-      "sources_n": 19,
+      "reject_hits": [
+        "وفاة"
+      ],
+      "sources_n": 23,
       "sources": [
+        "Anadolu Ajansı",
         "Howl.link",
-        "InfoMigrants",
         "SBS",
+        "www.alwathaq.com",
+        "اخبارك نت",
         "البوابة نيوز",
         "البيان",
-        "الجزيرة نت",
-        "الرسالة نت",
-        "الشرق الأوسط"
+        "السفير العربي"
       ],
-      "news_24h": 26,
-      "news_6h": 3,
+      "news_24h": 28,
+      "news_6h": 10,
       "headlines": [
         {
-          "t": "بين عيد الميلاد ورأس السنة.. لماذا تُعد هذه الفترة الأخطر لحوادث الغرق في أستراليا؟ - SBS",
-          "s": "SBS",
+          "t": "غزة.. 22 وفاة جراء البرد وتحذير من غرق مواقع تؤوي 400 ألف فلسطيني - Anadolu Ajansı",
+          "s": "Anadolu Ajansı",
+          "age_h": 1.7
+        },
+        {
+          "t": "حرس الحدود بالمنطقة الشرقية ينقذ مواطنة من الغرق أثناء ممارسة السباحة - صحيفة عاجل",
+          "s": "صحيفة عاجل",
           "age_h": 2.1
         },
         {
-          "t": "معظمهم نساء وأطفال.. ارتفاع ضحايا غرق قارب مهاجرين قبالة إيطاليا إلى 21 قتيلاً - صحيفة الخليج",
-          "s": "صحيفة الخليج",
-          "age_h": 3.5
+          "t": "حرس الحدود ينقذ مواطنة من الغرق أثناء السباحة بالخُبر - www.alwathaq.com",
+          "s": "www.alwathaq.com",
+          "age_h": 2.1
         },
         {
-          "t": "ارتفاع ضحايا غرق قارب مهاجرين قبالة لامبيدوسا إلى 21 – واتس المملكة - Howl.link",
-          "s": "Howl.link",
-          "age_h": 5.0
-        },
-        {
-          "t": "ارتفاع ضحايا غرق قارب مهاجرين قبالة لامبيدوسا إلى 21 - سبق",
-          "s": "سبق",
-          "age_h": 7.0
-        },
-        {
-          "t": "ارتفاع عدد ضحايا غرق قارب مهاجرين قبالة جزيرة لامبيدوسا الإيطالية إلى 21 غريقًا - البوابة نيوز",
-          "s": "البوابة نيوز",
-          "age_h": 7.0
-        },
-        {
-          "t": "ارتفاع حصيلة ضحايا غرق قارب قبالة جزيرة لامبيدوسا الإيطالية إلى 21 شخصًا - صحيفة سويفت نيوز",
-          "s": "صحيفة سويفت نيوز",
-          "age_h": 7.5
-        }
-      ]
-    },
-    {
-      "seed": "إنقاذ",
-      "lang": "ar",
-      "score": 66.0,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 1.0,
-      "cross_platform": 0,
-      "fit": 15,
-      "strong": [
-        "انفجار",
-        "انهيار",
-        "الأنقاض",
-        "إنقاذ",
-        "انقاذ"
-      ],
-      "weak": [
-        "مفقود",
-        "سقوط",
-        "ضحايا"
-      ],
-      "reject_hits": [],
-      "sources_n": 20,
-      "sources": [
-        "ElBilad",
-        "Howl.link",
-        "annahar.com",
-        "https://www.akhbaralyawm.com/",
-        "jadwallive.com",
-        "إرم نيوز",
-        "الشرق الأوسط",
-        "العربي الجديد"
-      ],
-      "news_24h": 24,
-      "news_6h": 1,
-      "headlines": [
-        {
-          "t": "إنقاذ ما لا يقل عن 25 عاملاً من منجم غمرته المياه في بوليفيا - annahar.com",
-          "s": "annahar.com",
-          "age_h": 1.8
-        },
-        {
-          "t": "إنقاذ حياة خديجين ولدا بعيوب خلقية بعملتي منظار دقيقتين في مستشفى الدكتور سليمان الحبيب بالفيحاء في جدة - جريدة الرياض",
-          "s": "جريدة الرياض",
-          "age_h": 7.0
-        },
-        {
-          "t": "الدفاع المدني: إنقاذ شخصين سقطا عن سقالة في عين المريسة - https://www.akhbaralyawm.com/",
-          "s": "https://www.akhbaralyawm.com/",
-          "age_h": 7.2
-        },
-        {
-          "t": "ماذا يعني أن يقود سُنَّة لبنان مشروع إنقاذ وطني؟ - جريدة اللواء",
-          "s": "جريدة اللواء",
-          "age_h": 7.2
-        },
-        {
-          "t": "فيديو - شاهد كيفاش تمكن عون الحماية المدنية من إنقاذ الطفل \"أسيد\" بعد سقوطه في البئر : البلاد - ElBilad",
-          "s": "ElBilad",
-          "age_h": 8.3
-        },
-        {
-          "t": "بعد 6 ساعات تحت الأنقاض.. إنقاذ طفل حياً من مبنى منهار في تركيا - عكاظ",
+          "t": "كادت تغرق أثناء السباحة.. «حرس الحدود» ينقذ مواطنة بالخبر - عكاظ",
           "s": "عكاظ",
-          "age_h": 8.4
-        }
-      ]
-    },
-    {
-      "seed": "عالق",
-      "lang": "ar",
-      "score": 65.0,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 0.0,
-      "cross_platform": 0,
-      "fit": 15,
-      "strong": [
-        "زلزال",
-        "حريق",
-        "انهيار",
-        "عالق",
-        "الأنقاض"
-      ],
-      "weak": [],
-      "reject_hits": [],
-      "sources_n": 15,
-      "sources": [
-        "Elnashra",
-        "IDNFinancials",
-        "RojNews.News",
-        "SWI swissinfo.ch",
-        "XTB.com",
-        "Yakın Doğu Haber",
-        "أفريكا نيوز",
-        "اخبارك نت"
-      ],
-      "news_24h": 15,
-      "news_6h": 0,
-      "headlines": [
-        {
-          "t": "4 آلاف قاصر عالقون في سبتة المحتلة.. حقوقي: 1500 منهم خارج مراكز الإيواء - صوت المغرب",
-          "s": "صوت المغرب",
-          "age_h": 8.3
+          "age_h": 2.5
         },
         {
-          "t": "بحارة مصريون عالقون في ناقلة نفط متضررة · أخبار الشرق الأدنى - Yakın Doğu Haber",
-          "s": "Yakın Doğu Haber",
-          "age_h": 8.7
-        },
-        {
-          "t": "19 بحارًا هنديًا عالقون باليمن.. استهداف سفينة بالحديدة يفضح شبكة إمداد هندية للحوثيين - صحيفة الأيام عدن",
-          "s": "صحيفة الأيام عدن",
-          "age_h": 11.7
-        },
-        {
-          "t": "بحارة مصريون عالقون قبالة البصرة يناشدون إجلاءهم بعد استهداف ناقلتهم - RojNews.News",
-          "s": "RojNews.News",
-          "age_h": 12.5
-        },
-        {
-          "t": "الحماية المدنية تجلي مواطنين عالقين وسط الثلوج - أفريكا نيوز",
-          "s": "أفريكا نيوز",
-          "age_h": 13.2
-        },
-        {
-          "t": "أمّ سورية وطفلتها عالقتان في مطار ميونيخ منذ أسابيع وإجراءات اللجوء على المحك - SWI swissinfo.ch",
-          "s": "SWI swissinfo.ch",
-          "age_h": 15.2
-        }
-      ]
-    },
-    {
-      "seed": "عاصفة",
-      "lang": "ar",
-      "score": 64.3,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 10.3,
-      "cross_platform": 0,
-      "fit": 4.0,
-      "strong": [
-        "عاصفة"
-      ],
-      "weak": [],
-      "reject_hits": [],
-      "sources_n": 28,
-      "sources": [
-        "Aabbir",
-        "DW.com",
-        "Kurdistan24",
-        "Masrawy",
-        "Radio-Canada",
-        "Tourism Daily News",
-        "arabcanadanews.ca",
-        "winwin"
-      ],
-      "news_24h": 34,
-      "news_6h": 14,
-      "headlines": [
-        {
-          "t": "سوء الأحوال الجوية في الولايات المتحدة يسبب اضطرابات في حركة النقل - Kurdistan24",
-          "s": "Kurdistan24",
-          "age_h": 0.5
-        },
-        {
-          "t": "عواصف ثلجية وأمطار غزيرة تعطل حركة النقل الجوي والبري في أمريكا وتؤخر أكثر من 7,400 رحلة - رؤيا الإخباري",
-          "s": "رؤيا الإخباري",
-          "age_h": 1.0
-        },
-        {
-          "t": "عاصفة شتوية تضرب الولايات المتحدة وتؤخر آلاف الرحلات الجوية قبيل عيد الميلاد - بوابة الشروق",
-          "s": "بوابة الشروق",
-          "age_h": 1.3
-        },
-        {
-          "t": "مناطق متأثرة بالمحافظات.. سر الأتربة العالقة في الجو رغم عدم ارتفاع التلوث - المصري اليوم",
-          "s": "المصري اليوم",
-          "age_h": 1.7
-        },
-        {
-          "t": "عواصف شتوية تعطل النقل بأميركا وتؤخر 7400 رحلة جوية - اندبندنت عربية",
-          "s": "اندبندنت عربية",
-          "age_h": 1.7
-        },
-        {
-          "t": "عاصفة شتوية تهدد أكثر من 120 مليون أمريكي خلال عطلة عيد الميلاد – اليوم 24 - اليوم 24",
-          "s": "اليوم 24",
-          "age_h": 1.8
-        }
-      ]
-    },
-    {
-      "seed": "collapse",
-      "lang": "en",
-      "score": 63.8,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 9.8,
-      "cross_platform": 0,
-      "fit": 4.0,
-      "strong": [
-        "collapse"
-      ],
-      "weak": [],
-      "reject_hits": [],
-      "sources_n": 63,
-      "sources": [
-        "570 WSYR",
-        "ABC News - Breaking News, Latest News and Videos",
-        "ABC30 Fresno",
-        "ABC7 Chicago",
-        "AP News",
-        "Action News 5",
-        "Audacy",
-        "BBC"
-      ],
-      "news_24h": 84,
-      "news_6h": 33,
-      "headlines": [
-        {
-          "t": "Details of Trump family enrichment exposed as collapse of World Liberty crypto scheme intensifies - World Socialist Web Site",
-          "s": "World Socialist Web Site",
-          "age_h": 0.7
-        },
-        {
-          "t": "3 Dead, 3 Injured After Warehouse Collapses in Texas - People.com",
-          "s": "People.com",
-          "age_h": 0.8
-        },
-        {
-          "t": "Game Recap: Suns suffer a brutal offensive collapse in 111-82 loss to Indiana - Bright Side Of The Sun",
-          "s": "Bright Side Of The Sun",
-          "age_h": 1.1
-        },
-        {
-          "t": "3 killed in warehouse collapse in Laredo - WFAA",
-          "s": "WFAA",
-          "age_h": 1.3
-        },
-        {
-          "t": "Phoenix Suns collapse against Pacers after phenomenal start from Devin Booker - Burn City Sports",
-          "s": "Burn City Sports",
-          "age_h": 1.4
-        },
-        {
-          "t": "WATCH: Video shows warehouse collapse in Webb County; 3 killed, several injured, officials say - kens5.com",
-          "s": "kens5.com",
-          "age_h": 1.5
-        }
-      ]
-    },
-    {
-      "seed": "سفينة",
-      "lang": "ar",
-      "score": 63.7,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 4.2,
-      "cross_platform": 0,
-      "fit": 9.5,
-      "strong": [
-        "غرق",
-        "سفينة"
-      ],
-      "weak": [
-        "مجهول"
-      ],
-      "reject_hits": [],
-      "sources_n": 24,
-      "sources": [
-        "CNN Arabic",
-        "Defense Arabia",
-        "Howl.link",
-        "Tasnim",
-        "إرم نيوز",
-        "اخبارك نت",
-        "البيان",
-        "التلفزيون العربي"
-      ],
-      "news_24h": 30,
-      "news_6h": 5,
-      "headlines": [
-        {
-          "t": "الجيش الإيراني: احتراق 11 سفينة مخالفة ومضيق هرمز مغلق حتى تحقيق مطالبنا - المعلومة",
-          "s": "المعلومة",
-          "age_h": 0.6
-        },
-        {
-          "t": "مصر تصدر بيانا بشأن 3 بحارة على متن سفينة تعرضت لهجوم - اخبارك نت",
+          "t": "غزة تغرق والعالم يحتفل برأس السنة.. تحذير من تفاقم مخاطر الشتاء في القطاع - اخبارك نت",
           "s": "اخبارك نت",
-          "age_h": 1.1
+          "age_h": 3.0
         },
         {
-          "t": "الشعاب المرجانية في بحر الصين الجنوبي - 新华网",
-          "s": "新华网",
-          "age_h": 2.6
-        },
-        {
-          "t": "روسيا تقول إنها قصفت سفينة تحمل شحنة عسكرية في البحر الأسود - الشرق الأوسط",
-          "s": "الشرق الأوسط",
-          "age_h": 3.3
-        },
-        {
-          "t": "سفينة حربية تركية لرومانيا ودفاعات ضد المسيّرات - Defense Arabia",
-          "s": "Defense Arabia",
-          "age_h": 5.6
-        },
-        {
-          "t": "مسن يسحب سفينة بوزن 1050 طناً بأسنانه ويحطم رقمه القياسي (فيديو) - إرم نيوز",
-          "s": "إرم نيوز",
-          "age_h": 7.2
+          "t": "حرس الحدود ينقذ مواطنة من الغرق أثناء السباحة في الخُبر - صحيفة صراحة الالكترونية",
+          "s": "صحيفة صراحة الالكترونية",
+          "age_h": 3.2
         }
       ]
     },
-    {
-      "seed": "غامض",
-      "lang": "ar",
-      "score": 62.3,
-      "velocity": 25,
-      "outlier": 19.8,
-      "acceleration": 2.5,
-      "cross_platform": 0,
-      "fit": 15,
-      "strong": [
-        "انفجار",
-        "اختفاء",
-        "سفينة"
-      ],
-      "weak": [
-        "لغز",
-        "غامض"
-      ],
-      "reject_hits": [],
-      "sources_n": 9,
-      "sources": [
-        "Bitcoin News",
-        "Kooora",
-        "الشرق الأوسط",
-        "العربية",
-        "المرصد السوري لحقوق الإنسان",
-        "جهات الإخبارية",
-        "صحيفة الخليج",
-        "نيو ترك بوست"
-      ],
-      "news_24h": 10,
-      "news_6h": 1,
-      "headlines": [
-        {
-          "t": "أغرب توقعات 2027 .. مرض غامض يُكسب البشر قوى \"خارقة\" - العربية",
-          "s": "العربية",
-          "age_h": 1.2
-        },
-        {
-          "t": "انفجار غامض قرب طهران... اغتيال أم حادث؟ - الشرق الأوسط",
-          "s": "الشرق الأوسط",
-          "age_h": 8.0
-        },
-        {
-          "t": "في ظل ظرف غامض.. العثور على جثة شاب مقتولاً في ريف جبلة - المرصد السوري لحقوق الإنسان",
-          "s": "المرصد السوري لحقوق الإنسان",
-          "age_h": 9.2
-        },
-        {
-          "t": "حرب المناجم المهجورة.. 9 جثث إثر إطلاق نار غامض في جنوب إفريقيا - صحيفة الخليج",
-          "s": "صحيفة الخليج",
-          "age_h": 9.7
-        },
-        {
-          "t": "«عمق المسرح» يعرض «حكاية الصوت الغامض».. 3 أمسيات في الدمام - جهات الإخبارية",
-          "s": "جهات الإخبارية",
-          "age_h": 10.6
-        },
-        {
-          "t": "حادث بحري غامض قبالة سوحار العُمانية: سفينة شحن سائب وقوات عسكرية في قلب الواقعة - نيو ترك بوست",
-          "s": "نيو ترك بوست",
-          "age_h": 11.7
-        }
-      ]
-    },
-    {
-      "seed": "earthquake",
-      "lang": "en",
-      "score": 62.0,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 8.0,
-      "cross_platform": 0,
-      "fit": 4.0,
-      "strong": [
-        "earthquake"
-      ],
-      "weak": [],
-      "reject_hits": [],
-      "sources_n": 42,
-      "sources": [
-        "ABC News - Breaking News, Latest News and Videos",
-        "ABC7 New York",
-        "Aju Press",
-        "Arkansas Radio",
-        "Asia Insurance Review",
-        "CBS News",
-        "Crux: Covering all things Catholic",
-        "Daily Observer"
-      ],
-      "news_24h": 56,
-      "news_6h": 18,
-      "headlines": [
-        {
-          "t": "Earthquake jolts Dhaka - Daily Sun",
-          "s": "Daily Sun",
-          "age_h": 0.3
-        },
-        {
-          "t": "Mild earthquake shakes Bangladesh capital, other parts of country - New Age BD",
-          "s": "New Age BD",
-          "age_h": 0.4
-        },
-        {
-          "t": "Earthquake jolts Dhaka, some parts of Bangladesh - The Daily Star",
-          "s": "The Daily Star",
-          "age_h": 0.4
-        },
-        {
-          "t": "3.2-magnitude earthquake hits Abu Dhabi's Al Sila - Daily Observer",
-          "s": "Daily Observer",
-          "age_h": 0.7
-        },
-        {
-          "t": "Venezuela earthquake six months on: Tens of thousands of displaced families are still struggling to piece their lives back together - Islamic Relief Worldwide",
-          "s": "Islamic Relief Worldwide",
-          "age_h": 0.7
-        },
-        {
-          "t": "Ancient earthquake traces in Gyeongju designated natural monument - Aju Press",
-          "s": "Aju Press",
-          "age_h": 0.8
-        }
-      ]
-    }
-  ],
-  "rejected": [
     {
       "seed": "rescue",
       "lang": "en",
-      "score": 71.7,
+      "score": 70.9,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 6.7,
+      "acceleration": 5.9,
       "cross_platform": 0,
       "fit": 15,
       "strong": [
@@ -538,196 +674,63 @@
         "rescue",
         "trapped"
       ],
-      "weak": [
-        "missing"
-      ],
+      "weak": [],
       "reject_hits": [
         "death"
       ],
-      "sources_n": 81,
+      "sources_n": 75,
       "sources": [
         "13WMAZ",
-        "828 News Now",
         "ABC11 News",
         "ABC7 New York",
         "AL.com",
-        "BBC",
-        "Biblical Recorder",
-        "CBS 17"
+        "AirMed&Rescue",
+        "Anadolu Ajansı",
+        "Asbury Park Press",
+        "BBC"
       ],
-      "news_24h": 89,
-      "news_6h": 24,
+      "news_24h": 81,
+      "news_6h": 19,
       "headlines": [
         {
-          "t": "High-Angle Rescue: Edge Restraint vs. Fall Protection - Fire Engineering",
-          "s": "Fire Engineering",
-          "age_h": 0.8
+          "t": "From bucket brigade to fire and rescue: Blowing Rock’s fire deparment marks a century - Watauga Democrat",
+          "s": "Watauga Democrat",
+          "age_h": 0.3
         },
         {
-          "t": "Afro Dogs give away winter clothing at Rescue Mission - WFMJ",
-          "s": "WFMJ",
-          "age_h": 1.2
+          "t": "Peru landslide death toll jumps as rescue efforts continue - BBC",
+          "s": "BBC",
+          "age_h": 0.5
         },
         {
-          "t": "Hernando County Fire Rescue spends time with Santa - Hernando Sun",
-          "s": "Hernando Sun",
-          "age_h": 1.3
+          "t": "2 fire stations and a rescue boat free fox trapped in a Spanish farm reservoir for over a day - The Cool Down",
+          "s": "The Cool Down",
+          "age_h": 0.9
         },
         {
-          "t": "Mobile Fire-Rescue conducts water rescue at homeless camp on Halls Mill Creek - mynbc15.com",
-          "s": "mynbc15.com",
-          "age_h": 1.4
-        },
-        {
-          "t": "'Maggie the Menace' back home after wild rescue effort in Mandeville marsh - WWLTV.com",
-          "s": "WWLTV.com",
-          "age_h": 1.5
-        },
-        {
-          "t": "MetroSafe dispatcher helps crews rescue adult, 2 children exposed to carbon monoxide - WLKY",
-          "s": "WLKY",
-          "age_h": 2.2
-        }
-      ]
-    },
-    {
-      "seed": "survived",
-      "lang": "en",
-      "score": 68.4,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 4.9,
-      "cross_platform": 0,
-      "fit": 13.5,
-      "strong": [
-        "fire",
-        "survived",
-        "rescue"
-      ],
-      "weak": [
-        "crash"
-      ],
-      "reject_hits": [
-        "rumour"
-      ],
-      "sources_n": 38,
-      "sources": [
-        "A-Z Animals",
-        "ABC7 New York",
-        "AppleValleyNewsNow.com",
-        "ArtDependence",
-        "Bloomberg.com",
-        "Brewbound",
-        "CoinDesk",
-        "Cosmopolitan"
-      ],
-      "news_24h": 41,
-      "news_6h": 8,
-      "headlines": [
-        {
-          "t": "'I'm on fixed income': Disabled Vietnam War veteran could pay more as Florida promises property tax relief - WFLX",
-          "s": "WFLX",
+          "t": "Mass. animal rescue hoping for Christmas miracle to help 2-year-old dog with spinal condition - Boston 25 News",
+          "s": "Boston 25 News",
           "age_h": 1.1
         },
         {
-          "t": "What If Your Insurance Premium Is Being Determined by an Undisclosed Algorithm? - USA Herald",
-          "s": "USA Herald",
-          "age_h": 3.3
+          "t": "Mass. animal rescue hoping for Christmas miracle to help 2-year-old dog with spinal condition - Boston 25 News",
+          "s": "Boston 25 News",
+          "age_h": 1.1
         },
         {
-          "t": "Rescue helps care for puppies that survived Toledo house fire - WTVG",
-          "s": "WTVG",
-          "age_h": 3.7
-        },
-        {
-          "t": "Kamikaze Pilot Who Survived World War II Dies - Newser",
-          "s": "Newser",
-          "age_h": 4.7
-        },
-        {
-          "t": "3 people survive rollover near mile marker 13 as officials warn holiday travelers about drowsy driving - KGNS",
-          "s": "KGNS",
-          "age_h": 5.1
-        },
-        {
-          "t": "A 1910 Christmas tree in Scotland survived a fire and still spins to 'Silent Night' - Yahoo",
+          "t": "Mass. animal rescue hoping for Christmas miracle to help 2-year-old dog with spinal condition - Yahoo",
           "s": "Yahoo",
-          "age_h": 5.2
-        }
-      ]
-    },
-    {
-      "seed": "flood",
-      "lang": "en",
-      "score": 67.2,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 10.2,
-      "cross_platform": 0,
-      "fit": 7.0,
-      "strong": [
-        "flood"
-      ],
-      "weak": [
-        "missing",
-        "storm"
-      ],
-      "reject_hits": [
-        "death"
-      ],
-      "sources_n": 69,
-      "sources": [
-        "9News",
-        "ABC17NEWS",
-        "ABC27",
-        "Around Prague",
-        "Bellingham Herald",
-        "Bergen Record",
-        "CBS News",
-        "Central New Jersey News"
-      ],
-      "news_24h": 96,
-      "news_6h": 39,
-      "headlines": [
-        {
-          "t": "Flood Warning issued December 23 at 10:35PM CST until December 26 at 4:00AM CST by NWS Kansas City/Pleasant Hill MO - ABC17NEWS",
-          "s": "ABC17NEWS",
-          "age_h": 0.4
-        },
-        {
-          "t": "Shelters Flood Impact & Exposure Analysis in Khan Yunis Governorate (Imagery Analysis: 11/12/2026 Published 18/12/2026 V1.) - ReliefWeb",
-          "s": "ReliefWeb",
-          "age_h": 0.4
-        },
-        {
-          "t": "Flash Flood Warning: Georgia, Florida and South Carolina Face 2 to 4 More Inches of Rain Early Thursday - Around Prague",
-          "s": "Around Prague",
-          "age_h": 0.4
-        },
-        {
-          "t": "Shelter Flood Impact Analysis in the Gaza Strip by Neighbourhood (Imagery Analysis: 11/12/2026 Published 22/12/2026 V1.) - ReliefWeb",
-          "s": "ReliefWeb",
-          "age_h": 0.4
-        },
-        {
-          "t": "High Tides Prompt Flood Advisory for Sacramento–San Joaquin Delta Through Christmas Eve - Public Safety News",
-          "s": "Public Safety News",
-          "age_h": 0.5
-        },
-        {
-          "t": "Rain & wind bring power outages and localized flood concerns to Vermont, New York, New Hampshire Christmas Eve - WCAX",
-          "s": "WCAX",
-          "age_h": 0.5
+          "age_h": 1.1
         }
       ]
     },
     {
       "seed": "فيضان",
       "lang": "ar",
-      "score": 65.5,
+      "score": 70.1,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 6.0,
+      "acceleration": 10.6,
       "cross_platform": 0,
       "fit": 9.5,
       "strong": [
@@ -740,123 +743,59 @@
       "reject_hits": [
         "وفاة"
       ],
-      "sources_n": 21,
+      "sources_n": 35,
       "sources": [
-        "ANHA",
-        "Aabbir",
+        "Egypt Today | مصر اليوم",
+        "France 24",
+        "Howl.link",
+        "Masrawy",
         "Public Health Insider",
+        "Vietnam.vn",
         "annahar.com",
-        "إرم نيوز",
-        "البوابة نيوز",
-        "الجزيرة نت",
-        "العين الإخبارية"
+        "elghad.news"
       ],
-      "news_24h": 25,
-      "news_6h": 6,
+      "news_24h": 52,
+      "news_6h": 22,
       "headlines": [
         {
-          "t": "ارتفاع عدد قتلى فيضانات نيبال إلى 4568 بعد إعلان وفاة مئات المفقودين - قناة الغد",
-          "s": "قناة الغد",
-          "age_h": 0.1
+          "t": "كارثة وسط النفايات.. كيف أنهى الفضول حياة طفل عربي؟ - عكاظ",
+          "s": "عكاظ",
+          "age_h": 0.6
         },
         {
-          "t": "ارتفاع عدد قتلى فيضانات نيبال إلى 4568 بعد إعلان وفاة مئات المفقودين - جريدة القدس",
-          "s": "جريدة القدس",
-          "age_h": 0.5
+          "t": "40 ساعة من الاحتجاز.. إنقاذ عمال منجم غمرته السيول في بوليفيا - عكاظ",
+          "s": "عكاظ",
+          "age_h": 1.0
         },
         {
-          "t": "ارتفاع عدد قتلى فيضانات نيبال إلى 4568 بعد إعلان وفاة مئات المفقودين - annahar.com",
-          "s": "annahar.com",
-          "age_h": 0.7
-        },
-        {
-          "t": "ظاهرة «النينو» تجتاح العالم.. فيضانات مدمِّرة وتحذيرات من استمرارها في 2027 - الوطن",
+          "t": "مأساة نيبال تتجاوز 4500 قتيل.. كيف تحولت انهيارات الجليد إلى كارثة إنسانية؟ - الوطن",
           "s": "الوطن",
-          "age_h": 0.8
+          "age_h": 1.3
         },
         {
-          "t": "محادثات مفيدة مع قطة مشاكسة: ماذا تفعل إذا غمرتها الفيضانات؟ - Public Health Insider",
-          "s": "Public Health Insider",
-          "age_h": 2.2
+          "t": "نيمار يتبرع بمبلغ ضخم لبناء منازل لضحايا الفيضانات في البرازيل - إرم نيوز",
+          "s": "إرم نيوز",
+          "age_h": 1.5
         },
         {
-          "t": "الفيضانات تزيد مخاطر انتشار المرض.. التهاب السحايا يهدد أطفال غزة الرضع وسط نقص الأدوية والوقود.. ومئات الإصابات منذ سبتمبر - البوابة نيوز",
-          "s": "البوابة نيوز",
-          "age_h": 3.4
+          "t": "ارتفاع عدد قتلى فيضانات نيبال إلى 4568 شخصاً بعد إعلان وفاة مئات المفقودين – كويت نيوز - Howl.link",
+          "s": "Howl.link",
+          "age_h": 1.7
+        },
+        {
+          "t": "طقس استثنائي يجتاح أمريكا.. ثلوج وفيضانات تعطل حركة السفر (فيديو) - إرم نيوز",
+          "s": "إرم نيوز",
+          "age_h": 2.1
         }
       ]
     },
     {
-      "seed": "كارثة",
-      "lang": "ar",
-      "score": 65.3,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 3.3,
-      "cross_platform": 0,
-      "fit": 12.0,
-      "strong": [
-        "كارثة",
-        "حريق",
-        "انهيار"
-      ],
-      "weak": [],
-      "reject_hits": [
-        "وفاة"
-      ],
-      "sources_n": 22,
-      "sources": [
-        "Kooora",
-        "Reuters",
-        "الجزيرة نت",
-        "الراي",
-        "الرسالة نت",
-        "الشرق الأوسط",
-        "العربي الجديد",
-        "المركز الفلسطيني للإعلام"
-      ],
-      "news_24h": 30,
-      "news_6h": 4,
-      "headlines": [
-        {
-          "t": "ارتفاع عدد قتلى فيضانات نيبال إلى 4568 بعد إعلان وفاة مئات المفقودين - جريدة القدس",
-          "s": "جريدة القدس",
-          "age_h": 0.5
-        },
-        {
-          "t": "نيبال.. ارتفاع عدد قتلى فيضانات إلى 4568 - صوت بيروت إنترناشونال",
-          "s": "صوت بيروت إنترناشونال",
-          "age_h": 0.7
-        },
-        {
-          "t": "نيبال تعلن وفاة 541 آخرين جراء كارثة الانهيار الطيني في أغسطس - الراي",
-          "s": "الراي",
-          "age_h": 1.1
-        },
-        {
-          "t": "إسطنبول تحتضن أمانة آلية الكوارث للعالم التركي: خمس دول في شبكة واحدة - نيو ترك بوست",
-          "s": "نيو ترك بوست",
-          "age_h": 2.2
-        },
-        {
-          "t": "أسطورة يونايتد يستحضر كارثة 1974 ويحذر من سيناريو الهبوط - الشرق الأوسط",
-          "s": "الشرق الأوسط",
-          "age_h": 6.8
-        },
-        {
-          "t": "باراغواي تعلن «كارثة مناخية» لمدة 120 يوماً وتدفع الجيش إلى الميدان - نيو ترك بوست",
-          "s": "نيو ترك بوست",
-          "age_h": 7.3
-        }
-      ]
-    },
-    {
-      "seed": "missing",
+      "seed": "flood",
       "lang": "en",
-      "score": 64.7,
+      "score": 68.4,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 7.7,
+      "acceleration": 11.4,
       "cross_platform": 0,
       "fit": 7.0,
       "strong": [
@@ -864,54 +803,119 @@
       ],
       "weak": [
         "missing",
-        "mystery"
+        "storm"
       ],
       "reject_hits": [
         "death"
       ],
-      "sources_n": 76,
+      "sources_n": 63,
       "sources": [
-        "13newsnow.com",
-        "ABC News - Breaking News, Latest News and Videos",
-        "Action News Jax",
+        "9News",
         "Al Jazeera",
-        "BKMAG",
-        "Big Island Now",
-        "Boston 25 News",
-        "BrownsZone with Scott Petrak -"
+        "Around Prague",
+        "BBC",
+        "Bergen Record",
+        "CBS News",
+        "CT Insider",
+        "CT News Junkie"
       ],
-      "news_24h": 91,
-      "news_6h": 28,
+      "news_24h": 94,
+      "news_6h": 43,
       "headlines": [
         {
-          "t": "Jacks Men win Monday despite missing 4 starters to injury - WTVG",
-          "s": "WTVG",
-          "age_h": 0.5
+          "t": "Comal County budgets $5 million to match a flood project, but the budget names no project - comal.news",
+          "s": "comal.news",
+          "age_h": 0.2
         },
         {
-          "t": "NYPD says no indication of pattern after missing man found dead in creek - The Washington Post",
-          "s": "The Washington Post",
+          "t": "Full moon high tides threaten more flooding along US coastlines - USA Today",
+          "s": "USA Today",
+          "age_h": 0.2
+        },
+        {
+          "t": "Christmas Eve Flood Alert: South Middlebush Road Closed in Franklin Township, Flood Warning in Effect - TAPinto",
+          "s": "TAPinto",
           "age_h": 0.6
         },
         {
-          "t": "2 missing girls found safe in George County; 2 arrested on kidnapping charges - fox10tv.com",
-          "s": "fox10tv.com",
-          "age_h": 1.3
+          "t": "Christmas Eve storm hits NYC, NJ and CT with up to 6 inches of rain, high winds and flood warnings - FOX 5 New York",
+          "s": "FOX 5 New York",
+          "age_h": 0.7
         },
         {
-          "t": "2 missing girls found safe in George County; 2 arrested on kidnapping charges - KBTX News 3",
-          "s": "KBTX News 3",
-          "age_h": 1.3
+          "t": "Connecticut Christmas Eve storm intensifies with flash flood risk, possible record river crest - CT Insider",
+          "s": "CT Insider",
+          "age_h": 0.7
         },
         {
-          "t": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead - Reuters",
-          "s": "Reuters",
+          "t": "Monster Christmas Eve Storm Knocks Out Power To Thousands, Sends Flood Risk Soaring: Latest - DailyVoice.com",
+          "s": "DailyVoice.com",
+          "age_h": 0.8
+        }
+      ]
+    },
+    {
+      "seed": "انهيار",
+      "lang": "ar",
+      "score": 68.3,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 8.8,
+      "cross_platform": 0,
+      "fit": 9.5,
+      "strong": [
+        "زلزال",
+        "انهيار"
+      ],
+      "weak": [
+        "ضحايا"
+      ],
+      "reject_hits": [
+        "وفاة"
+      ],
+      "sources_n": 42,
+      "sources": [
+        "Anadolu Ajansı",
+        "Hespress",
+        "Howl.link",
+        "Masrawy",
+        "Reuters",
+        "Sharjah24",
+        "alyaum",
+        "آخر خبر"
+      ],
+      "news_24h": 51,
+      "news_6h": 18,
+      "headlines": [
+        {
+          "t": "حصاد الذهب 2026.. انهيار استثنائي بعد صعود قياسي - موقع 24",
+          "s": "موقع 24",
+          "age_h": 0.2
+        },
+        {
+          "t": "الإمارات تتضامن مع بيرو إثر انهيار أرضي في بونو - شبكة رؤية الإخبارية",
+          "s": "شبكة رؤية الإخبارية",
+          "age_h": 0.4
+        },
+        {
+          "t": "بالصور .. مشاهد توثق كارثة الانهيارات الطينية في بيرو - زاد الاردن الاخباري",
+          "s": "زاد الاردن الاخباري",
+          "age_h": 0.9
+        },
+        {
+          "t": "تقرير: انهيار مفاوضات إيبسويتش تاون مع المدرب المساعد للمنتخب الإنجليزي - بوابة الأهرام",
+          "s": "بوابة الأهرام",
+          "age_h": 1.0
+        },
+        {
+          "t": "بالصور.. مشاهد توثق كارثة الانهيارات الطينية في بيرو - آخر خبر",
+          "s": "آخر خبر",
           "age_h": 1.5
         },
         {
-          "t": "Norfolk police seek help finding missing man - 13newsnow.com",
-          "s": "13newsnow.com",
-          "age_h": 1.6
+          "t": "الإمارات تتضامن مع بيرو وتعزّي في ضحايا الانهيار الأرضي - Sharjah24",
+          "s": "Sharjah24",
+          "age_h": 1.7
         }
       ]
     }
