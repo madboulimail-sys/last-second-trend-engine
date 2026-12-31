@@ -1,5 +1,5 @@
 {
-  "run_at_utc": "2026-12-31T12:07:26.432069+00:00",
+  "run_at_utc": "2026-12-31T20:51:05.062337+00:00",
   "elapsed_s": 3.0,
   "source_status": {
     "trends_eg": "stale",
@@ -18,201 +18,81 @@
   "passed_filter": 16,
   "top": [
     {
-      "seed": "حريق",
-      "lang": "ar",
-      "score": 72.5,
+      "seed": "flood",
+      "lang": "en",
+      "score": 77.5,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 9.0,
+      "acceleration": 12.5,
       "cross_platform": 0,
-      "fit": 13.5,
+      "fit": 15,
       "strong": [
-        "حريق",
-        "انفجار",
-        "سفينة"
+        "flood",
+        "fire",
+        "avalanche"
       ],
       "weak": [
-        "مجهول"
+        "storm",
+        "crash"
       ],
       "reject_hits": [],
-      "sources_n": 24,
+      "sources_n": 60,
       "sources": [
-        "CNN Arabic",
-        "E C O N O M Y - N E W S",
-        "Howl.Link",
-        "Masrawy",
-        "Vietnam.vn",
-        "annahar.com",
-        "البوابة نيوز",
-        "الشرق"
+        "ABC News - Breaking News, Latest News and Videos",
+        "ABC10",
+        "ABC30 Fresno",
+        "ABC7 Los Angeles",
+        "Alamosa Citizen",
+        "CBC",
+        "CBS News",
+        "Community Forward Redlands"
       ],
-      "news_24h": 39,
-      "news_6h": 14,
+      "news_24h": 90,
+      "news_6h": 45,
       "headlines": [
         {
-          "t": "أخبار المحافظات - عدن الغد",
-          "s": "عدن الغد",
-          "age_h": 0.1
-        },
-        {
-          "t": "حريق يُخرج محوّلة الجاعونة عن الخدمة في اليرموك.. وتجهيز أخرى بشارع حيفا - بوابة اللاجئين الفلسطينيين",
-          "s": "بوابة اللاجئين الفلسطينيين",
-          "age_h": 0.2
-        },
-        {
-          "t": "مهندس من تريم بحضرموت ينال اعتماداً دولياً في الحماية من الحرائق - المصدر أونلاين",
-          "s": "المصدر أونلاين",
-          "age_h": 1.1
-        },
-        {
-          "t": "خطأ على الأرض ينتهي بحريق.. اصطدام مقاتلتين تابعتين لسلاح الجو التايواني في أريزونا - Masrawy",
-          "s": "Masrawy",
-          "age_h": 1.4
-        },
-        {
-          "t": "إخماد حريق داخل شقة سكنية فى العجوزة دون إصابات - اليوم السابع",
-          "s": "اليوم السابع",
-          "age_h": 1.8
-        },
-        {
-          "t": "نيابة الشرابية تتسلم تقرير الأمن الصناعي بشأن حريق ورشة أحذية - Masrawy",
-          "s": "Masrawy",
-          "age_h": 1.9
-        }
-      ]
-    },
-    {
-      "seed": "عالق",
-      "lang": "ar",
-      "score": 71.5,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 9.5,
-      "cross_platform": 0,
-      "fit": 12.0,
-      "strong": [
-        "انفجار",
-        "عالق",
-        "الأنقاض"
-      ],
-      "weak": [],
-      "reject_hits": [],
-      "sources_n": 20,
-      "sources": [
-        "ARABNEWS24.CA",
-        "Euronews.com",
-        "Roj News",
-        "آخر خبر",
-        "أمد للإعلام",
-        "المشهد اليمني",
-        "الهيئة الوطنية للإعلام",
-        "اندبندنت عربية"
-      ],
-      "news_24h": 21,
-      "news_6h": 8,
-      "headlines": [
-        {
-          "t": "الادميرال سياري: ترامب مني بالهزيمة أمام إيران وعالق في مأزق - قناة العالم",
-          "s": "قناة العالم",
+          "t": "30 years after Reno’s historic flood, local agencies are still working to reduce the risk - KRXI",
+          "s": "KRXI",
           "age_h": 0.0
         },
         {
-          "t": "بأمر أميركي.. عناصر الحرس الثوري عالقون في تايلاند - Roj News",
-          "s": "Roj News",
-          "age_h": 0.2
+          "t": "California storms live updates: Rose Parade postponed as heavy rain and snow pound the West Coast - Yahoo",
+          "s": "Yahoo",
+          "age_h": 0.1
         },
         {
-          "t": "سي . ان . ان : آلاف الأمريكيين عالقون في كوبا بعد الضربات التي شنتها واشنطن . - وكالة الأنباء الليبية",
-          "s": "وكالة الأنباء الليبية",
+          "t": "Dangerous storm arrives in SoCal, triggering road closures, flash flood warnings - The Spokesman-Review",
+          "s": "The Spokesman-Review",
           "age_h": 0.5
         },
         {
-          "t": "آلاف الأمريكيين عالقون في كوبا بعد تعليق الرحلات الجوية إثر الضربات الأمريكية - جـريـدة الوطن",
-          "s": "جـريـدة الوطن",
-          "age_h": 1.1
+          "t": "Orange County flood control project gets up to $150 million in federal funding - Los Angeles Times",
+          "s": "Los Angeles Times",
+          "age_h": 0.7
         },
         {
-          "t": "تأخر افتتاح «تكنوبارك تيزنيت» يحرج الوزير رحو.. مشروع رقمي عالق رغم مرور آجال الإنجاز - زنقة 20",
-          "s": "زنقة 20",
-          "age_h": 1.7
+          "t": "Flood advisory active for San Bernardino County Thursday afternoon due to excessive rainfall - San Bernardino Sun",
+          "s": "San Bernardino Sun",
+          "age_h": 0.8
         },
         {
-          "t": "المغرب يعيد 371 مهاجرا غامبيا عالقا إلى بلادهم - صوت المغرب",
-          "s": "صوت المغرب",
-          "age_h": 2.8
-        }
-      ]
-    },
-    {
-      "seed": "اختفاء",
-      "lang": "ar",
-      "score": 69.6,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 15.6,
-      "cross_platform": 0,
-      "fit": 4.0,
-      "strong": [
-        "اختفاء"
-      ],
-      "weak": [],
-      "reject_hits": [],
-      "sources_n": 15,
-      "sources": [
-        "Howl.Link",
-        "JawharaFM",
-        "annahar.com",
-        "أفريكا نيوز",
-        "الأول",
-        "البيان",
-        "الترا العراق",
-        "العربية"
-      ],
-      "news_24h": 16,
-      "news_6h": 10,
-      "headlines": [
-        {
-          "t": "دراسة: قيود \"كوفيد -19\" أدت إلى اختفاء إحدى سلالات الإنفلونزا الرئيسية | AlMada - أخبار لبنان والعالم - Howl.Link",
-          "s": "Howl.Link",
-          "age_h": 1.6
-        },
-        {
-          "t": "دراسة: قيود “كوفيد -19” أدت إلى اختفاء إحدى سلالات الإنفلونزا الرئيسية - شفقنا العربي",
-          "s": "شفقنا العربي",
-          "age_h": 2.8
-        },
-        {
-          "t": "اختفاء زر تعديل الرسائل في ChatGPT يثير شكاوى المستخدمين.. ما السبب وكيف يمكن تجاوز المشكلة؟ - رأي اليوم",
-          "s": "رأي اليوم",
-          "age_h": 2.9
-        },
-        {
-          "t": "خرج من السجن بالخطأ.. لغز اختفاء أخطر تجار المخدرات في فرنسا - شبكة رؤية الإخبارية",
-          "s": "شبكة رؤية الإخبارية",
-          "age_h": 2.9
-        },
-        {
-          "t": "اختفاء شاب نجفي.. إعلان لبيع دراجة على \"فيسبوك\" ينتهي بجثة في برميل ماء - الترا العراق",
-          "s": "الترا العراق",
-          "age_h": 3.5
-        },
-        {
-          "t": "الاستخبارات تفك لغز اختفاء شاب في النجف وتلقي القبض على متهمين بقتله - وكالة بغداد اليوم الاخبارية",
-          "s": "وكالة بغداد اليوم الاخبارية",
-          "age_h": 3.7
+          "t": "Historic Madonna Inn floods amid California storms - San Francisco Chronicle",
+          "s": "San Francisco Chronicle",
+          "age_h": 0.8
         }
       ]
     },
     {
       "seed": "trapped",
       "lang": "en",
-      "score": 69.4,
+      "score": 74.2,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 5.9,
+      "acceleration": 9.2,
       "cross_platform": 0,
-      "fit": 13.5,
+      "fit": 15,
       "strong": [
+        "fire",
         "rescue",
         "avalanche",
         "trapped"
@@ -221,378 +101,510 @@
         "crash"
       ],
       "reject_hits": [],
-      "sources_n": 48,
+      "sources_n": 32,
       "sources": [
+        "11Alive.com",
         "12News",
-        "24/7 Wall St.",
         "ABC News - Breaking News, Latest News and Videos",
-        "Al Arabiya English",
+        "AP News",
+        "Akron Beacon Journal",
         "Al Jazeera",
-        "AltChar",
-        "BBC",
-        "Bushwick Daily"
+        "CBC",
+        "CityNews Kitchener"
       ],
-      "news_24h": 51,
-      "news_6h": 12,
+      "news_24h": 38,
+      "news_6h": 14,
       "headlines": [
         {
-          "t": "Trapped Americans in Cuba speak out - WBTV",
-          "s": "WBTV",
-          "age_h": 0.3
+          "t": "Lindsay and Craig Foreman say they are trapped in an unending cycle of hope and crushing disappointment inside Iran’s notorious Evin prison.\n\nThe 54-year-olds were detained as they travelled the world on their motorbike and have spent nearly two years behind bars.\n\nSentenced to 10 years in February 2026, they were arrested and accused of espionage the January prior.\n\nNow they have penned an open letter calling on international governments to step in, signed alongside German-based Turkish aid worker Serkan Eren and German film-maker Bastain Brüsecke.\n\nDated December 18, the German-language letter was posted on German aid organisation STELP’s Instagram page on December 28.\n\nIn it, they claim they have been subject to 'relentless psychological pressure'.\n\nThe letter states: \"We have endured the terrifying noise and sight of bombs, and we have witnessed the devastation caused by the attack on Evin—an assault that has left the prison in a war-torn state.\"\n\nIt adds that access to medical car - Facebook",
+          "s": "Facebook",
+          "age_h": 0.7
         },
         {
-          "t": "Trapped Americans in Cuba speak out - KGNS",
-          "s": "KGNS",
-          "age_h": 0.3
+          "t": "Man trapped under scissor lift rescued by forklift, taken to ECMC - WIVB News 4",
+          "s": "WIVB News 4",
+          "age_h": 2.0
         },
         {
-          "t": "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir - ABC News - Breaking News, Latest News and Videos",
-          "s": "ABC News - Breaking News, Latest News and Videos",
-          "age_h": 2.4
+          "t": "Man trapped under scissor lift rescued by forklift, taken to ECMC - Yahoo",
+          "s": "Yahoo",
+          "age_h": 2.0
         },
         {
-          "t": "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir - Herald Bulletin",
-          "s": "Herald Bulletin",
-          "age_h": 2.7
-        },
-        {
-          "t": "In Photos | Avalanche Triggers Rescue Operations As Teams Race To Reach Trapped People - Outlook India",
-          "s": "Outlook India",
-          "age_h": 2.9
-        },
-        {
-          "t": "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir - The Batesville Daily Guard",
-          "s": "The Batesville Daily Guard",
-          "age_h": 2.9
-        }
-      ]
-    },
-    {
-      "seed": "زلزال",
-      "lang": "ar",
-      "score": 68.7,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 10.7,
-      "cross_platform": 0,
-      "fit": 8.0,
-      "strong": [
-        "زلزال",
-        "انفجار"
-      ],
-      "weak": [],
-      "reject_hits": [],
-      "sources_n": 36,
-      "sources": [
-        "Fana News -",
-        "Howl.Link",
-        "LBCI Lebanon",
-        "Mosaique FM",
-        "Shabiba",
-        "Sharjah24",
-        "annahar.com",
-        "https://www.akhbaralyawm.com/"
-      ],
-      "news_24h": 49,
-      "news_6h": 21,
-      "headlines": [
-        {
-          "t": "زلزال بقوة 6.1 درجات يهز سواحل جاوا الشرقية الإندونيسية ولا خطر تسونامي - نيو ترك بوست",
-          "s": "نيو ترك بوست",
-          "age_h": 1.2
-        },
-        {
-          "t": "زلزال بقوة 6.1 درجات يضرب إندونيسيا - https://www.sabanew.net/",
-          "s": "https://www.sabanew.net/",
-          "age_h": 1.9
-        },
-        {
-          "t": "زلزال ميانمار يكشف المستحيل.. ماذا حدث فى الأرض؟ - صدى البلد",
-          "s": "صدى البلد",
-          "age_h": 2.4
-        },
-        {
-          "t": "زلزال بقوة 6.1 درجة يضرب قبالة ساحل جزيرة جاوا الإندونيسية - برلمان.كوم",
-          "s": "برلمان.كوم",
+          "t": "California Man Refuses To Give Up On Heron Trapped In Fishing Line - Yahoo",
+          "s": "Yahoo",
           "age_h": 2.8
         },
         {
-          "t": "إندونيسيا.. زلزال بقوة 6 درجات يضرب قبالة سواحل جاوا الشرقية | التلفزيون العربي - التلفزيون العربي",
-          "s": "التلفزيون العربي",
-          "age_h": 3.7
+          "t": "Beulah Fire rescues dog trapped in Lake Harding - Valley Times-News",
+          "s": "Valley Times-News",
+          "age_h": 4.2
         },
         {
-          "t": "زلزال بقوة 6.1 درجات يضرب قبالة سواحل جاوا الإندونيسية - شبكة الساعة",
-          "s": "شبكة الساعة",
-          "age_h": 4.5
+          "t": "Rescuers Face Unusual Challenge After Discovering Cow Trapped In Tight Space - Yahoo",
+          "s": "Yahoo",
+          "age_h": 4.8
         }
       ]
     },
     {
-      "seed": "سفينة",
-      "lang": "ar",
-      "score": 68.3,
+      "seed": "rescue",
+      "lang": "en",
+      "score": 74.0,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 10.3,
+      "acceleration": 10.5,
       "cross_platform": 0,
-      "fit": 8.0,
+      "fit": 13.5,
       "strong": [
-        "غرق",
-        "سفينة"
+        "fire",
+        "rescue",
+        "trapped"
       ],
-      "weak": [],
+      "weak": [
+        "storm"
+      ],
       "reject_hits": [],
-      "sources_n": 33,
+      "sources_n": 79,
       "sources": [
-        "ARABNEWS24.CA",
-        "Anadolu Ajansı",
-        "Euronews.com",
-        "Howl.Link",
-        "InfoMigrants",
-        "Iran International",
-        "Kooora",
-        "Kurdistan24"
+        "12newsnow.com",
+        "715Newsroom.com",
+        "98.5 KYGO",
+        "ABC4 Utah",
+        "ABC7 Bay Area",
+        "ABC7 Chicago",
+        "Akron Beacon Journal",
+        "BBC"
       ],
-      "news_24h": 51,
-      "news_6h": 21,
+      "news_24h": 86,
+      "news_6h": 36,
       "headlines": [
         {
-          "t": "تعرض 22 سفينة لهجمات في مضيق هرمز منذ مطلع كانون الأول - سانا",
-          "s": "سانا",
-          "age_h": 0.1
+          "t": "Camper fire reported in Weeki Wachee, Hernando County Fire Rescue says - Tampa Bay 28",
+          "s": "Tampa Bay 28",
+          "age_h": 0.7
         },
         {
-          "t": "شركة كوسكو للشحن تختتم العام بطلبية سفن حاويات بقيمة مليار دولار - جريدة المال",
-          "s": "جريدة المال",
-          "age_h": 0.1
+          "t": "‘Yellowjackets’ Stars on Tai and Van After the Rescue - Gayety",
+          "s": "Gayety",
+          "age_h": 0.7
         },
         {
-          "t": "ميناء دمياط يستقبل 12 سفينة ويتداول أكثر من 131 ألف طن بضائع واردة خلال 24 ساعة - المصري اليوم",
-          "s": "المصري اليوم",
-          "age_h": 0.6
-        },
-        {
-          "t": "الممرات البحرية في 2026 من شرايين للتجارة إلى أدوات للنفوذ الجيوسياسي - Howl.Link",
-          "s": "Howl.Link",
-          "age_h": 1.0
-        },
-        {
-          "t": "الجيش الإيراني: هرمز يخضع للسيطرة الكاملة لنا ونحذر أي سفينة مخالفة - صدى البلد",
-          "s": "صدى البلد",
+          "t": "New Lawsuit Accuses Miranda's Rescue Operators of Racketeering, Killing Surrendered Animals and Faking Adoption Reports - Lost Coast Outpost",
+          "s": "Lost Coast Outpost",
           "age_h": 1.2
         },
         {
-          "t": "مركز بحري: 22 سفينة تعرضت لهجمات بمضيق هرمز منذ مطلع ديسمبر - وكالة الصحافة الفلسطينية - صفا",
-          "s": "وكالة الصحافة الفلسطينية - صفا",
+          "t": "Summit County Search and Rescue responded to calls every 2.5 days in 2026 - Park Record | Park City, Utah",
+          "s": "Park Record | Park City, Utah",
+          "age_h": 1.2
+        },
+        {
+          "t": "Kayaker Finds Pelican Dangling Above Rough Water — Sparking A ‘Nerve Wracking’ Rescue - The Dodo",
+          "s": "The Dodo",
           "age_h": 1.3
+        },
+        {
+          "t": "Renegade Paws Rescue founder Jennifer Taylor dies after battle with cancer - WJCL",
+          "s": "WJCL",
+          "age_h": 1.4
         }
       ]
     },
     {
-      "seed": "disaster",
-      "lang": "en",
-      "score": 66.5,
+      "seed": "غرق",
+      "lang": "ar",
+      "score": 71.5,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 8.5,
+      "acceleration": 6.5,
       "cross_platform": 0,
-      "fit": 8.0,
+      "fit": 15,
+      "strong": [
+        "غرق",
+        "إنقاذ",
+        "سفينة"
+      ],
+      "weak": [
+        "سقوط",
+        "ضحايا"
+      ],
+      "reject_hits": [],
+      "sources_n": 21,
+      "sources": [
+        "BBC",
+        "Masrawy",
+        "اخبارك نت",
+        "البوابة نيوز",
+        "التلفزيون العربي",
+        "الرسالة نت",
+        "الشرق الأوسط",
+        "الشرق رياضة"
+      ],
+      "news_24h": 31,
+      "news_6h": 8,
+      "headlines": [
+        {
+          "t": "أخبار مصر : الأمطار والفيضانات تحاصران نازحي غزة.. غرق الخيام والمباني المتضررة يفاقم معاناة الشتاء - نافذة على العالم",
+          "s": "نافذة على العالم",
+          "age_h": 1.2
+        },
+        {
+          "t": "الأمطار والفيضانات تحاصران نازحي غزة.. غرق الخيام والمباني المتضررة يفاقم معاناة الشتاء - صدى البلد",
+          "s": "صدى البلد",
+          "age_h": 1.5
+        },
+        {
+          "t": "رغم برودة الطقس.. محمد يقفز في الترعة لإنقاذ 3 شباب انقلبت بهم دراجة.. صور - اليوم السابع",
+          "s": "اليوم السابع",
+          "age_h": 2.3
+        },
+        {
+          "t": "أنباء عن غرق سفينة شحن روسية قبالة مصر - الشرق الأوسط",
+          "s": "الشرق الأوسط",
+          "age_h": 4.0
+        },
+        {
+          "t": "مصر: غرق حي التجمع الراقي بمياه الأمطار يثير انتقادات وتندراً - الشرق الأوسط",
+          "s": "الشرق الأوسط",
+          "age_h": 4.1
+        },
+        {
+          "t": "بعد العثور على جثمان طفلة.. ارتفاع حصيلة ضحايا غرق السيارة في الرقة إلى أربعة | تلفزيون سوريا - تلفزيون سوريا",
+          "s": "تلفزيون سوريا",
+          "age_h": 4.9
+        }
+      ]
+    },
+    {
+      "seed": "غامض",
+      "lang": "ar",
+      "score": 71.4,
+      "velocity": 25,
+      "outlier": 24.2,
+      "acceleration": 16.7,
+      "cross_platform": 0,
+      "fit": 5.5,
+      "strong": [
+        "انفجار"
+      ],
+      "weak": [
+        "غامض"
+      ],
+      "reject_hits": [],
+      "sources_n": 11,
+      "sources": [
+        "Attasiaa",
+        "Nichan.ma",
+        "https://www.akhbaralyawm.com/",
+        "البيان",
+        "الشرق الأوسط",
+        "العين الإخبارية",
+        "الكتائب",
+        "بوابة الغد"
+      ],
+      "news_24h": 12,
+      "news_6h": 8,
+      "headlines": [
+        {
+          "t": "توقعات بابا فانغا لعام 2027: نهاية حكم بوتين ووباء غامض للبشر - وكالة سوا الإخبارية",
+          "s": "وكالة سوا الإخبارية",
+          "age_h": 1.9
+        },
+        {
+          "t": "الروبوتات تدخل على خط مراكز النداء.. مستقبل غامض لآلاف الأجراء المغاربة - Nichan.ma",
+          "s": "Nichan.ma",
+          "age_h": 2.7
+        },
+        {
+          "t": "نبوءات مرعبة لبابا فانغا... رحيل بوتين ومرض غامض وقدرات خارقة! - الكتائب",
+          "s": "الكتائب",
+          "age_h": 3.6
+        },
+        {
+          "t": "ما هو «الفيروس الغامض»؟.. ستة فيروسات تنفسية قد تفسر تكرار الأعراض - بوابة الغد",
+          "s": "بوابة الغد",
+          "age_h": 3.7
+        },
+        {
+          "t": "فيروس غامض يضرب الملايين.. أطباء يحذرون من انتشار 6 أنواع من الفيروسات التنفسية وأعراضها - صدى البلد",
+          "s": "صدى البلد",
+          "age_h": 3.9
+        },
+        {
+          "t": "عالم غامض وأبراج عملاقة تحت المحيط .. ما سر المدينة المفقودة؟ - البيان",
+          "s": "البيان",
+          "age_h": 4.7
+        }
+      ]
+    },
+    {
+      "seed": "collapse",
+      "lang": "en",
+      "score": 71.1,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 10.1,
+      "cross_platform": 0,
+      "fit": 11.0,
       "strong": [
         "collapse",
-        "avalanche"
+        "survived"
       ],
-      "weak": [],
+      "weak": [
+        "missing",
+        "storm"
+      ],
       "reject_hits": [],
       "sources_n": 59,
       "sources": [
-        "12newsnow.com",
-        "ABS-CBN",
-        "AL.com",
-        "Alabama Political Reporter",
-        "Baptist Press",
-        "Bioengineer.org",
-        "Black Belt News Network",
-        "Business Insurance"
+        "ABC News - Breaking News, Latest News and Videos",
+        "Atlantic Council",
+        "Audacy",
+        "BVM Sports",
+        "Boston 25 News",
+        "Buffalo News",
+        "CBS News",
+        "ClutchPoints"
       ],
-      "news_24h": 62,
-      "news_6h": 21,
+      "news_24h": 69,
+      "news_6h": 28,
       "headlines": [
         {
-          "t": "J&K avalanche LIVE: Many feared dead as massive avalanche strikes Gurez area - The Hindu",
-          "s": "The Hindu",
-          "age_h": 0.0
+          "t": "Construction worker is injured following wall collapse at Attleboro demolition site - WJAR",
+          "s": "WJAR",
+          "age_h": 0.4
         },
         {
-          "t": "Disaster preparedness - Times-Standard",
-          "s": "Times-Standard",
-          "age_h": 0.5
+          "t": "Great Lakes Cheese to remove four silos after water silo collapse - WIVB News 4",
+          "s": "WIVB News 4",
+          "age_h": 0.8
         },
         {
-          "t": "Jasper County judge issues new disaster declaration after EF3 tornado - 12newsnow.com",
-          "s": "12newsnow.com",
-          "age_h": 0.5
+          "t": "California coastal homes face collapse, but 'managed retreat' remains deeply unpopular - Yahoo",
+          "s": "Yahoo",
+          "age_h": 1.7
         },
         {
-          "t": "Elizabeth Renzetti: There is one thing you need when disaster arrives and its not a blast door or a shotgun - Toronto Star",
-          "s": "Toronto Star",
-          "age_h": 1.1
+          "t": "Water main break caused roadway collapse in Waterbury, officials say - New Haven Register",
+          "s": "New Haven Register",
+          "age_h": 2.2
         },
         {
-          "t": "It was a bad year for climate disasters — and an even worse year for preventing them - CNN",
-          "s": "CNN",
-          "age_h": 1.1
+          "t": "Beach Boulevard collapses near Pacifica Pier, two homes yellow-tagged - Coastside News",
+          "s": "Coastside News",
+          "age_h": 2.5
         },
         {
-          "t": "One-Day Simulation Linked to Higher Disaster Confidence in Medical Students - Bioengineer.org",
-          "s": "Bioengineer.org",
-          "age_h": 1.6
+          "t": "How the Mike Tomlin Shadow is Amplifying Mike McCarthy's Collapse - Yahoo Sports",
+          "s": "Yahoo Sports",
+          "age_h": 2.8
         }
       ]
     },
     {
-      "seed": "طائرة",
-      "lang": "ar",
-      "score": 64.7,
+      "seed": "missing",
+      "lang": "en",
+      "score": 69.0,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 6.7,
+      "acceleration": 12.0,
       "cross_platform": 0,
-      "fit": 8.0,
+      "fit": 7.0,
       "strong": [
-        "حريق",
-        "طائرة"
+        "avalanche"
       ],
-      "weak": [],
+      "weak": [
+        "missing",
+        "crash"
+      ],
       "reject_hits": [],
-      "sources_n": 36,
+      "sources_n": 75,
       "sources": [
-        "Argaam",
-        "Attasiaa",
-        "CNN Arabic",
-        "Howl.Link",
-        "Masrawy",
-        "PANET",
-        "TRT عربي",
-        "Tourism Daily News"
+        "12News",
+        "97.3 The Dawg",
+        "ABC11 News",
+        "ABC15 Arizona",
+        "Al Jazeera",
+        "BBC",
+        "Bleacher Report",
+        "Boston 25 News"
       ],
-      "news_24h": 56,
-      "news_6h": 15,
+      "news_24h": 81,
+      "news_6h": 39,
       "headlines": [
         {
-          "t": "\"الاتحاد\" تضيف 27 طائرة إلى أسطولها 2026 - صحيفة الخليج",
-          "s": "صحيفة الخليج",
+          "t": "Search underway for missing Faulkner County teen - THV11",
+          "s": "THV11",
           "age_h": 0.1
         },
         {
-          "t": "الخطوط التركية تعيد رسم صفقتها مع إيرباص: نموذج جديد لـ25 طائرة وطلب مؤكد لـ10 - نيو ترك بوست",
-          "s": "نيو ترك بوست",
-          "age_h": 0.8
+          "t": "Missing Durham child: Police search for 11-year-old Sire James Taylor - ABC11 News",
+          "s": "ABC11 News",
+          "age_h": 0.3
         },
         {
-          "t": "50 حادثة في عام.. أمريكا تحصّن مواقعها وقوافلها النووية بـ«الليزر والميكروويف» - صحيفة الخليج",
-          "s": "صحيفة الخليج",
+          "t": "Missing Child in Durham, Sire James Taylor - WRAL",
+          "s": "WRAL",
+          "age_h": 0.4
+        },
+        {
+          "t": "74-year-old man missing since Dec. 30, PPB asks public for help - KATU",
+          "s": "KATU",
+          "age_h": 0.5
+        },
+        {
+          "t": "Enfield Police asks for public’s help in finding missing woman - Western Mass News",
+          "s": "Western Mass News",
+          "age_h": 0.6
+        },
+        {
+          "t": "Mizzou football missing key starters for the Kinder's Texas Bowl - KOMU 8",
+          "s": "KOMU 8",
+          "age_h": 0.6
+        }
+      ]
+    },
+    {
+      "seed": "عالق",
+      "lang": "ar",
+      "score": 64.0,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 10.0,
+      "cross_platform": 0,
+      "fit": 4.0,
+      "strong": [
+        "عالق"
+      ],
+      "weak": [],
+      "reject_hits": [],
+      "sources_n": 19,
+      "sources": [
+        "CNN Arabic",
+        "DW.com",
+        "Djelfa Info",
+        "Roj News",
+        "Sharjah24",
+        "https://inews.ma/",
+        "i3lam tv - إعلام تيفي",
+        "التلفزيون العربي"
+      ],
+      "news_24h": 20,
+      "news_6h": 8,
+      "headlines": [
+        {
+          "t": "ترامب: نعمل على إخراج الأميركيين العالقين في كوبا - Sharjah24",
+          "s": "Sharjah24",
+          "age_h": 0.2
+        },
+        {
+          "t": "أكثر من 100 مهاجر عالقون \"وسط أمواج عاتية\" في المتوسط ليلة رأس سنة 2027 - DW.com",
+          "s": "DW.com",
+          "age_h": 0.5
+        },
+        {
+          "t": "ترمب يعمل على إخراج الأميركيين العالقين في كوبا.. وهافانا تدعو للحوار - قناة الغد",
+          "s": "قناة الغد",
           "age_h": 1.0
         },
         {
-          "t": "القاهرة الإخبارية: طائرات مسيرة تستهدف فندقا في مدينة القضارف بالسودان - بوابة أخبار اليوم الإلكترونية",
-          "s": "بوابة أخبار اليوم الإلكترونية",
-          "age_h": 1.1
+          "t": "عقب الضربات.. ترامب يعلن العمل على إخراج الأمريكيين العالقين في كوبا - CNN Arabic",
+          "s": "CNN Arabic",
+          "age_h": 1.3
         },
         {
-          "t": "خطوة جديدة في صيانة طائرات «إيرباص» بالنواصر - Attasiaa",
-          "s": "Attasiaa",
-          "age_h": 1.4
+          "t": "قبل مواجهة خيتافي.. ريال مدريد يعلن إصابة كورتوا بالتواء في الكاحل | التلفزيون العربي - التلفزيون العربي",
+          "s": "التلفزيون العربي",
+          "age_h": 2.0
         },
         {
-          "t": "\"إيرباص\" تتجه نحو إنهاء 2026 دون تحقيق حجم التسليمات المستهدف - العربية",
-          "s": "العربية",
-          "age_h": 1.6
+          "t": "المغرب يساهم في إعادة 371 مواطنا غامبيا كانوا عالقين فوق أراضيه - i3lam tv - إعلام تيفي",
+          "s": "i3lam tv - إعلام تيفي",
+          "age_h": 4.3
         }
       ]
     }
   ],
   "rejected": [
     {
-      "seed": "إنقاذ",
-      "lang": "ar",
-      "score": 80.5,
+      "seed": "avalanche",
+      "lang": "en",
+      "score": 73.5,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 15.5,
+      "acceleration": 12.5,
       "cross_platform": 0,
-      "fit": 15,
+      "fit": 11.0,
       "strong": [
-        "حريق",
-        "غرق",
-        "انهيار",
-        "إنقاذ"
+        "flood",
+        "avalanche"
       ],
       "weak": [
-        "ضحايا"
+        "storm",
+        "crash"
       ],
       "reject_hits": [
-        "وفاة",
-        "مات"
+        "death"
       ],
-      "sources_n": 26,
+      "sources_n": 67,
       "sources": [
-        "Africa For Press",
-        "PANET",
-        "Vietnam.vn",
-        "إرم نيوز",
-        "البوابة نيوز",
-        "الديار",
-        "الشرق",
-        "الشرق الأوسط"
+        "1490 WMRN",
+        "ABC10",
+        "AP News",
+        "Action Network",
+        "Active NorCal",
+        "Al Jazeera",
+        "BBC",
+        "Bloomberg"
       ],
-      "news_24h": 37,
-      "news_6h": 23,
+      "news_24h": 84,
+      "news_6h": 42,
       "headlines": [
         {
-          "t": "وفاة حارس سانتوس غرقا رواية ترجح محاولته إنقاذ طفله الرضيع - Africa For Press",
-          "s": "Africa For Press",
-          "age_h": 0.1
+          "t": "How to Watch Avalanche at Mammoth in the Winter Classic (Dec. 31): Time, TV Channel, Live Stream - On Tap Sports Net",
+          "s": "On Tap Sports Net",
+          "age_h": 0.3
         },
         {
-          "t": "فيديو صادم يوثق اللحظات الأخيرة لوفاة حارس سانتوس أثناء محاولة إنقاذ ابنه - مجلة الرجل",
-          "s": "مجلة الرجل",
+          "t": "At least 31 killed as avalanche buries village in Indian Kashmir - The Spokesman-Review",
+          "s": "The Spokesman-Review",
           "age_h": 0.5
         },
         {
-          "t": "رواية بطولية.. حارس سانتوس حاول إنقاذ رضيعه فغرق معه - سكاي نيوز عربية",
-          "s": "سكاي نيوز عربية",
-          "age_h": 0.5
+          "t": "Avalanche danger is 'extreme' in Tahoe as ski resorts dig out 6 feet of snow - SFGATE",
+          "s": "SFGATE",
+          "age_h": 0.6
         },
         {
-          "t": "ديوجينيس ضحّى بحياته في محاولة لإنقاذ طفله من الغرق - الشرق الأوسط",
-          "s": "الشرق الأوسط",
+          "t": "Skiers accidentally trigger avalanche on Mt. Washington in N.H. - MassLive",
+          "s": "MassLive",
+          "age_h": 0.6
+        },
+        {
+          "t": "How to watch the Utah Mammoth vs. Colorado Avalanche in Winter Classic for free tonight - MLive.com",
+          "s": "MLive.com",
           "age_h": 0.7
         },
         {
-          "t": "محافظ أسيوط ينعى ضحيتي انهيار منزل بقرية البربا ويوجه بتشكيل لجنة هندسية وإخلاء المجاورين - المصري اليوم",
-          "s": "المصري اليوم",
-          "age_h": 0.8
-        },
-        {
-          "t": "\"فشلت في إنقاذ ابني\".. أرملة حارس سانتوس تكشف تفاصيل مأساة القارب - إرم نيوز",
-          "s": "إرم نيوز",
-          "age_h": 1.8
+          "t": "Colorado avalanche danger expected to increase this weekend as major snowstorm moves into mountains - CBS News",
+          "s": "CBS News",
+          "age_h": 1.1
         }
       ]
     },
     {
-      "seed": "avalanche",
+      "seed": "survived",
       "lang": "en",
-      "score": 79.0,
+      "score": 73.0,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 15.5,
+      "acceleration": 9.5,
       "cross_platform": 0,
       "fit": 13.5,
       "strong": [
-        "flood",
-        "avalanche",
+        "survived",
+        "survivor",
         "trapped"
       ],
       "weak": [
@@ -601,262 +613,65 @@
       "reject_hits": [
         "death"
       ],
-      "sources_n": 60,
+      "sources_n": 35,
       "sources": [
-        "5 EYEWITNESS NEWS",
-        "ABC News - Breaking News, Latest News and Videos",
-        "ABC7 Bay Area",
-        "AFP.com",
-        "AOL.com",
-        "Al Arabiya English",
-        "Al Jazeera",
-        "Boston 25 News"
+        "Aerospace Global News",
+        "Africanews",
+        "BBC",
+        "Cowboy State Daily",
+        "Culpeper Star-Exponent",
+        "Earth.com",
+        "Financial Post",
+        "Fox News"
       ],
-      "news_24h": 79,
-      "news_6h": 49,
+      "news_24h": 37,
+      "news_6h": 14,
       "headlines": [
         {
-          "t": "Avalanche in Indian Kashmir kills 28, 60 missing - AFP.com",
-          "s": "AFP.com",
-          "age_h": 0.0
+          "t": "Netanyahu’s Cabinet secretary: Hamas leaders survived Doha strike due to US leak - JNS",
+          "s": "JNS",
+          "age_h": 2.8
         },
         {
-          "t": "Dozens killed by avalanche in Himalayan village in Kashmir, local media report - Yahoo News Canada",
-          "s": "Yahoo News Canada",
-          "age_h": 0.3
+          "t": "‘Amazing he survived’: Ernie’s owners demand answers after nightmare Emirates flight - SMH.com.au",
+          "s": "SMH.com.au",
+          "age_h": 2.9
         },
         {
-          "t": "Around 60 feared dead after avalanche strikes remote village in India - cbs19.tv",
-          "s": "cbs19.tv",
-          "age_h": 0.4
+          "t": "6 companies warn they might not survive 2027 - TheStreet",
+          "s": "TheStreet",
+          "age_h": 3.2
         },
         {
-          "t": "Avalanche in India's Himalayan Kashmir region buries village, killing at least 65 people - CBS News",
-          "s": "CBS News",
-          "age_h": 0.6
+          "t": "Hiker Stranded 5 Nights Near Wyoming's Highest Peak Tells How He Survived - Cowboy State Daily",
+          "s": "Cowboy State Daily",
+          "age_h": 3.6
         },
         {
-          "t": "At least 65 people killed by avalanche in Himalayan village in Kashmir - The Tribune-Democrat",
-          "s": "The Tribune-Democrat",
-          "age_h": 0.9
+          "t": "Are you a survivor or are you just a walker? Let's find out with this 30-question The Walking Dead quiz - TechRadar",
+          "s": "TechRadar",
+          "age_h": 3.9
         },
         {
-          "t": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir - NPR",
-          "s": "NPR",
-          "age_h": 0.9
-        }
-      ]
-    },
-    {
-      "seed": "كارثة",
-      "lang": "ar",
-      "score": 78.5,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 13.5,
-      "cross_platform": 0,
-      "fit": 15,
-      "strong": [
-        "كارثة",
-        "حريق",
-        "انهيار",
-        "نجاة",
-        "الأنقاض"
-      ],
-      "weak": [
-        "سقوط"
-      ],
-      "reject_hits": [
-        "وفاة"
-      ],
-      "sources_n": 23,
-      "sources": [
-        "Alsumaria",
-        "Hespress",
-        "Masrawy",
-        "Tourism Daily News",
-        "https://alsaudi.news/",
-        "https://emirates24.net/",
-        "winwin",
-        "الساحل الغربي"
-      ],
-      "news_24h": 24,
-      "news_6h": 13,
-      "headlines": [
-        {
-          "t": "رسالة طفلة تحرك ميسي لإنقاذ مدينة أرجنتينية من كارثة! - winwin",
-          "s": "winwin",
-          "age_h": 0.3
-        },
-        {
-          "t": "الإكوادور تودع 2026 تحت الأنقاض.. وفاة 108 أشخاص وتشرد 188 ألف فى فيضانات - اليوم السابع",
-          "s": "اليوم السابع",
-          "age_h": 0.5
-        },
-        {
-          "t": "العالم يودع عاما مثقلا بالحروب والكوارث - Hespress",
-          "s": "Hespress",
-          "age_h": 0.6
-        },
-        {
-          "t": "انهيار جليدي يدفن قرية بأكملها ومخاوف من مصرع 60 شخصًا في كشمير الهندية (صور وفيديو) - Masrawy",
-          "s": "Masrawy",
-          "age_h": 0.7
-        },
-        {
-          "t": "الحياد أمام المجازر ليس براءة: كاتبة تحذر من تطبيع الكارثة في غزة - نيو ترك بوست",
-          "s": "نيو ترك بوست",
-          "age_h": 0.8
-        },
-        {
-          "t": "العالم يأمل بطي صفحة 2026 مع حروبها وكوارثها - اندبندنت عربية",
-          "s": "اندبندنت عربية",
-          "age_h": 0.8
-        }
-      ]
-    },
-    {
-      "seed": "انهيار",
-      "lang": "ar",
-      "score": 74.1,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 18.6,
-      "cross_platform": 0,
-      "fit": 5.5,
-      "strong": [
-        "انهيار"
-      ],
-      "weak": [
-        "ضحايا"
-      ],
-      "reject_hits": [
-        "وفاة",
-        "مات"
-      ],
-      "sources_n": 34,
-      "sources": [
-        "Anadolu Ajansı",
-        "CNBC عربية",
-        "Euronews.com",
-        "Howl.Link",
-        "Masrawy",
-        "أهل مصر",
-        "إرم نيوز",
-        "اخبارك نت"
-      ],
-      "news_24h": 51,
-      "news_6h": 38,
-      "headlines": [
-        {
-          "t": "ارتفاع حصيلة ضحايا انهيار جليدي بولاية \"جامو وكشمير\" شمال الهند إلى أكثر من 65 قتيلا - بوابة دار المعارف",
-          "s": "بوابة دار المعارف",
-          "age_h": 0.4
-        },
-        {
-          "t": "مسؤول هندي يرجّح مقتل نحو 60 شخصاً جراء انهيارات ثلجية في كشمير - سانا",
-          "s": "سانا",
-          "age_h": 0.5
-        },
-        {
-          "t": "60 مفقودا بعد انهيار ثلجي في كشمير - قناة الغد",
-          "s": "قناة الغد",
-          "age_h": 0.6
-        },
-        {
-          "t": "انهيار جليدي يدفن قرية بأكملها ومخاوف من مصرع 60 شخصًا في كشمير الهندية (صور وفيديو) - Masrawy",
-          "s": "Masrawy",
-          "age_h": 0.7
-        },
-        {
-          "t": "محافظ أسيوط ينعى ضحيتي انهيار منزل بقرية البربا ويوجه بتشكيل لجنة هندسية وإخلاء المجاورين - المصري اليوم",
-          "s": "المصري اليوم",
-          "age_h": 0.8
-        },
-        {
-          "t": "انهيار صابرين في جنازة والدتها بالشيخ زايد .. شاهد - صدى البلد",
-          "s": "صدى البلد",
-          "age_h": 0.8
-        }
-      ]
-    },
-    {
-      "seed": "غرق",
-      "lang": "ar",
-      "score": 72.1,
-      "velocity": 25,
-      "outlier": 25,
-      "acceleration": 11.1,
-      "cross_platform": 0,
-      "fit": 11.0,
-      "strong": [
-        "غرق",
-        "إنقاذ"
-      ],
-      "weak": [
-        "سقوط",
-        "ضحايا"
-      ],
-      "reject_hits": [
-        "وفاة"
-      ],
-      "sources_n": 22,
-      "sources": [
-        "Africa For Press",
-        "Kooora",
-        "Masrawy",
-        "Vietnam.vn",
-        "winwin",
-        "إرم نيوز",
-        "اخبارك نت",
-        "البوابة نيوز"
-      ],
-      "news_24h": 27,
-      "news_6h": 12,
-      "headlines": [
-        {
-          "t": "وفاة حارس سانتوس غرقا رواية ترجح محاولته إنقاذ طفله الرضيع - Africa For Press",
-          "s": "Africa For Press",
-          "age_h": 0.1
-        },
-        {
-          "t": "رواية بطولية.. حارس سانتوس حاول إنقاذ رضيعه فغرق معه - سكاي نيوز عربية",
-          "s": "سكاي نيوز عربية",
-          "age_h": 0.5
-        },
-        {
-          "t": "ديوجينيس ضحّى بحياته في محاولة لإنقاذ طفله من الغرق - الشرق الأوسط",
-          "s": "الشرق الأوسط",
-          "age_h": 0.7
-        },
-        {
-          "t": "الموت يفجع نيمار.. وفاة حارس سانتوس المفقود غرقاً - اخبارك نت",
-          "s": "اخبارك نت",
-          "age_h": 1.4
-        },
-        {
-          "t": "الاستماع لأقوال شهود عيان وأسرة قائد الدراجة النارية الغريق بمنشأة القناطر - اليوم السابع",
-          "s": "اليوم السابع",
-          "age_h": 1.5
-        },
-        {
-          "t": "بعد فاجعة غرق طفلها.. مؤثرة أمريكية تتخذ قراراً مؤلماً بشأن مسبح منزلها! - شاشة نيوز",
-          "s": "شاشة نيوز",
-          "age_h": 2.0
+          "t": "Washington's income tax survived 2026, but court challenge remains in 2027 - The Daily Chronicle",
+          "s": "The Daily Chronicle",
+          "age_h": 4.0
         }
       ]
     },
     {
       "seed": "فيضان",
       "lang": "ar",
-      "score": 72.0,
+      "score": 71.2,
       "velocity": 25,
       "outlier": 25,
-      "acceleration": 7.0,
+      "acceleration": 6.2,
       "cross_platform": 0,
       "fit": 15,
       "strong": [
         "فيضان",
+        "غرق",
+        "انهيار",
         "عاصفة",
         "أنقذ",
         "الأنقاض"
@@ -870,46 +685,238 @@
       "sources_n": 21,
       "sources": [
         "DW.com",
-        "IQAir",
-        "uinjkt.ac.id",
+        "Elsiyasa",
+        "Hespress",
+        "Howl.Link",
+        "Vietnam.vn",
         "البوابة نيوز",
-        "العين الإخبارية",
-        "الكتائب",
-        "المعلومة",
-        "الوطن"
+        "المرصد السوري لحقوق الإنسان",
+        "المصري اليوم"
       ],
-      "news_24h": 25,
-      "news_6h": 7,
+      "news_24h": 24,
+      "news_6h": 6,
       "headlines": [
         {
-          "t": "الإكوادور تودع 2026 تحت الأنقاض.. وفاة 108 أشخاص وتشرد 188 ألف فى فيضانات - اليوم السابع",
+          "t": "المغاربة يودعون 2026 .. نهائي الكان و\"ريمونتادا الفيضان\" والتنبيه الملكي - Hespress",
+          "s": "Hespress",
+          "age_h": 0.6
+        },
+        {
+          "t": "أخبار مصر : الأمطار والفيضانات تحاصران نازحي غزة.. غرق الخيام والمباني المتضررة يفاقم معاناة الشتاء - نافذة على العالم",
+          "s": "نافذة على العالم",
+          "age_h": 1.2
+        },
+        {
+          "t": "الأمطار والفيضانات تحاصران نازحي غزة.. غرق الخيام والمباني المتضررة يفاقم معاناة الشتاء - صدى البلد",
+          "s": "صدى البلد",
+          "age_h": 1.5
+        },
+        {
+          "t": "حصاد 2026 بالصور.. 10 لقطات تروي قصة عاماً من الحروب والكوارث والانتصارات الإنسانية – واتس المملكة - Howl.Link",
+          "s": "Howl.Link",
+          "age_h": 2.2
+        },
+        {
+          "t": "عاصفة شتوية تضرب كاليفورنيا وسط تحذيرات من الفيضانات - عكاظ",
+          "s": "عكاظ",
+          "age_h": 3.7
+        },
+        {
+          "t": "فيضانات مدمرة وجفاف خانق| العالم يواجه جحيم المناخ فى 2027 - بوابة أخبار اليوم الإلكترونية",
+          "s": "بوابة أخبار اليوم الإلكترونية",
+          "age_h": 3.9
+        }
+      ]
+    },
+    {
+      "seed": "طائرة",
+      "lang": "ar",
+      "score": 68.7,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 6.7,
+      "cross_platform": 0,
+      "fit": 12.0,
+      "strong": [
+        "حريق",
+        "نجاة",
+        "طائرة"
+      ],
+      "weak": [],
+      "reject_hits": [
+        "وفاة"
+      ],
+      "sources_n": 31,
+      "sources": [
+        "Alayam.com",
+        "Attasiaa",
+        "CNN Arabic",
+        "Copts United",
+        "Howl.Link",
+        "Reuters",
+        "Tourism Daily News",
+        "الاتحاد للأخبار"
+      ],
+      "news_24h": 41,
+      "news_6h": 11,
+      "headlines": [
+        {
+          "t": "4500 عسكري على متن حاملة الطائرات «جورج بوش».. وسط تأهب - Alayam.com",
+          "s": "Alayam.com",
+          "age_h": 1.7
+        },
+        {
+          "t": "150 طائرة.. \"الاتحاد للطيران\" تختتم 2026 بأكبر أسطول في تاريخها - موقع 24",
+          "s": "موقع 24",
+          "age_h": 1.9
+        },
+        {
+          "t": "سريلانكا تقترب من إطلاق أول خدمة لسيارات الأجرة الطائرة ذاتية القيادة في العالم - البوابة نيوز",
+          "s": "البوابة نيوز",
+          "age_h": 1.9
+        },
+        {
+          "t": "العالم يستقبل 2027.. 5 آلاف طائرة مسيرة تزين سماء هونغ كونغ - العين الإخبارية",
+          "s": "العين الإخبارية",
+          "age_h": 2.3
+        },
+        {
+          "t": "طائرات مسيّرة تستهدف فندقاً في مدينة سودانية قرب الحدود مع إثيوبيا - الشرق الأوسط",
+          "s": "الشرق الأوسط",
+          "age_h": 3.8
+        },
+        {
+          "t": "الاتحاد للطيران تحلق إلى 2027 بأكبر أسطول في تاريخها بـ 150 طائرة - الاتحاد للأخبار",
+          "s": "الاتحاد للأخبار",
+          "age_h": 3.8
+        }
+      ]
+    },
+    {
+      "seed": "إنقاذ",
+      "lang": "ar",
+      "score": 67.3,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 5.3,
+      "cross_platform": 0,
+      "fit": 12.0,
+      "strong": [
+        "حريق",
+        "غرق",
+        "إنقاذ"
+      ],
+      "weak": [],
+      "reject_hits": [
+        "مات"
+      ],
+      "sources_n": 28,
+      "sources": [
+        "25h.app",
+        "365Scores",
+        "Masrawy",
+        "PANET",
+        "Vietnam.vn",
+        "alyaum",
+        "إرم نيوز",
+        "البوابة نيوز"
+      ],
+      "news_24h": 38,
+      "news_6h": 8,
+      "headlines": [
+        {
+          "t": "الهلال الأحمر الليبي: إنقاذ مهاجرين سودانيين في البحر الأبيض المتوسط - العربي الجديد",
+          "s": "العربي الجديد",
+          "age_h": 0.8
+        },
+        {
+          "t": "التضامن الاجتماعي تؤهل 180 عضوًا بفرق التدخل السريع على الإسعافات الأولية والإنقاذ الميداني - وزارة التضامن الاجتماعي",
+          "s": "وزارة التضامن الاجتماعي",
+          "age_h": 1.2
+        },
+        {
+          "t": "رغم برودة الطقس.. محمد يقفز في الترعة لإنقاذ 3 شباب انقلبت بهم دراجة.. صور - اليوم السابع",
           "s": "اليوم السابع",
+          "age_h": 2.3
+        },
+        {
+          "t": "إنقاذ 4 ثعابين وسحلية بعد رصدهما بمجمعات سكنية في الهند (صور) - إرم نيوز",
+          "s": "إرم نيوز",
+          "age_h": 2.4
+        },
+        {
+          "t": "إنقاذ ثمانينية من تمزق شرياني دون جراحة مفتوحة في المدينة المنورة - 25h.app",
+          "s": "25h.app",
+          "age_h": 3.1
+        },
+        {
+          "t": "إنقاذ زورق على متنه 196 شخصا بعد قضائه 13 يوما في عرض البحر بموريتانيا - صوت المغرب",
+          "s": "صوت المغرب",
+          "age_h": 3.3
+        }
+      ]
+    },
+    {
+      "seed": "fire",
+      "lang": "en",
+      "score": 66.0,
+      "velocity": 25,
+      "outlier": 25,
+      "acceleration": 10.5,
+      "cross_platform": 0,
+      "fit": 5.5,
+      "strong": [
+        "fire"
+      ],
+      "weak": [
+        "crash"
+      ],
+      "reject_hits": [
+        "died"
+      ],
+      "sources_n": 67,
+      "sources": [
+        "13WHAM-TV",
+        "6abc Philadelphia",
+        "9News",
+        "ABC News - Breaking News, Latest News and Videos",
+        "ABC13 Houston",
+        "ABC15 Arizona",
+        "ABC30 Fresno",
+        "ABC7 Chicago"
+      ],
+      "news_24h": 76,
+      "news_6h": 32,
+      "headlines": [
+        {
+          "t": "Lithium-ion battery to blame for northwest OKC house fire - KOKH",
+          "s": "KOKH",
+          "age_h": 0.4
+        },
+        {
+          "t": "Father of 2 shot dead, set on fire on New Year’s Eve - FOX 8 News",
+          "s": "FOX 8 News",
+          "age_h": 0.4
+        },
+        {
+          "t": "Vehicle fire breaks out in Venetian employee garage on Las Vegas Strip - KSNV",
+          "s": "KSNV",
           "age_h": 0.5
         },
         {
-          "t": "2026 عام الكوارث الطبيعية.. \"إل نينيو\" وتغير المناخ يحصدان آلاف الأرواح بخسائر بمئات المليارات - وكالة موازين نيوز",
-          "s": "وكالة موازين نيوز",
-          "age_h": 1.3
+          "t": "2 fires started within health care center construction site, suspect taken into custody - FOX 9 Minneapolis-St. Paul",
+          "s": "FOX 9 Minneapolis-St. Paul",
+          "age_h": 0.5
         },
         {
-          "t": "تحذير من من مخاطر الفيضانات في سهل عكار! - الكتائب",
-          "s": "الكتائب",
-          "age_h": 1.4
+          "t": "Fire involving multiple structures reported in Midfield - WBMA",
+          "s": "WBMA",
+          "age_h": 0.5
         },
         {
-          "t": "الهدف من المساعدات الدولية لم يعد منع الكوارث بل تحديد من سينجو منها - اندبندنت عربية",
-          "s": "اندبندنت عربية",
-          "age_h": 2.1
-        },
-        {
-          "t": "الأنبار تحذر من فيضان الفرات وتدعو لإخلاء المنازل المتجاوزة على ضفافه - شبكة الساعة",
-          "s": "شبكة الساعة",
-          "age_h": 2.6
-        },
-        {
-          "t": "التعرف على جثتي مواطنين كوريين جنوبيين مفقودين في فيضانات نيبال - وكالة يونهاب للانباء",
-          "s": "وكالة يونهاب للانباء",
-          "age_h": 5.6
+          "t": "83-year-old man who died in Jamaica Plain house fire identified - The Boston Globe",
+          "s": "The Boston Globe",
+          "age_h": 0.8
         }
       ]
     }
